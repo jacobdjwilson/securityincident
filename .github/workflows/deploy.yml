@@ -67,6 +67,9 @@ jobs:
         with:
           path: './dist'
 
+      - name: Await Artifact Propagation
+        run: sleep 10
+
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
