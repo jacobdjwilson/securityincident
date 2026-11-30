@@ -4,7 +4,7 @@ target: Disclosed
 domain: disclosed.com
 status: CONFIRMED
 first_seen: 2026-11-02
-last_updated: 2026-11-27
+last_updated: 2026-11-30
 threat_actor: PixelLeaks
 summary: Disclosed was listed on the PixelLeaks ransomware extortion leak
   portal. Unverified extortion claim alleging unauthorized network access and
@@ -264,3 +264,13 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Unpatched Cacti zero-day with public PoC gives remote code execution
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/)
+
+### 2026-11-30 13:17 UTC
+- **Event:** Press Coverage: Buda crypto exchange says hacker accessed 190K customers’ data by guessing a password
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [DataBreaches.net Report](https://databreaches.net/2026/11/30/buda-crypto-exchange-says-hacker-accessed-190k-customers-data-by-guessing-a-password/)
+
+### 2026-11-30 08:51 UTC
+- **Event:** Press Coverage: Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Hacker News Report](https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html)

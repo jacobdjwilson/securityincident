@@ -4,7 +4,7 @@ target: Microsoft
 domain: microsoft.com
 status: CONFIRMED
 first_seen: 2024-01-12
-last_updated: 2026-11-27
+last_updated: 2026-11-30
 threat_actor: Midnight Blizzard (APT29)
 industry: Technology
 incident_type: Nation-State Password Spray & Cloud Access
@@ -821,3 +821,8 @@ Microsoft disclosed an intrusion by Russian foreign intelligence threat group Mi
 - **Event:** Press Coverage: Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [The Hacker News Report](https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html)
+
+### 2026-11-30 09:52 UTC
+- **Event:** Press Coverage: MadApe phishing kit steals Microsoft 365 access without ever asking for a password
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Help Net Security Report](https://www.helpnetsecurity.com/2026/11/30/madape-phishing-kit-microsoft-365-device-code/)

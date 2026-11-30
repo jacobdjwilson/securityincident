@@ -16,6 +16,7 @@ tags:
   - investigative
   - developing
   - media-pickup
+  - acknowledged
 compromised_data:
   - Authentication Credentials
 ---
@@ -47,3 +48,18 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Cyberattack using ‘sophisticated AI tools’ disrupts College Board registration during application season
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [DataBreaches.net Report](https://databreaches.net/2026/11/29/cyberattack-using-sophisticated-ai-tools-disrupts-college-board-registration-during-application-season/)
+
+### 2026-11-30 16:45 UTC
+- **Event:** Press Coverage: College Board says ‘sophisticated AI tools’ used to breach user accounts
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Record by Recorded Future Report](https://therecord.media/cyberattack-college-board-ai)
+
+### 2026-11-30 15:30 UTC
+- **Event:** Press Coverage: College Board limits services as it investigates security incident
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [CyberScoop Report](https://cyberscoop.com/college-board-data-breach-ai-tool-artex/)
+
+### 2026-11-30 11:00 UTC
+- **Event:** Press Coverage: AI-Linked Attack on College Board Disrupts Financial Aid Applications
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Infosecurity Magazine Report](https://www.infosecurity-magazine.com/news/ai-attack-college-board-financial/)

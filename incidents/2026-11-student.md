@@ -4,7 +4,7 @@ target: Student
 domain: student.com
 status: ACKNOWLEDGED
 first_seen: 2026-11-04
-last_updated: 2026-11-11
+last_updated: 2026-11-30
 threat_actor: null
 summary: "Iceland Review reports: A security breach affected Inna, the
   student-information system used by Icelandic upper-secondary schools. It
@@ -59,3 +59,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Ca: York University Breach Exposes 19 Years of Student Health and Financial Data
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [DataBreaches.net Report](https://databreaches.net/2026/11/11/ca-york-university-breach-exposes-19-years-of-student-health-and-financial-data/)
+
+### 2026-11-30 16:10 UTC
+- **Event:** Mainstream Media Pickup: Nonprofit that runs the SAT says some of its student accounts were hacked
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [AP News Report](https://news.google.com/rss/articles/CBMinwFBVV95cUxQaGhKYzRUUUxhQU9sZU5FQVdvZ1pVYlpfTXFJX2RYbFZ2Skg3Ml9rbW4yMWg2bnlCOER6LTUxNENyR3o5SWlHdlBLeWk4UmZqaUxDdlN3UEJjR3RxQldrOUZtOGF0ZHNwYTFkanNzaVI4SGpCV2p6N3BGTkY0NFlnRjJQRGZiMDl1czNjOXV1ZXVQbmxXWnVZSngyckZKSlk?oc=5)

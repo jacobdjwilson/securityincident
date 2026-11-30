@@ -4,7 +4,7 @@ target: Boston Scientific
 domain: bostonscientific.com
 status: CONFIRMED
 first_seen: 2026-08-27
-last_updated: 2026-11-28
+last_updated: 2026-11-30
 threat_actor: Unknown / Unattributed
 summary: Medical manufacturer Boston Scientific Corporation filed Form 8-K Item
   1.05 formalizing disclosure of an unauthorized intrusion into corporate IT
@@ -224,3 +224,18 @@ In adherence to statutory breach notification mandates, official filings have be
 - **Event:** Press Coverage: Boston Scientific Data Breach – Hackers Steal Personal Information via Voice Phishing Attack
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [DataBreaches.net Report](https://databreaches.net/2026/11/28/boston-scientific-data-breach-hackers-steal-personal-information-via-voice-phishing-attack/)
+
+### 2026-11-30 10:02 UTC
+- **Event:** Press Coverage: Boston Scientific Data Breach Exposes 177,000 People
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [SecurityWeek Report](https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/)
+
+### 2026-11-30 10:00 UTC
+- **Event:** Press Coverage: Boston Scientific Notifies Customers About Personal Data Breach
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Infosecurity Magazine Report](https://www.infosecurity-magazine.com/news/boston-scientific-customers/)
+
+### 2026-11-30 12:00 UTC
+- **Event:** Press Coverage: Boston Scientific hit by vishing attack impacting 177,789 people
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Help Net Security Report](https://www.helpnetsecurity.com/2026/11/30/boston-scientific-data-breach-vishing/)
