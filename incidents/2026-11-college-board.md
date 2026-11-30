@@ -4,7 +4,7 @@ target: College Board
 domain: collegeboard.com
 status: CONFIRMED
 first_seen: 2026-11-28
-last_updated: 2026-11-28
+last_updated: 2026-11-30
 threat_actor: null
 summary: College Board has confirmed it suffered a data breach after students
   reported unexpected password changes on Thanksgiving, and the organization
@@ -13,6 +13,9 @@ summary: College Board has confirmed it suffered a data breach after students
 tags:
   - threat-intel
   - confirmed
+  - investigative
+  - developing
+  - media-pickup
 compromised_data:
   - Authentication Credentials
 ---
@@ -39,3 +42,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** College Board confirms data breach after unauthorized password changes
 - **Verification:** CONFIRMED BY TARGET
 - **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/)
+
+### 2026-11-30 00:38 UTC
+- **Event:** Press Coverage: Cyberattack using ‘sophisticated AI tools’ disrupts College Board registration during application season
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [DataBreaches.net Report](https://databreaches.net/2026/11/29/cyberattack-using-sophisticated-ai-tools-disrupts-college-board-registration-during-application-season/)
