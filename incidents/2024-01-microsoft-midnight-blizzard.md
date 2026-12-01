@@ -4,7 +4,7 @@ target: Microsoft
 domain: microsoft.com
 status: CONFIRMED
 first_seen: 2024-01-12
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 threat_actor: Midnight Blizzard (APT29)
 industry: Technology
 incident_type: Nation-State Password Spray & Cloud Access
@@ -826,3 +826,8 @@ Microsoft disclosed an intrusion by Russian foreign intelligence threat group Mi
 - **Event:** Press Coverage: MadApe phishing kit steals Microsoft 365 access without ever asking for a password
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Help Net Security Report](https://www.helpnetsecurity.com/2026/11/30/madape-phishing-kit-microsoft-365-device-code/)
+
+### 2026-12-01 06:30 UTC
+- **Event:** Press Coverage: AI agents now hunt leaked GitHub secrets faster than teams can revoke them
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Help Net Security Report](https://www.helpnetsecurity.com/2026/12/01/gitguardian-automated-credential-rotation/)

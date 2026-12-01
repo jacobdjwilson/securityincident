@@ -4,7 +4,7 @@ target: Anthropic
 domain: anthropic.com
 status: DEVELOPING
 first_seen: 2026-08-06
-last_updated: 2026-11-15
+last_updated: 2026-11-30
 threat_actor: null
 summary: Anthropic's latest research adds to the growing safety concerns around
   AI from the ability for models to carry out cyberattacks to the technology
@@ -86,3 +86,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Cursor Says Stolen Fireworks AI Key Led to Trojanized Claude Code Extension Incident
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [The Hacker News Report](https://thehackernews.com/2026/11/stolen-fireworks-ai-key-led-to-cursor.html)
+
+### 2026-11-30 20:10 UTC
+- **Event:** Mainstream Media Pickup: Anthropic has found a theoretical way to crack advanced encryption
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [NPR Technology Report](https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption)

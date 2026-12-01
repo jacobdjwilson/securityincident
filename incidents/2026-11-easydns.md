@@ -12,6 +12,7 @@ summary: Canadian domain name registrar easyDNS says attackers stole some
 tags:
   - threat-intel
   - developing
+  - media-pickup
 compromised_data:
   - Authentication Credentials
   - Customer / Employee PII
@@ -39,3 +40,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** easyDNS data breach exposes customer personal info, AWS keys
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/)
+
+### 2026-11-30 16:02 UTC
+- **Event:** Press Coverage: easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Hacker News Report](https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html)

@@ -63,3 +63,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: AI-Linked Attack on College Board Disrupts Financial Aid Applications
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Infosecurity Magazine Report](https://www.infosecurity-magazine.com/news/ai-attack-college-board-financial/)
+
+### 2026-11-30 18:27 UTC
+- **Event:** Press Coverage: SAT Administrator College Board Breached in AI-Assisted Attack
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [SecurityWeek Report](https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/)

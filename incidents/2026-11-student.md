@@ -64,3 +64,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Mainstream Media Pickup: Nonprofit that runs the SAT says some of its student accounts were hacked
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [AP News Report](https://news.google.com/rss/articles/CBMinwFBVV95cUxQaGhKYzRUUUxhQU9sZU5FQVdvZ1pVYlpfTXFJX2RYbFZ2Skg3Ml9rbW4yMWg2bnlCOER6LTUxNENyR3o5SWlHdlBLeWk4UmZqaUxDdlN3UEJjR3RxQldrOUZtOGF0ZHNwYTFkanNzaVI4SGpCV2p6N3BGTkY0NFlnRjJQRGZiMDl1czNjOXV1ZXVQbmxXWnVZSngyckZKSlk?oc=5)
+
+### 2026-11-30 21:26 UTC
+- **Event:** Press Coverage: Turnitin confirms student data exposed in education platform breach
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/)

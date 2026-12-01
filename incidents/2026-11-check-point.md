@@ -4,7 +4,7 @@ target: Check Point
 domain: checkpoint.com
 status: DEVELOPING
 first_seen: 2026-11-13
-last_updated: 2026-11-25
+last_updated: 2026-12-01
 threat_actor: null
 summary: Check Point Software has released emergency hotfixes to address a
   high-severity flaw that hackers have been exploiting to gain root privileges
@@ -14,10 +14,12 @@ tags:
   - developing
   - media-pickup
   - cve-2026-114713
+  - cve-2026-61500
 compromised_data:
   - Authentication Credentials
 cve_ids:
   - CVE-2026-114713
+  - CVE-2026-61500
 ---
 
 ## Incident Overview
@@ -67,3 +69,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: GT13: AI-Assisted Hackers Target 22 Organizations Through Check Point Servers
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Security Affairs Report](https://securityaffairs.com/203946/hacking/gt13-ai-assisted-hackers-target-22-organizations-through-check-point-servers.html)
+
+### 2026-12-01 05:10 UTC
+- **Event:** Press Coverage: Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws
+- **Verification:** GOVERNMENT ADVISORY
+- **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html)
