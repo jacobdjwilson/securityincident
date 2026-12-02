@@ -4,8 +4,8 @@ target: Henry Schein
 domain: henryschein.com
 status: CONFIRMED
 first_seen: 2024-01-26
-last_updated: 2024-01-26
-threat_actor: null
+last_updated: 2026-12-02
+threat_actor: Vortex
 summary: Washington State Attorney General formal data breach disclosure notice
   filed by Henry Schein affecting 1,953 residents.
 tags:
@@ -13,6 +13,10 @@ tags:
   - state-ag
   - washington
   - confirmed
+  - extortion
+  - ransomware-claim
+  - vortex
+  - emerging
 affected_records: 1953
 regulatory_filings:
   - regulator: Washington Attorney General
@@ -26,6 +30,7 @@ regulatory_filings:
     accession_number: BreachA27714
 compromised_data:
   - Authentication Credentials
+industry: Healthcare
 ---
 
 ## Incident Overview
@@ -50,3 +55,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Washington State Attorney General Breach Notice (RCW 19.255)
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [Washington State Attorney General Breach Notice (RCW 19.255)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA27714.pdf)
+
+### 2026-12-02 00:19 UTC
+- **Event:** Henry Schein Listed on Vortex Ransomware Extortion Portal
+- **Verification:** UNVERIFIED CLAIM
+- **Source:** [Vortex Ransomware Leak Site Claim](https://www.ransomware.live/id/SGVucnkgU2NoZWluQFZvcnRleA==)

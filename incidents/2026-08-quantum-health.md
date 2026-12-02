@@ -4,7 +4,7 @@ target: Quantum Health
 domain: quantumhealth.com
 status: CONFIRMED
 first_seen: 2026-08-14
-last_updated: 2026-10-27
+last_updated: 2026-12-01
 threat_actor: Unknown / Unattributed
 summary: Washington State Attorney General formal data breach disclosure notice
   filed by Quantum Health affecting 5909 residents.
@@ -14,6 +14,9 @@ tags:
   - washington
   - confirmed
   - california
+  - investigative
+  - developing
+  - media-pickup
 industry: Healthcare
 incident_type: Network Intrusion & Data Exfiltration
 affected_records: 15321
@@ -95,3 +98,8 @@ In adherence to statutory breach notification mandates, official filings have be
 - **Event:** Washington State Attorney General Breach Notice (RCW 19.255)
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [Washington State Attorney General Breach Notice (RCW 19.255)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43518.pdf)
+
+### 2026-12-01 14:12 UTC
+- **Event:** Press Coverage: Quantum Health Ransomware Suspects Arrested in Ukraine
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [HIPAA Journal Healthcare Breaches Report](https://www.hipaajournal.com/quantum-health-ransomware-attack-suspects-arrested/)

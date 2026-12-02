@@ -4,7 +4,7 @@ target: Microsoft
 domain: microsoft.com
 status: CONFIRMED
 first_seen: 2024-01-12
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 threat_actor: Midnight Blizzard (APT29)
 industry: Technology
 incident_type: Nation-State Password Spray & Cloud Access
@@ -831,3 +831,13 @@ Microsoft disclosed an intrusion by Russian foreign intelligence threat group Mi
 - **Event:** Press Coverage: AI agents now hunt leaked GitHub secrets faster than teams can revoke them
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Help Net Security Report](https://www.helpnetsecurity.com/2026/12/01/gitguardian-automated-credential-rotation/)
+
+### 2026-12-02 06:22 UTC
+- **Event:** Press Coverage: Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html)
+
+### 2026-12-02 00:42 UTC
+- **Event:** Mainstream Media Pickup: Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [CNBC Technology Report](https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html)

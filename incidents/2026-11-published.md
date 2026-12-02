@@ -4,7 +4,7 @@ target: Published
 domain: published.com
 status: DEVELOPING
 first_seen: 2026-09-07
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 threat_actor: PixelLeaks
 summary: Published was listed on the PixelLeaks ransomware extortion leak
   portal. Unverified extortion claim alleging unauthorized network access and
@@ -89,3 +89,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: A transcription firm used by police, prosecutors, and tech giants exposed customer data online
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [DataBreaches.net Report](https://databreaches.net/2026/11/30/a-transcription-firm-used-by-police-prosecutors-and-tech-giants-exposed-customer-data-online/)
+
+### 2026-12-01 10:23 UTC
+- **Event:** Press Coverage: ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html)

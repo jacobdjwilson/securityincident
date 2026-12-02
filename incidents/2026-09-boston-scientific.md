@@ -4,7 +4,7 @@ target: Boston Scientific
 domain: bostonscientific.com
 status: CONFIRMED
 first_seen: 2026-08-27
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 threat_actor: Unknown / Unattributed
 summary: Medical manufacturer Boston Scientific Corporation filed Form 8-K Item
   1.05 formalizing disclosure of an unauthorized intrusion into corporate IT
@@ -20,6 +20,7 @@ tags:
   - state-ag
   - california
   - investigative
+  - acknowledged
 industry: Healthcare
 incident_type: Unauthorized Network Intrusion
 affected_records: 48000
@@ -179,6 +180,14 @@ regulatory_filings:
       Scientific to the California Department of Justice under California Civil
       Code § 1798.82 (SB-24), disclosing unauthorized access to personal
       identifiable information of California residents.
+  - regulator: SEC
+    form: Form 8-K Item 8.01
+    accession_number: 0000885725-26-000079
+    url: https://www.sec.gov/Archives/edgar/data/885725/000088572526000079/0000885725-26-000079-index.htm
+    filing_date: 2026-12-01
+    description: Official Form 8-K statutory disclosure filed by Boston Scientific
+      with the U.S. Securities and Exchange Commission (SEC) pursuant to federal
+      securities laws and cybersecurity disclosure rules.
 ---
 
 ## Incident Overview
@@ -239,3 +248,8 @@ In adherence to statutory breach notification mandates, official filings have be
 - **Event:** Press Coverage: Boston Scientific hit by vishing attack impacting 177,789 people
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Help Net Security Report](https://www.helpnetsecurity.com/2026/11/30/boston-scientific-data-breach-vishing/)
+
+### 2026-12-01 16:00 UTC
+- **Event:** SEC Form 8-K Item 8.01 Disclosure
+- **Verification:** CONFIRMED BY REGULATOR
+- **Source:** [SEC EDGAR 8-K Item 8.01 Filing (0000885725-26-000079)](https://www.sec.gov/Archives/edgar/data/885725/000088572526000079/0000885725-26-000079-index.htm)

@@ -4,7 +4,7 @@ target: European Commission
 domain: europeancommission.com
 status: CONFIRMED
 first_seen: 2026-11-19
-last_updated: 2026-11-24
+last_updated: 2026-12-01
 threat_actor: null
 summary: The Commission took certain services offline to contain the incident,
   but it has no evidence of a data breach. The post European Commission Confirms
@@ -71,3 +71,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: European Commission confirms personal data stolen in AI-assisted cyberattack
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [The Register Security Report](https://www.theregister.com/cyber-crime/2026/11/24/european-commission-confirms-personal-data-stolen-in-ai-assisted-cyberattack/5311834)
+
+### 2026-12-01 17:23 UTC
+- **Event:** Press Coverage: Canada joins UK, European Commission, 'fesses up to being pwned by AI-enabled attackers
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Register Security Report](https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677)
