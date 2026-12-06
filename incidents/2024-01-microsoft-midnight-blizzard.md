@@ -4,7 +4,7 @@ target: Microsoft
 domain: microsoft.com
 status: CONFIRMED
 first_seen: 2024-01-12
-last_updated: 2026-12-02
+last_updated: 2026-12-05
 threat_actor: Midnight Blizzard (APT29)
 industry: Technology
 incident_type: Nation-State Password Spray & Cloud Access
@@ -252,11 +252,13 @@ tags:
   - cve-2026-80097
   - cve-2026-124194
   - acknowledged
+  - cve-2026-80325
 cve_ids:
   - CVE-2026-96951
   - CVE-2026-104935
   - CVE-2026-80097
   - CVE-2026-124194
+  - CVE-2026-80325
 agency_advisories:
   - agency: CISA Cybersecurity Advisories
     advisory_id: CISA Adds Two Known Exploited Vulnerabilities to Catalog
@@ -841,3 +843,28 @@ Microsoft disclosed an intrusion by Russian foreign intelligence threat group Mi
 - **Event:** Mainstream Media Pickup: Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [CNBC Technology Report](https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html)
+
+### 2026-12-04 16:25 UTC
+- **Event:** Press Coverage: November's Outages Are a Resilience Wake-up Call
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Dark Reading Report](https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call)
+
+### 2026-12-04 14:01 UTC
+- **Event:** Press Coverage: Microsoft 365 phishers make themselves at home in hundreds of corporate networks
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Register Security Report](https://www.theregister.com/security/2026/12/04/microsoft-365-phishers-make-themselves-at-home-in-hundreds-of-corporate-networks/5314595)
+
+### 2026-12-02 13:15 UTC
+- **Event:** Press Coverage: CyberStrikeAI Used to Compromise ISP and Access Customer Data in Minutes
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Infosecurity Magazine Report](https://www.infosecurity-magazine.com/news/cyberstrikeai-isp-customer-data/)
+
+### 2026-12-04 07:37 UTC
+- **Event:** Press Coverage: December 2026 Patch Tuesday forecast: Patch without unexpected downtime
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Help Net Security Report](https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast/)
+
+### 2026-12-05 11:01 UTC
+- **Event:** Press Coverage: U.S. CISA adds Microsoft Azure API and Ping Identity PingIDM flaws to its Known Exploited Vulnerabilities catalog
+- **Verification:** GOVERNMENT ADVISORY
+- **Source:** [Security Affairs Report](https://securityaffairs.com/204704/hacking/u-s-cisa-adds-microsoft-azure-api-and-ping-identity-pingidm-flaws-to-its-known-exploited-vulnerabilities-catalog.html)

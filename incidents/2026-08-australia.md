@@ -4,7 +4,7 @@ target: Australia
 domain: australia.com
 status: ACKNOWLEDGED
 first_seen: 2026-08-25
-last_updated: 2026-11-26
+last_updated: 2026-12-03
 threat_actor: null
 summary: Australian officials are urging TeamCity customers to patch an actively
   exploited critical flaw, which follows a similar warning from the US
@@ -117,3 +117,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Australia’s Flight Centre Data Breach Exposes Customer Records and Passport Details
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Security Affairs Report](https://securityaffairs.com/204049/data-breach/australias-flight-centre-data-breach-exposes-customer-records-and-passport-details.html)
+
+### 2026-12-03 22:18 UTC
+- **Event:** Mainstream Media Pickup: Australia's Monash IVF says cyberattack exposed sensitive patient information
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZXhhREd5ODA1SmktcW4yZHQtS0tEeVgwYk5vWVNjZlRYd1NqanRDbXBTdHlZRUI0bGNZdlFITHRfTUhGT0l1SHpHdkIwYjJ4Rk9wU0FsdXh5OXZqM1E4TU5Xc0F0b2NoczFrZXdnaklXVUpzUDlUbG0wU2thOTBsMlA1UzRPSjdydjFHQi0zVVBDM2l1czNiMmRfeWh3R3FCZlVTTFNsWC1sZDNjM19lOVZhQ1RxOWVw?oc=5)

@@ -4,7 +4,7 @@ target: 1Password
 domain: 1password.com
 status: DEVELOPING
 first_seen: 2026-11-25
-last_updated: 2026-11-26
+last_updated: 2026-12-03
 threat_actor: null
 summary: "Dave Barr reports: Malicious code sent through one employee’s
   corporate GitHub account made 1Password’s own backend services download
@@ -56,3 +56,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Hackers help themselves to 1Password's source code and customer data
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [The Register Security Report](https://www.theregister.com/security/2026/11/26/hackers-help-themselves-to-1passwords-source-code-and-customer-data/5312317)
+
+### 2026-12-03 20:50 UTC
+- **Event:** Press Coverage: What We Missed: 1Password Breached Via GitHub Account
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Dark Reading Report](https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account)

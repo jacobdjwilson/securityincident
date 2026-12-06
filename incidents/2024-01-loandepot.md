@@ -2,9 +2,9 @@
 id: 2024-01-loandepot
 target: LoanDepot
 domain: loandepot.com
-status: CONFIRMED
-first_seen: '2024-01-08'
-last_updated: '2024-01-22'
+status: ACKNOWLEDGED
+first_seen: 2024-01-08
+last_updated: 2024-01-22
 threat_actor: Unknown / Unattributed
 industry: Financial Services
 incident_type: Ransomware Extortion & Encryption
@@ -20,24 +20,22 @@ regulatory_filings:
   - regulator: U.S. Securities and Exchange Commission (SEC)
     form: Form 8-K Item 8.01 (Other Events - Cybersecurity Incident)
     accession_number: 0001831631-24-000004
-    filing_date: '2024-01-08'
-    url: >-
-      https://www.sec.gov/Archives/edgar/data/1831631/000183163124000004/0001831631-24-000004-index.htm
-    description: >-
-      Item 1.05 Material Cybersecurity Incident disclosure filed by loanDepot,
-      Inc. confirming unauthorized third-party ransomware attack encrypting
-      company servers and exfiltrating 16.9M customer records.
-summary: >-
-  LoanDepot filed Form 8-K Item 1.05 disclosing a major ransomware extortion
-  attack encrypting mortgage servicing systems and compromising 16.6 million
-  customers.
+    filing_date: 2024-01-08
+    url: https://www.sec.gov/Archives/edgar/data/1831631/000183163124000004/0001831631-24-000004-index.htm
+    description: Item 1.05 Material Cybersecurity Incident disclosure filed by
+      loanDepot, Inc. confirming unauthorized third-party ransomware attack
+      encrypting company servers and exfiltrating 16.9M customer records.
+summary: LoanDepot filed Form 8-K Item 1.05 disclosing a major ransomware
+  extortion attack encrypting mortgage servicing systems and compromising 16.6
+  million customers.
 tags:
   - regulatory
   - sec-8k
   - financial
   - mortgage
-  - confirmed
+  - acknowledged
 ---
+
 ## Incident Overview
 
 LoanDepot filed Form 8-K Item 1.05 disclosing a major ransomware extortion attack encrypting mortgage servicing systems and compromising 16.6 million customers.

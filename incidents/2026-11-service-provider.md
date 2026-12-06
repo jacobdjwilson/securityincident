@@ -4,7 +4,7 @@ target: service provider
 domain: serviceprovider.com
 status: DEVELOPING
 first_seen: 2026-10-21
-last_updated: 2026-11-20
+last_updated: 2026-12-05
 threat_actor: null
 summary: Minister calls notification delay 'not acceptable' after October attack
   on Irish banking player Wellington IT came to light in November
@@ -12,8 +12,11 @@ tags:
   - threat-intel
   - developing
   - media-pickup
+  - cve-2026-58072
 compromised_data:
   - Authentication Credentials
+cve_ids:
+  - CVE-2026-58072
 ---
 
 ## Incident Overview
@@ -48,3 +51,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Children’s Data Stolen After Ransomware Attack Compromises ‘Password1’ Account
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Infosecurity Magazine Report](https://www.infosecurity-magazine.com/news/children-data-stolen-password1/)
+
+### 2026-12-05 11:04 UTC
+- **Event:** Press Coverage: Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html)

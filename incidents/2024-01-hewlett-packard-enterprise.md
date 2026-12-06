@@ -4,7 +4,7 @@ target: Hewlett Packard Enterprise
 domain: hpe.com
 status: CONFIRMED
 first_seen: 2024-01-19
-last_updated: 2024-01-24
+last_updated: 2026-12-02
 threat_actor: Midnight Blizzard (APT29)
 industry: Technology
 incident_type: Nation-State Cloud Intrusion
@@ -92,6 +92,28 @@ tags:
   - technology
   - nation-state
   - confirmed
+  - threat-intel
+  - developing
+  - media-pickup
+  - cve-2026-137285
+cve_ids:
+  - CVE-2026-137285
+vendor_advisories:
+  - publisher: Hewlett Packard Enterprise
+    advisory_id: HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appli
+    title: HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover
+      and Data Access
+    severity: Critical
+    release_date: 2026-12-02
+    cve_ids:
+      - CVE-2026-137285
+    url: https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html
+    description: "Hewlett Packard Enterprise (HPE) has shipped security updates for
+      two maximum-severity security flaws in Networking Central On-Premises
+      (COP) that, if successfully exploited, could allow an attacker to seize
+      control of affected devices and access sensitive information. The
+      vulnerabilities are listed below - CVE-2026-137285 (CVSS score: 10.0) - A
+      hard-coded credentials vulnerability that"
 ---
 
 ## Incident Overview
@@ -117,3 +139,8 @@ Hewlett Packard Enterprise filed Form 8-K Item 1.05 disclosing that nation-state
 - **Event:** SEC Form 8-K Item 1.05 Disclosure
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [SEC EDGAR 8-K Filing (0001645590-24-000009)](https://www.sec.gov/Archives/edgar/data/1645590/000164559024000009/0001645590-24-000009-index.htm)
+
+### 2026-12-02 14:57 UTC
+- **Event:** Press Coverage: HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html)

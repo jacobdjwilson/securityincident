@@ -2,9 +2,9 @@
 id: 2024-06-advance-auto-parts
 target: Advance Auto Parts
 domain: advanceautoparts.com
-status: CONFIRMED
-first_seen: '2024-05-23'
-last_updated: '2024-06-05'
+status: ACKNOWLEDGED
+first_seen: 2024-05-23
+last_updated: 2024-06-05
 threat_actor: UNC5537
 industry: Retail & Consumer Goods
 incident_type: Third-Party Cloud Account Takeover
@@ -18,15 +18,12 @@ regulatory_filings:
   - regulator: U.S. Securities and Exchange Commission (SEC)
     form: Form 8-K Item 8.01 (Other Events - Cybersecurity Incident)
     accession_number: 0001158449-24-000162
-    filing_date: '2024-06-14'
-    url: >-
-      https://www.sec.gov/Archives/edgar/data/1158449/000115844924000162/0001158449-24-000162-index.htm
-    description: >-
-      Item 1.05 Material Cybersecurity Incident disclosure filed by Advance Auto
-      Parts, Inc. regarding unauthorized access to third-party cloud data
-      environment containing customer and employee records.
-summary: >-
-  Automotive retailer Advance Auto Parts filed Form 8-K Item 1.05 after
+    filing_date: 2024-06-14
+    url: https://www.sec.gov/Archives/edgar/data/1158449/000115844924000162/0001158449-24-000162-index.htm
+    description: Item 1.05 Material Cybersecurity Incident disclosure filed by
+      Advance Auto Parts, Inc. regarding unauthorized access to third-party
+      cloud data environment containing customer and employee records.
+summary: Automotive retailer Advance Auto Parts filed Form 8-K Item 1.05 after
   cybercriminals compromised its cloud database tenant, stealing 380 million
   customer profiles.
 tags:
@@ -34,8 +31,9 @@ tags:
   - sec-8k
   - retail
   - snowflake-cloud
-  - confirmed
+  - acknowledged
 ---
+
 ## Incident Overview
 
 Automotive retailer Advance Auto Parts filed Form 8-K Item 1.05 after cybercriminals compromised its cloud database tenant, stealing 380 million customer profiles.

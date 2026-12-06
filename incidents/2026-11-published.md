@@ -2,9 +2,9 @@
 id: 2026-11-published
 target: Published
 domain: published.com
-status: DEVELOPING
+status: CONFIRMED
 first_seen: 2026-09-07
-last_updated: 2026-12-01
+last_updated: 2026-12-06
 threat_actor: PixelLeaks
 summary: Published was listed on the PixelLeaks ransomware extortion leak
   portal. Unverified extortion claim alleging unauthorized network access and
@@ -18,6 +18,7 @@ tags:
   - developing
   - media-pickup
   - investigative
+  - confirmed
 industry: Technology
 compromised_data:
   - Authentication Credentials
@@ -94,3 +95,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html)
+
+### 2026-12-06 12:43 UTC
+- **Event:** Press Coverage: IT: Mooney confirms hacker attack, says no ransom was paid
+- **Verification:** CONFIRMED BY TARGET
+- **Source:** [DataBreaches.net Report](https://databreaches.net/2026/12/06/it-mooney-confirms-hacker-attack-says-no-ransom-was-paid/)

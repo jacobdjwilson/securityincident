@@ -4,7 +4,7 @@ target: Disclosed
 domain: disclosed.com
 status: CONFIRMED
 first_seen: 2026-11-02
-last_updated: 2026-12-01
+last_updated: 2026-12-06
 threat_actor: PixelLeaks
 summary: Disclosed was listed on the PixelLeaks ransomware extortion leak
   portal. Unverified extortion claim alleging unauthorized network access and
@@ -24,6 +24,7 @@ tags:
   - acknowledged
   - confirmed
   - cve-2026-133275
+  - cve-2026-136858
 industry: Other
 compromised_data:
   - Authentication Credentials
@@ -32,6 +33,7 @@ cve_ids:
   - CVE-2026-105134
   - CVE-2026-76466
   - CVE-2026-133275
+  - CVE-2026-136858
 vendor_advisories:
   - publisher: Disclosed
     advisory_id: N-able Kills Legacy APIs, Patches 17 N-central Zero-Days
@@ -279,3 +281,48 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Japan's largest power company JERA hacked, operations unaffected
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/)
+
+### 2026-12-06 12:58 UTC
+- **Event:** Press Coverage: AU: Woolworths Confirms Customer Data Stolen in Cyberattack on 14 Million-Record Database
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [DataBreaches.net Report](https://databreaches.net/2026/12/06/au-woolworths-confirms-customer-data-stolen-in-cyberattack-on-14-million-record-database/)
+
+### 2026-12-05 20:33 UTC
+- **Event:** Press Coverage: Mixpanel discloses new security breach impacting customers
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/)
+
+### 2026-12-04 12:02 UTC
+- **Event:** Press Coverage: GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html)
+
+### 2026-12-03 08:56 UTC
+- **Event:** Press Coverage: Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html)
+
+### 2026-12-03 06:44 UTC
+- **Event:** Press Coverage: Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html)
+
+### 2026-12-02 09:26 UTC
+- **Event:** Press Coverage: New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html)
+
+### 2026-12-04 11:00 UTC
+- **Event:** Press Coverage: Woolworths Cyber-Attack Exposes Personal Information of 14 Million Australians
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Infosecurity Magazine Report](https://www.infosecurity-magazine.com/news/woolworths-attack-personal/)
+
+### 2026-12-04 09:35 UTC
+- **Event:** Press Coverage: DoorDash breached by attackers using AI, user data accessed
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Help Net Security Report](https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/)
+
+### 2026-12-05 12:50 UTC
+- **Event:** Press Coverage: Hackers exploit critical JetBrains TeamCity flaw one day after disclosure
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Security Affairs Report](https://securityaffairs.com/204721/hacking/hackers-exploit-critical-jetbrains-teamcity-flaw-one-day-after-disclosure.html)

@@ -2,7 +2,7 @@
 id: 2026-08-snowflake
 target: Snowflake
 domain: snowflake.com
-status: ACKNOWLEDGED
+status: CONFIRMED
 first_seen: 2026-08-06
 last_updated: 2026-10-06
 threat_actor: UNC5537
