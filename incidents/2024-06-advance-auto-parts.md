@@ -16,11 +16,11 @@ compromised_data:
   - Purchasing & Loyalty Data
 regulatory_filings:
   - regulator: U.S. Securities and Exchange Commission (SEC)
-    form: Form 8-K Item 1.05 (Material Cybersecurity Incidents)
-    accession_number: 0001158449-24-000163
-    filing_date: '2024-06-05'
+    form: Form 8-K Item 8.01 (Other Events - Cybersecurity Incident)
+    accession_number: 0001158449-24-000162
+    filing_date: '2024-06-14'
     url: >-
-      https://www.sec.gov/Archives/edgar/data/1158449/000115844924000163/aap-20240605.htm
+      https://www.sec.gov/Archives/edgar/data/1158449/000115844924000162/0001158449-24-000162-index.htm
     description: >-
       Item 1.05 Material Cybersecurity Incident disclosure filed by Advance Auto
       Parts, Inc. regarding unauthorized access to third-party cloud data
@@ -47,7 +47,7 @@ Automotive retailer Advance Auto Parts filed Form 8-K Item 1.05 after cybercrimi
 
 ## Statutory Disclosures & Compliance
 
-- Statutory filing submitted to SEC (Form 8-K (Item 1.05)) under accession 0001158449-24-000163.
+- Statutory filing submitted to SEC (Form 8-K (Item 8.01)) under accession 0001158449-24-000162.
 
 ## Timeline
 
@@ -61,7 +61,7 @@ Automotive retailer Advance Auto Parts filed Form 8-K Item 1.05 after cybercrimi
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Mandiant Threat Intelligence Audit (UNC5537)](https://cloud.google.com/blog/topics/threat-intelligence/unc5537-snowflake-data-theft)
 
-### 2024-06-05 17:30 UTC
-- **Event:** Advance Auto Parts files Form 8-K Item 1.05 confirming exfiltration of customer and employee data files.
+### 2024-06-14 17:30 UTC
+- **Event:** Advance Auto Parts files Form 8-K Item 8.01 confirming exfiltration of customer and employee data files.
 - **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [SEC EDGAR 8-K Item 1.05 (Adsh 0001158449-24-000163)](https://www.sec.gov/Archives/edgar/data/1158449/000115844924000163/aap-20240605.htm)
+- **Source:** [SEC EDGAR 8-K Item 8.01 (Adsh 0001158449-24-000162)](https://www.sec.gov/Archives/edgar/data/1158449/000115844924000162/0001158449-24-000162-index.htm)

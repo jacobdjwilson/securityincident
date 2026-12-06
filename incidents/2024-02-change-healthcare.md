@@ -17,15 +17,6 @@ compromised_data:
   - Medical Claims
   - Billing Information
 regulatory_filings:
-  - regulator: U.S. Securities and Exchange Commission (SEC)
-    form: Form 8-K Item 1.05 (Material Cybersecurity Incidents)
-    accession_number: 0000731766-24-000010
-    filing_date: 2024-02-21
-    url: https://www.sec.gov/Archives/edgar/data/731766/000073176624000010/uhg-20240221.htm
-    description: Item 1.05 Material Cybersecurity Incident disclosure filed by
-      UnitedHealth Group reporting suspected cybercrime intrusion into Change
-      Healthcare IT environments resulting in nationwide healthcare billing and
-      pharmacy disruptions.
   - regulator: HHS OCR
     form: HIPAA Breach Portal Report
     accession_number: HHS-OCR-2024-001
@@ -204,7 +195,7 @@ Change Healthcare (UnitedHealth Group) suffered a devastating ALPHV / BlackCat r
 ### 2024-02-22 17:30 UTC
 - **Event:** UnitedHealth Group files SEC Form 8-K Item 1.05 disclosing suspected cybercrime intrusion into Change Healthcare IT environments.
 - **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [SEC EDGAR 8-K Item 1.05 (Adsh 0000731766-24-000010)](https://www.sec.gov/Archives/edgar/data/731766/000073176624000010/uhg-20240221.htm)
+- **Source:** [SEC EDGAR 8-K Item 1.05 (Adsh 0000731766-24-000045)](https://www.sec.gov/Archives/edgar/data/731766/000073176624000045/0000731766-24-000045-index.htm)
 
 ### 2024-02-28 19:00 UTC
 - **Event:** CISA and the FBI issue joint emergency cybersecurity advisory detailing ALPHV / BlackCat indicators and tactics used against healthcare networks.

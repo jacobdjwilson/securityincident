@@ -14,15 +14,6 @@ compromised_data:
   - Executive Communications
   - Legal & Business Unit Records
 regulatory_filings:
-  - regulator: U.S. Securities and Exchange Commission (SEC)
-    form: Form 8-K Item 1.05 (Material Cybersecurity Incidents)
-    accession_number: 0001645590-24-000003
-    filing_date: 2024-01-19
-    url: https://www.sec.gov/Archives/edgar/data/1645590/000164559024000003/hpe-20240119.htm
-    description: Item 1.05 Material Cybersecurity Incident disclosure filed by
-      Hewlett Packard Enterprise Company reporting nation-state actor Midnight
-      Blizzard accessing corporate cloud email environment and exfiltrating
-      messages.
   - regulator: SEC
     form: Form 8-K Item 1.05
     accession_number: 0001645590-24-000009
@@ -113,19 +104,14 @@ Hewlett Packard Enterprise filed Form 8-K Item 1.05 disclosing that nation-state
 
 ## Statutory Disclosures & Compliance
 
-- Statutory filing submitted to SEC (Form 8-K (Item 1.05)) under accession 0001645590-24-000003.
+- Statutory filing submitted to SEC (Form 8-K (Item 1.05)) under accession 0001645590-24-000009.
 
 ## Timeline
 
 ### 2024-01-19 16:30 UTC
 - **Event:** HPE notified that nation-state actor Midnight Blizzard gained unauthorized access to Office 365 cloud email environment.
 - **Verification:** CONFIRMED BY TARGET
-- **Source:** [HPE Press & Security Disclosure Notice](https://www.hpe.com/us/en/newsroom/press-releases/2024/01/hpe-security-update.html)
-
-### 2024-01-24 17:00 UTC
-- **Event:** HPE files Form 8-K Item 1.05 disclosing data exfiltration from cybersecurity, legal, and operational team mailboxes dating back to May 2023.
-- **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [SEC EDGAR 8-K Item 1.05 (Adsh 0001645590-24-000003)](https://www.sec.gov/Archives/edgar/data/1645590/000164559024000003/hpe-20240119.htm)
+- **Source:** [SEC EDGAR 8-K Item 1.05 Filing (hpe-20240119.htm)](https://www.sec.gov/Archives/edgar/data/1645590/000164559024000009/hpe-20240119.htm)
 
 ### 2024-01-24 16:00 UTC
 - **Event:** SEC Form 8-K Item 1.05 Disclosure

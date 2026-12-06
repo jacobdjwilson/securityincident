@@ -14,14 +14,6 @@ compromised_data:
   - Escrow Documents
   - Customer Identifiers
 regulatory_filings:
-  - regulator: U.S. Securities and Exchange Commission (SEC)
-    form: Form 8-K Item 1.05 (Material Cybersecurity Incidents)
-    accession_number: 0001472787-23-000072
-    filing_date: 2023-12-20
-    url: https://www.sec.gov/Archives/edgar/data/1472787/000147278723000072/faf-20231220.htm
-    description: Item 1.05 Material Cybersecurity Incident disclosure filed by First
-      American Financial Corporation regarding cybersecurity incident leading to
-      isolation of systems and disruption of title and closing operations.
   - regulator: SEC
     form: Form 8-K Item 1.05
     accession_number: 0000950170-23-073848
@@ -223,7 +215,7 @@ First American Financial filed the very first SEC Form 8-K Item 1.05 disclosure 
 
 ## Statutory Disclosures & Compliance
 
-- Statutory filing submitted to SEC (Form 8-K (Item 1.05)) under accession 0001472787-23-000072.
+- Statutory filing submitted to SEC (Form 8-K (Item 1.05)) under accession 0000950170-23-072513.
 
 ## Timeline
 
@@ -235,12 +227,12 @@ First American Financial filed the very first SEC Form 8-K Item 1.05 disclosure 
 ### 2023-12-22 17:15 UTC
 - **Event:** First American files SEC Form 8-K Item 1.05—marking the landmark first-ever disclosure under the SEC's material cybersecurity disclosure mandate.
 - **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [SEC EDGAR 8-K Item 1.05 (Adsh 0001472787-23-000072)](https://www.sec.gov/Archives/edgar/data/1472787/000147278723000072/faf-20231220.htm)
+- **Source:** [SEC EDGAR 8-K Item 1.05 (Adsh 0000950170-23-072513)](https://www.sec.gov/Archives/edgar/data/1472787/000095017023072513/0000950170-23-072513-index.htm)
 
-### 2024-01-16 16:45 UTC
+### 2024-01-12 16:45 UTC
 - **Event:** Form 8-K Item 1.05 amendment confirms core title and escrow transaction systems are restored and operational.
 - **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [SEC EDGAR 8-K/A Item 1.05 (Adsh 0001472787-24-000003)](https://www.sec.gov/Archives/edgar/data/1472787/000147278724000003/faf-20240116.htm)
+- **Source:** [SEC EDGAR 8-K/A Item 1.05 (Adsh 0000950170-24-004247)](https://www.sec.gov/Archives/edgar/data/1472787/000095017024004247/0000950170-24-004247-index.htm)
 
 ### 2023-12-29 16:00 UTC
 - **Event:** SEC Form 8-K Item 1.05 Disclosure

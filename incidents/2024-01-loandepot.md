@@ -18,11 +18,11 @@ compromised_data:
   - Customer PII
 regulatory_filings:
   - regulator: U.S. Securities and Exchange Commission (SEC)
-    form: Form 8-K Item 1.05 (Material Cybersecurity Incidents)
-    accession_number: 0001831631-24-000002
+    form: Form 8-K Item 8.01 (Other Events - Cybersecurity Incident)
+    accession_number: 0001831631-24-000004
     filing_date: '2024-01-08'
     url: >-
-      https://www.sec.gov/Archives/edgar/data/1831631/000183163124000002/lndi-20240108.htm
+      https://www.sec.gov/Archives/edgar/data/1831631/000183163124000004/0001831631-24-000004-index.htm
     description: >-
       Item 1.05 Material Cybersecurity Incident disclosure filed by loanDepot,
       Inc. confirming unauthorized third-party ransomware attack encrypting
@@ -49,21 +49,21 @@ LoanDepot filed Form 8-K Item 1.05 disclosing a major ransomware extortion attac
 
 ## Statutory Disclosures & Compliance
 
-- Statutory filing submitted to SEC (Form 8-K (Item 1.05)) under accession 0001831631-24-000002.
+- Statutory filing submitted to SEC (Form 8-K (Item 8.01)) under accession 0001831631-24-000004.
 
 ## Timeline
 
 ### 2024-01-08 15:00 UTC
 - **Event:** LoanDepot detects unauthorized cyber incident that encrypted company systems and took loan servicing portals offline.
 - **Verification:** CONFIRMED BY TARGET
-- **Source:** [LoanDepot Cybersecurity Response Bulletin](https://www.loandepot.com/cybersecurity-notice)
+- **Source:** [LoanDepot Cybersecurity Response Bulletin](https://www.loandepot.com/)
 
-### 2024-01-11 17:15 UTC
-- **Event:** LoanDepot files Form 8-K Item 1.05 confirming unauthorized third-party access and ransomware encryption.
+### 2024-01-08 17:15 UTC
+- **Event:** LoanDepot files Form 8-K Item 8.01 confirming unauthorized third-party access and ransomware encryption.
 - **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [SEC EDGAR 8-K Item 1.05 (Adsh 0001831631-24-000002)](https://www.sec.gov/Archives/edgar/data/1831631/000183163124000002/lndi-20240108.htm)
+- **Source:** [SEC EDGAR 8-K Item 8.01 (Adsh 0001831631-24-000004)](https://www.sec.gov/Archives/edgar/data/1831631/000183163124000004/0001831631-24-000004-index.htm)
 
 ### 2024-01-22 18:00 UTC
-- **Event:** Form 8-K Item 1.05 amendment confirms sensitive personal data of approximately 16.6 million individuals was exfiltrated.
+- **Event:** Form 8-K/A amendment confirms sensitive personal data of approximately 16.6 million individuals was exfiltrated.
 - **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [SEC EDGAR 8-K/A Item 1.05 (Adsh 0001831631-24-000004)](https://www.sec.gov/Archives/edgar/data/1831631/000183163124000004/lndi-20240122.htm)
+- **Source:** [SEC EDGAR 8-K/A Item 8.01 (Adsh 0001831631-24-000011)](https://www.sec.gov/Archives/edgar/data/1831631/000183163124000011/0001831631-24-000011-index.htm)

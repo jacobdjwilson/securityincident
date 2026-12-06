@@ -18,10 +18,10 @@ compromised_data:
 regulatory_filings:
   - regulator: U.S. Securities and Exchange Commission (SEC)
     form: Form 8-K Item 1.05 (Material Cybersecurity Incidents)
-    accession_number: 0000103379-23-000039
-    filing_date: '2023-12-15'
+    accession_number: 0000950123-23-011228
+    filing_date: '2023-12-18'
     url: >-
-      https://www.sec.gov/Archives/edgar/data/103379/000010337923000039/vfc-20231215.htm
+      https://www.sec.gov/Archives/edgar/data/103379/000095012323011228/0000950123-23-011228-index.htm
     description: >-
       Item 1.05 Material Cybersecurity Incident disclosure filed by V.F.
       Corporation reporting threat actor disruption of commercial operations,
@@ -48,7 +48,7 @@ VF Corporation (parent of Vans, The North Face, and Timberland) filed Form 8-K I
 
 ## Statutory Disclosures & Compliance
 
-- Statutory filing submitted to SEC (Form 8-K (Item 1.05)) under accession 0000103379-23-000039.
+- Statutory filing submitted to SEC (Form 8-K (Item 1.05)) under accession 0000950123-23-011228.
 
 ## Timeline
 
@@ -60,9 +60,9 @@ VF Corporation (parent of Vans, The North Face, and Timberland) filed Form 8-K I
 ### 2023-12-18 17:30 UTC
 - **Event:** VF Corp files Form 8-K Item 1.05 disclosing material disruption to retail logistics and e-commerce order processing.
 - **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [SEC EDGAR 8-K Item 1.05 (Adsh 0000103379-23-000039)](https://www.sec.gov/Archives/edgar/data/103379/000010337923000039/vfc-20231215.htm)
+- **Source:** [SEC EDGAR 8-K Item 1.05 (Adsh 0000950123-23-011228)](https://www.sec.gov/Archives/edgar/data/103379/000095012323011228/0000950123-23-011228-index.htm)
 
 ### 2024-01-18 18:00 UTC
 - **Event:** Form 8-K Item 1.05 update confirms 35.5 million individual customer records compromised during the intrusion.
 - **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [SEC EDGAR 8-K Item 1.05 Update (Adsh 0000103379-24-000003)](https://www.sec.gov/Archives/edgar/data/103379/000010337924000003/vfc-20240118.htm)
+- **Source:** [SEC EDGAR 8-K Item 1.05 Update (Adsh 0001193125-24-010243)](https://www.sec.gov/Archives/edgar/data/103379/000119312524010243/0001193125-24-010243-index.htm)

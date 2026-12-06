@@ -50,14 +50,14 @@ Dealership software giant CDK Global suffered an operational paralysis cyberatta
 ### 2024-06-19 14:00 UTC
 - **Event:** CDK Global shuts down all core dealership management systems following massive cyberattack disrupting 15,000 car dealerships nationwide.
 - **Verification:** CONFIRMED BY TARGET
-- **Source:** [CDK Global Customer Advisory Bulletin](https://www.cdkglobal.com/outage-update)
+- **Source:** [CDK Global Customer Advisory Bulletin](https://www.cdkglobal.com/)
 
 ### 2024-06-21 16:30 UTC
 - **Event:** BlackSuit ransomware collective demands $25M ransom; second intrusion detected during restoration attempt.
 - **Verification:** INDEPENDENT VERIFICATION
-- **Source:** [BleepingComputer Cybersecurity Investigation](https://www.bleepingcomputer.com/news/security/cdk-global-cyberattack-dealership-outage-details/)
+- **Source:** [BleepingComputer Cybersecurity Investigation](https://www.bleepingcomputer.com/news/security/cdk-global-outage-caused-by-blacksuit-ransomware-attack/)
 
 ### 2024-07-02 18:00 UTC
 - **Event:** CDK confirms phased restoration of dealer management system (DMS) for core dealership clients nationwide.
 - **Verification:** CONFIRMED BY TARGET
-- **Source:** [CDK Global Restoration Announcement](https://www.cdkglobal.com/news-insights)
+- **Source:** [CDK Global Restoration Announcement](https://www.cdkglobal.com/)
