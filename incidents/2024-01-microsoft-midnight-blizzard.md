@@ -4,7 +4,7 @@ target: Microsoft
 domain: microsoft.com
 status: CONFIRMED
 first_seen: 2024-01-12
-last_updated: 2026-12-05
+last_updated: 2026-12-07
 threat_actor: Midnight Blizzard (APT29)
 industry: Technology
 incident_type: Nation-State Password Spray & Cloud Access
@@ -232,6 +232,52 @@ vendor_advisories:
     description: Microsoft said the high volume campaign was likely designed to
       capture user credentials, and urged organizations to investigate signs of
       compromise
+  - publisher: Microsoft
+    advisory_id: Microsoft warns of Exchange Server zero-day exploited in att
+    title: Microsoft warns of Exchange Server zero-day exploited in attacks
+    severity: Critical
+    release_date: 2026-12-07
+    cve_ids: []
+    url: https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/
+    description: On Sunday, Microsoft shared mitigations for a critical-severity
+      Exchange Server zero-day flaw exploited in cross-site scripting (XSS)
+      attacks targeting Outlook Web Access (OWA) users. [...]
+  - publisher: Microsoft
+    advisory_id: Microsoft Warns of Exploited Exchange Zero-Day
+    title: Microsoft Warns of Exploited Exchange Zero-Day
+    severity: Critical
+    release_date: 2026-12-07
+    cve_ids: []
+    url: https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/
+    description: The flaw allows an unauthenticated attacker to read a recipient’s
+      emails or send mail on their behalf. The post Microsoft Warns of Exploited
+      Exchange Zero-Day appeared first on SecurityWeek .
+  - publisher: Microsoft
+    advisory_id: Microsoft Urges Exchange Server Vulnerability Mitigation Ami
+    title: Microsoft Urges Exchange Server Vulnerability Mitigation Amid
+      Exploitation Evidence
+    severity: Critical
+    release_date: 2026-12-07
+    cve_ids: []
+    url: https://www.infosecurity-magazine.com/news/microsoft-exchange-server/
+    description: A critical zero-day in on-premises instances of Microsoft Exchange
+      Server Subscription Edition (SE) is being exploited while the patch is
+      still pending release
+  - publisher: Microsoft
+    advisory_id: Microsoft warns of actively exploited Exchange Server zero-d
+    title: Microsoft warns of actively exploited Exchange Server zero-day
+      vulnerability
+    severity: Critical
+    release_date: 2026-12-07
+    cve_ids:
+      - CVE-2026-145693
+    url: https://securityaffairs.com/204856/security/microsoft-warns-of-actively-exploited-exchange-server-zero-day-vulnerability.html
+    description: Microsoft warns of an exploited Exchange Server zero-day
+      (CVE-2026-145693) and urges admins to re-enable its emergency mitigation.
+      Microsoft confirmed on Sunday that threat actors are exploiting a new
+      zero-day in Outlook Web Access, the webmail interface of on-premises
+      Exchange Server. The Microsoft advisory provides few details about the
+      attacks. Microsoft sums up the situation in […]
 summary: Microsoft disclosed an intrusion by Russian foreign intelligence threat
   group Midnight Blizzard (APT29), accessing senior leadership corporate emails
   and source code.
@@ -253,12 +299,14 @@ tags:
   - cve-2026-124194
   - acknowledged
   - cve-2026-80325
+  - cve-2026-145693
 cve_ids:
   - CVE-2026-96951
   - CVE-2026-104935
   - CVE-2026-80097
   - CVE-2026-124194
   - CVE-2026-80325
+  - CVE-2026-145693
 agency_advisories:
   - agency: CISA Cybersecurity Advisories
     advisory_id: CISA Adds Two Known Exploited Vulnerabilities to Catalog
@@ -868,3 +916,33 @@ Microsoft disclosed an intrusion by Russian foreign intelligence threat group Mi
 - **Event:** Press Coverage: U.S. CISA adds Microsoft Azure API and Ping Identity PingIDM flaws to its Known Exploited Vulnerabilities catalog
 - **Verification:** GOVERNMENT ADVISORY
 - **Source:** [Security Affairs Report](https://securityaffairs.com/204704/hacking/u-s-cisa-adds-microsoft-azure-api-and-ping-identity-pingidm-flaws-to-its-known-exploited-vulnerabilities-catalog.html)
+
+### 2026-12-07 08:30 UTC
+- **Event:** Press Coverage: Microsoft warns of Exchange Server zero-day exploited in attacks
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/)
+
+### 2026-12-07 07:48 UTC
+- **Event:** Press Coverage: Microsoft Warns of Exploited Exchange Zero-Day
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [SecurityWeek Report](https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/)
+
+### 2026-12-07 06:16 UTC
+- **Event:** Press Coverage: New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html)
+
+### 2026-12-07 15:55 UTC
+- **Event:** Press Coverage: Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Dark Reading Report](https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day)
+
+### 2026-12-07 10:45 UTC
+- **Event:** Press Coverage: Microsoft Urges Exchange Server Vulnerability Mitigation Amid Exploitation Evidence
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Infosecurity Magazine Report](https://www.infosecurity-magazine.com/news/microsoft-exchange-server/)
+
+### 2026-12-07 11:08 UTC
+- **Event:** Press Coverage: Microsoft warns of actively exploited Exchange Server zero-day vulnerability
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Security Affairs Report](https://securityaffairs.com/204856/security/microsoft-warns-of-actively-exploited-exchange-server-zero-day-vulnerability.html)

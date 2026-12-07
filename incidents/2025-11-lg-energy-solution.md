@@ -1,0 +1,62 @@
+---
+id: 2025-11-lg-energy-solution
+target: LG Energy Solution
+domain: lgensol.com
+status: DEVELOPING
+first_seen: 2025-11-17
+last_updated: 2026-12-07
+threat_actor: Akira
+summary: LG Energy Solution was listed on the Akira ransomware extortion leak
+  portal. Threat actor claims exfiltration of 1.67TB of internal data files.
+tags:
+  - extortion
+  - ransomware-claim
+  - akira
+  - emerging
+  - investigative
+  - developing
+  - media-pickup
+  - general-media
+  - threat-intel
+industry: Energy & Utilities
+compromised_data:
+  - Authentication Credentials
+---
+
+## Incident Overview
+
+LG Energy Solution, operating within the Energy & Utilities sector, has been subject to a cybersecurity incident. Ground-truth telemetry indicates the threat activity is attributed to threat actor Akira.
+
+LG Energy Solution was listed on the Akira ransomware extortion leak portal. Threat actor claims exfiltration of 1.67TB of internal data files.
+
+## Compromised Assets & Data Scope
+
+The specific volume of affected customer or organizational records remains under active forensic investigation. Primary affected online infrastructure and perimeter domains include `lgensol.com`.
+
+Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
+
+## Authoritative Directives & Vendor Disclosures
+
+- **Continuous Telemetry Monitoring:** Formal statutory regulatory filings (SEC Form 8-K, State AG portals) and sovereign agency advisories (CISA, NCSC) are continuously monitored via automated ingestion pipeline.
+
+## Timeline
+
+### 2025-11-17 15:16 UTC
+- **Event:** LG Energy Solution Listed on Akira Ransomware Extortion Portal
+- **Verification:** UNVERIFIED CLAIM
+- **Source:** [Akira Ransomware Leak Site Claim](https://www.ransomware.live/id/TEcgRW5lcmd5IFNvbHV0aW9uQGFraXJh)
+
+### 2026-12-07 13:00 UTC
+- **Event:** Press Coverage: Battery giant LG Energy Solution restarts some factories after cyberattack halts production
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Record by Recorded Future Report](https://therecord.media/lg-energy-cyberattack-factories)
+
+### 2026-12-07 07:18 UTC
+- **Event:** Mainstream Media Pickup: LG Energy Solution says it resumes operations at seven plants after cyberattack
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMiywFBVV95cUxOSldBT1VKODZidnh3NFNvVWRzbUdfNFNNZlQ4Y2kzUjNMTGhuWFpmQ1V3ZVZFQ2RQbVdYQzJDN3lhZlJYbmZBT0VEQUhCbmRoMmYtc1dhT1pDSDFxcEc3WnBnMENGNGN1R2RHaC1kYkc1Sjc3b3JRQW5ldVNFV19nbEd4NUtmVzl5RWloYUJ3SWV0eTNKdnpoeGt3WWtHYTVwclZ3SWJJX1N1QXozVDVlOC1zX1oxWWFQUUlRb0VQTFJiVGxSSmFqZThYcw?oc=5)
+
+### 2026-12-07 12:28 UTC
+- **Event:** Press Coverage: LG Energy Solution resumes production at seven plants after global cyberattack
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Security Affairs Report](https://securityaffairs.com/204874/hacking/lg-energy-solution-resumes-production-at-seven-plants-after-global-cyberattack.html)

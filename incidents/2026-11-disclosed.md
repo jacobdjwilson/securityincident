@@ -4,7 +4,7 @@ target: Disclosed
 domain: disclosed.com
 status: CONFIRMED
 first_seen: 2026-11-02
-last_updated: 2026-12-06
+last_updated: 2026-12-07
 threat_actor: PixelLeaks
 summary: Disclosed was listed on the PixelLeaks ransomware extortion leak
   portal. Unverified extortion claim alleging unauthorized network access and
@@ -25,6 +25,7 @@ tags:
   - confirmed
   - cve-2026-133275
   - cve-2026-136858
+  - cve-2026-129817
 industry: Other
 compromised_data:
   - Authentication Credentials
@@ -34,6 +35,7 @@ cve_ids:
   - CVE-2026-76466
   - CVE-2026-133275
   - CVE-2026-136858
+  - CVE-2026-129817
 vendor_advisories:
   - publisher: Disclosed
     advisory_id: N-able Kills Legacy APIs, Patches 17 N-central Zero-Days
@@ -326,3 +328,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Hackers exploit critical JetBrains TeamCity flaw one day after disclosure
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Security Affairs Report](https://securityaffairs.com/204721/hacking/hackers-exploit-critical-jetbrains-teamcity-flaw-one-day-after-disclosure.html)
+
+### 2026-12-07 05:42 UTC
+- **Event:** Press Coverage: Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html)

@@ -4,7 +4,7 @@ target: CrowdStrike
 domain: crowdstrike.com
 status: CONFIRMED
 first_seen: 2024-08-08
-last_updated: 2026-11-23
+last_updated: 2026-12-07
 threat_actor: null
 summary: Healthcare data breach disclosure submitted to federal regulators by
   CrowdStrike.
@@ -90,3 +90,8 @@ Identified categories of compromised data and impacted assets include:
 - **Event:** Mainstream Media Pickup: CrowdStrike to buy Zscaler in $44 billion deal as AI supercharges cyberattacks
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [CNBC Technology Report](https://www.cnbc.com/2026/11/23/crowdstrike-zscaler-aquisition-ai-cyberattacks.html)
+
+### 2026-12-07 14:00 UTC
+- **Event:** Press Coverage: Apereo hacks show how hard an experienced hacker can go with open-source AI tools
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [CyberScoop Report](https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools/)

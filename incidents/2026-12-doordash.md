@@ -4,7 +4,7 @@ target: DoorDash
 domain: doordash.com
 status: DEVELOPING
 first_seen: 2026-12-04
-last_updated: 2026-12-04
+last_updated: 2026-12-07
 threat_actor: null
 summary: Food delivery giant DoorDash said customer contact details and some
   delivery information was accessed after attackers use AI tools to gain initial
@@ -12,6 +12,8 @@ summary: Food delivery giant DoorDash said customer contact details and some
 tags:
   - threat-intel
   - developing
+  - investigative
+  - media-pickup
 compromised_data:
   - Authentication Credentials
 ---
@@ -38,3 +40,13 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** DoorDash Hit by AI Attack, Customer Data Breached
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Infosecurity Magazine Report](https://www.infosecurity-magazine.com/news/doordash-ai-attack-data-breached/)
+
+### 2026-12-07 14:44 UTC
+- **Event:** Press Coverage: DoorDash data breach leaks over 273M customers’ addresses
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [DataBreaches.net Report](https://databreaches.net/2026/12/07/doordash-data-breach-leaks-over-273m-customers-addresses/)
+
+### 2026-12-07 14:51 UTC
+- **Event:** Press Coverage: DoorDash hack allegedly exposed 274 million email addresses
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/)

@@ -4,7 +4,7 @@ target: Boston Scientific
 domain: bostonscientific.com
 status: CONFIRMED
 first_seen: 2026-08-27
-last_updated: 2026-12-01
+last_updated: 2026-12-07
 threat_actor: Unknown / Unattributed
 summary: Medical manufacturer Boston Scientific Corporation filed Form 8-K Item
   1.05 formalizing disclosure of an unauthorized intrusion into corporate IT
@@ -185,9 +185,98 @@ regulatory_filings:
     accession_number: 0000885725-26-000079
     url: https://www.sec.gov/Archives/edgar/data/885725/000088572526000079/0000885725-26-000079-index.htm
     filing_date: 2026-12-01
-    description: Official Form 8-K statutory disclosure filed by Boston Scientific
-      with the U.S. Securities and Exchange Commission (SEC) pursuant to federal
-      securities laws and cybersecurity disclosure rules.
+    description: >-
+      Item 8.01 Other Events.
+
+
+      On December 7, 2026, Boston Scientific Corporation (the "Company")
+      announced that it has entered into a definitive agreement with Merit
+      Medical Systems, Inc. ("Merit Medical") to sell the Company's portfolio of
+      peripheral embolization coils used in interventional procedures for $750
+      million in cash. 
+
+
+      The Company's peripheral embolization coils portfolio includes the
+      EMBOLD&#8482;, IDC&#8482;, INTERLOCK&#8482; and VortX&#8482; product
+      families and certain related assets. These devices are expected to
+      generate approximately $240 million in revenue for the full year 2026 with
+      an operating margin accretive to the Company. The Company will transition
+      manufacturing to Merit Medical over time and will continue to provide
+      support for certain key business processes during the transition period.
+
+
+      The sale of the peripheral embolization coils portfolio will result in a
+      pre-tax cash payment of $750 million to the Company and is expected to
+      close in early 2027, subject to customary regulatory approvals and other
+      closing conditions. The transaction is also contingent upon, and is
+      expected to close concurrent with, the close of the Company's acquisition
+      of Penumbra, Inc.
+
+
+      Cautionary Statement Regarding Forward-Looking Statements
+
+
+      This Form 8-K contains forward-looking statements within the meaning of
+      Section 27A of the Securities Act of 1933 and Section 21E of the
+      Securities Exchange Act of 1934. Forward-looking statements may be
+      identified by words like "anticipate," "expect," "project," "believe,"
+      "plan," "estimate," "intend," "aim," "goal," "target," "continue," "hope,"
+      "may" and similar words. These forward-looking statements are based on our
+      beliefs, assumptions and estimates using information available to us at
+      the time and are not intended to be guarantees of future events or
+      performance. These forward-looking statements include, among other things,
+      statements regarding statements regarding the financial and business
+      impact of the transaction, financial results and impacts of the Company's
+      peripheral embolization coils portfolio for the full year 2026, the
+      closing of the transaction and the timing thereof, and business plans and
+      strategy. If our underlying assumptions turn out to be incorrect, or if
+      certain risks or uncertainties materialize, actual results could vary
+      materially from the expectations and projections expressed or implied by
+      our forward-looking statements. These risks and uncertainties, in some
+      cases, have affected and in the future could affect our ability to
+      implement our business strategy and may cause actual results to differ
+      materially from those contemplated by the forward-looking statements
+      expressed in this press release. As a result, readers are cautioned not to
+      place undue reliance on any of our forward-looking statements.
+
+
+      Risks and uncertainties that may cause such differences include, among
+      other things: economic conditions, including the impact of foreign
+      currency fluctuations; future U.S. and global political, competitive,
+      reimbursement and regulatory conditions, including changing trade and
+      tariff policies; geopolitical conflicts and tensions; manufacturing,
+      distribution and supply chain disruptions and cost increases; disruptions
+      caused by cybersecurity events, including the impacts of the cybersecurity
+      incident first reported on August 26, 2026 on our operations and financial
+      results; disruptions caused by public health emergencies or extreme
+      weather or other climate change-related events; labor shortages and
+      increases in labor costs; variations in outcomes of ongoing and future
+      clinical trials and market studies; new product introductions and the
+      market acceptance of those products; market competition for our products;
+      expected pricing environment; expected procedural volumes; the closing and
+      integration of acquisitions, including the proposed transaction; business
+      disruptions (including disruptions in relationships with employees,
+      customers or suppliers) following the announcement and/or closing of the
+      proposed transaction; demographic trends; intellectual property rights;
+      litigation; financial market conditions; the execution and effect of our
+      prior and new restructuring programs; the execution and effect of our
+      business strategy, including our cost-savings and growth initiatives; our
+      ability to achieve sustainability goals; and future business decisions
+      made by us and our competitors. New risks and uncertainties may arise from
+      time to time and are difficult to predict. All of these factors are
+      difficult or impossible to predict accurately and many of them are beyond
+      our control. For a further list and description of these and other
+      important risks and uncertainties that may affect our future operations,
+      see Part I, Item 1A — Risk Factors in our most recent Annual Report on
+      Form 10-K, which we may update in Part II, Item 1A. Risk Factors in
+      Quarterly Reports on Form 10-Q that we have filed or will file hereafter.
+      We disclaim any intention or obligation to publicly update or revise any
+      forward-looking statements to reflect any change in our expectations or in
+      events, conditions, or circumstances on which those expectations may be
+      based, or that may affect the likelihood that actual results will differ
+      from those contained in the forward-looking statements, except as required
+      by law. This cautionary statement is applicable to all forward-looking
+      statements contained in this press release.
 ---
 
 ## Incident Overview
@@ -253,3 +342,8 @@ In adherence to statutory breach notification mandates, official filings have be
 - **Event:** SEC Form 8-K Item 8.01 Disclosure
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [SEC EDGAR 8-K Item 8.01 Filing (0000885725-26-000079)](https://www.sec.gov/Archives/edgar/data/885725/000088572526000079/0000885725-26-000079-index.htm)
+
+### 2026-12-07 16:00 UTC
+- **Event:** SEC Form 8-K Item 8.01 Disclosure
+- **Verification:** CONFIRMED BY REGULATOR
+- **Source:** [SEC EDGAR 8-K Item 8.01 Filing (0000885725-26-000081)](https://www.sec.gov/Archives/edgar/data/885725/000088572526000081/0000885725-26-000081-index.htm)

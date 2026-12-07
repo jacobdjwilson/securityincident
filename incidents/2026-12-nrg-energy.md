@@ -4,7 +4,7 @@ target: Nrg Energy
 domain: nrgenergy.com
 status: ACKNOWLEDGED
 first_seen: 2026-12-04
-last_updated: 2026-12-04
+last_updated: 2026-12-07
 threat_actor: null
 summary: Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by
   Nrg Energy acknowledging an ongoing investigation or operational disruption.
@@ -15,6 +15,7 @@ tags:
   - general-media
   - developing
   - media-pickup
+  - threat-intel
 regulatory_filings:
   - regulator: SEC
     form: Form 8-K Item 8.01
@@ -150,3 +151,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Mainstream Media Pickup: NRG Energy discloses data breach affecting customers
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeG1sMmxBQjNDNmxJWUV1TXp4Vm92cU16TlVfckh4MWJsRThEemJrTXpFOGRMOUZFbVJvdzNzTG5VUEtaUVhFNjh2QXdDbkJIRS03bGFOX1JZaVFuRkpDUUgyTVE1TkNheTNrSXpIdzd6VVBKNDQ2alU0akJ5Q3JQUTdBZ1dVTDE2cE5oM1BJWDlxVGJsRElsUzA3aVhQaHd1aW9lcHp2dDQ?oc=5)
+
+### 2026-12-07 11:18 UTC
+- **Event:** Press Coverage: NRG Energy discloses data breach exposing customer information
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/)
