@@ -4,7 +4,7 @@ target: Published
 domain: published.com
 status: CONFIRMED
 first_seen: 2026-09-07
-last_updated: 2026-12-06
+last_updated: 2026-12-07
 threat_actor: PixelLeaks
 summary: Published was listed on the PixelLeaks ransomware extortion leak
   portal. Unverified extortion claim alleging unauthorized network access and
@@ -19,6 +19,7 @@ tags:
   - media-pickup
   - investigative
   - confirmed
+  - general-media
 industry: Technology
 compromised_data:
   - Authentication Credentials
@@ -100,3 +101,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: IT: Mooney confirms hacker attack, says no ransom was paid
 - **Verification:** CONFIRMED BY TARGET
 - **Source:** [DataBreaches.net Report](https://databreaches.net/2026/12/06/it-mooney-confirms-hacker-attack-says-no-ransom-was-paid/)
+
+### 2026-12-07 01:47 UTC
+- **Event:** Mainstream Media Pickup: Australia's Woolworths says customer data sample published online after cyber attack
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaG1TZE9pS21XME5BYjYzMms0Y2NVLW1zRHQtSWhmTHJ3SGFmR05ueHp0UmtqajVRdS1PclZDMllIbklFTnZuM2RVSnpGZFBCT3o1dHhVQ3MwM0x2SkFPemkySWpYNF9EN003RDkwS3pkWVNESm84TUtFQTU2cldWMi1qY3hxMkhQejRDWUFQd3B1aHpaX0N5dlktNUJrSDVOWE1mN3c5WW1rR2pVR18zNHc3eVNJaFJEVklQcWVrdnJWZTNGVXVid2pLWGdSQ0lJ?oc=5)
