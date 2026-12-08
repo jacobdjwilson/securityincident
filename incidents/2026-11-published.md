@@ -4,7 +4,7 @@ target: Published
 domain: published.com
 status: CONFIRMED
 first_seen: 2026-09-07
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 threat_actor: PixelLeaks
 summary: Published was listed on the PixelLeaks ransomware extortion leak
   portal. Unverified extortion claim alleging unauthorized network access and
@@ -106,3 +106,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Mainstream Media Pickup: Australia's Woolworths says customer data sample published online after cyber attack
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaG1TZE9pS21XME5BYjYzMms0Y2NVLW1zRHQtSWhmTHJ3SGFmR05ueHp0UmtqajVRdS1PclZDMllIbklFTnZuM2RVSnpGZFBCT3o1dHhVQ3MwM0x2SkFPemkySWpYNF9EN003RDkwS3pkWVNESm84TUtFQTU2cldWMi1qY3hxMkhQejRDWUFQd3B1aHpaX0N5dlktNUJrSDVOWE1mN3c5WW1rR2pVR18zNHc3eVNJaFJEVklQcWVrdnJWZTNGVXVid2pLWGdSQ0lJ?oc=5)
+
+### 2026-12-08 15:30 UTC
+- **Event:** Press Coverage: HashiCorp restricts new software releases after credential theft in its build systems
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [CyberScoop Report](https://cyberscoop.com/hashicorp-restricts-software-releases-ci-cd-credential-theft/)

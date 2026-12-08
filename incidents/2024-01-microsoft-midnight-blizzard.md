@@ -946,3 +946,8 @@ Microsoft disclosed an intrusion by Russian foreign intelligence threat group Mi
 - **Event:** Press Coverage: Microsoft warns of actively exploited Exchange Server zero-day vulnerability
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Security Affairs Report](https://securityaffairs.com/204856/security/microsoft-warns-of-actively-exploited-exchange-server-zero-day-vulnerability.html)
+
+### 2026-12-07 19:07 UTC
+- **Event:** Press Coverage: U.S. CISA adds Microsoft Exchange Server flaw to its Known Exploited Vulnerabilities catalog
+- **Verification:** GOVERNMENT ADVISORY
+- **Source:** [Security Affairs Report](https://securityaffairs.com/204892/hacking/u-s-cisa-adds-microsoft-exchange-server-flaw-to-its-known-exploited-vulnerabilities-catalog.html)

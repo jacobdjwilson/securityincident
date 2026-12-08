@@ -4,8 +4,8 @@ target: Nrg Energy
 domain: nrgenergy.com
 status: ACKNOWLEDGED
 first_seen: 2026-12-04
-last_updated: 2026-12-07
-threat_actor: null
+last_updated: 2026-12-08
+threat_actor: LockBit
 summary: Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by
   Nrg Energy acknowledging an ongoing investigation or operational disruption.
 tags:
@@ -156,3 +156,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: NRG Energy discloses data breach exposing customer information
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/)
+
+### 2026-12-08 09:53 UTC
+- **Event:** Press Coverage: NRG Energy investigates data theft as LockBit threatens to leak Direct Energy data
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Security Affairs Report](https://securityaffairs.com/204919/data-breach/nrg-energy-investigates-data-theft-as-lockbit-threatens-to-leak-direct-energy-data.html)

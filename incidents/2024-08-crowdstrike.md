@@ -95,3 +95,8 @@ Identified categories of compromised data and impacted assets include:
 - **Event:** Press Coverage: Apereo hacks show how hard an experienced hacker can go with open-source AI tools
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [CyberScoop Report](https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools/)
+
+### 2026-12-07 17:50 UTC
+- **Event:** Press Coverage: AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html)

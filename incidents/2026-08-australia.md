@@ -4,7 +4,7 @@ target: Australia
 domain: australia.com
 status: ACKNOWLEDGED
 first_seen: 2026-08-25
-last_updated: 2026-12-03
+last_updated: 2026-12-08
 threat_actor: null
 summary: Australian officials are urging TeamCity customers to patch an actively
   exploited critical flaw, which follows a similar warning from the US
@@ -122,3 +122,28 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Mainstream Media Pickup: Australia's Monash IVF says cyberattack exposed sensitive patient information
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZXhhREd5ODA1SmktcW4yZHQtS0tEeVgwYk5vWVNjZlRYd1NqanRDbXBTdHlZRUI0bGNZdlFITHRfTUhGT0l1SHpHdkIwYjJ4Rk9wU0FsdXh5OXZqM1E4TU5Xc0F0b2NoczFrZXdnaklXVUpzUDlUbG0wU2thOTBsMlA1UzRPSjdydjFHQi0zVVBDM2l1czNiMmRfeWh3R3FCZlVTTFNsWC1sZDNjM19lOVZhQ1RxOWVw?oc=5)
+
+### 2026-12-08 09:57 UTC
+- **Event:** Press Coverage: Australia Post discloses data breach affecting 5 million customers
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/)
+
+### 2026-12-08 08:38 UTC
+- **Event:** Press Coverage: Woolworths shuts down website, online shopping after new breach
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/)
+
+### 2026-12-08 11:35 UTC
+- **Event:** Mainstream Media Pickup: Retail giant Woolworths and Australia Post hit by suspected cyber-attacks
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BBC News Technology Report](https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss)
+
+### 2026-12-08 14:30 UTC
+- **Event:** Press Coverage: Australia Post Breach Hits Five Million Customers and Staff
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Infosecurity Magazine Report](https://www.infosecurity-magazine.com/news/australia-post-breach/)
+
+### 2026-12-08 11:30 UTC
+- **Event:** Press Coverage: Woolworths Australia Website Offline Following Suspected Cyber Incident
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Infosecurity Magazine Report](https://www.infosecurity-magazine.com/news/woolworths-australia-website/)

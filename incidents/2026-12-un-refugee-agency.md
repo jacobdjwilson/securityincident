@@ -12,6 +12,7 @@ summary: A UNHCR spokesperson told Recorded Future News that the data includes
 tags:
   - investigative
   - developing
+  - media-pickup
 compromised_data:
   - Authentication Credentials
 ---
@@ -38,3 +39,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** UN Refugee Agency says 660,000 impacted by data breach
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [The Record by Recorded Future Report](https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees)
+
+### 2026-12-07 19:17 UTC
+- **Event:** Press Coverage: UN Refugee Agency says 660,000 impacted by data breach
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [DataBreaches.net Report](https://databreaches.net/2026/12/07/un-refugee-agency-says-660000-impacted-by-data-breach/)

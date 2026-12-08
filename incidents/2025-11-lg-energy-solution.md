@@ -2,9 +2,9 @@
 id: 2025-11-lg-energy-solution
 target: LG Energy Solution
 domain: lgensol.com
-status: DEVELOPING
+status: ACKNOWLEDGED
 first_seen: 2025-11-17
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 threat_actor: Akira
 summary: LG Energy Solution was listed on the Akira ransomware extortion leak
   portal. Threat actor claims exfiltration of 1.67TB of internal data files.
@@ -18,6 +18,7 @@ tags:
   - media-pickup
   - general-media
   - threat-intel
+  - acknowledged
 industry: Energy & Utilities
 compromised_data:
   - Authentication Credentials
@@ -60,3 +61,18 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: LG Energy Solution resumes production at seven plants after global cyberattack
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Security Affairs Report](https://securityaffairs.com/204874/hacking/lg-energy-solution-resumes-production-at-seven-plants-after-global-cyberattack.html)
+
+### 2026-12-08 12:34 UTC
+- **Event:** Press Coverage: Battery giant LG Energy Solution restarts some factories after cyberattack halts production
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [DataBreaches.net Report](https://databreaches.net/2026/12/08/battery-giant-lg-energy-solution-restarts-some-factories-after-cyberattack-halts-production/)
+
+### 2026-12-07 20:30 UTC
+- **Event:** Press Coverage: LG Energy Solution cyberattack disrupts global production
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/)
+
+### 2026-12-08 10:50 UTC
+- **Event:** Press Coverage: South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [SecurityWeek Report](https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/)

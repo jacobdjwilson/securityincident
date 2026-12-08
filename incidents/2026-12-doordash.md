@@ -4,7 +4,7 @@ target: DoorDash
 domain: doordash.com
 status: DEVELOPING
 first_seen: 2026-12-04
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 threat_actor: null
 summary: Food delivery giant DoorDash said customer contact details and some
   delivery information was accessed after attackers use AI tools to gain initial
@@ -14,6 +14,7 @@ tags:
   - developing
   - investigative
   - media-pickup
+  - general-media
 compromised_data:
   - Authentication Credentials
 ---
@@ -50,3 +51,13 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: DoorDash hack allegedly exposed 274 million email addresses
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/)
+
+### 2026-12-08 08:57 UTC
+- **Event:** Press Coverage: 274 Million Emails Potentially Impacted by DoorDash Data Breach
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [SecurityWeek Report](https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/)
+
+### 2026-12-07 22:05 UTC
+- **Event:** Mainstream Media Pickup: DoorDash linked to breach involving 274 million email addresses, notification service says
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMixAFBVV95cUxPcjlfS2JkMk5RY1RST3NfVFFDM3RvU0N1TldtbFl2dHo4WmZaM2ZvMjhsd1BOSWpxbVlZSjhMRm9EQTV6V0NnVE8zSUpqLXVtTFpab2o5NTVrTngwUW4yOHBvVzBHX1VkamFPYkRoNjlaei1YVkExZENxU2VaRGpjTjJiMmtsc3pxdDNMLThoVThFZ25DdHNEOUw3Nnp2clIwV1pkUm1HWlFhdEZjSmc0OGwwdDk1cU5Pa010ay1WUG55SWxC?oc=5)

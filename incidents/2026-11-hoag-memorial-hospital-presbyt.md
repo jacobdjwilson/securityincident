@@ -4,7 +4,7 @@ target: Hoag Memorial Hospital Presbyterian
 domain: hoagmemorialhospitalpresbyt.com
 status: CONFIRMED
 first_seen: 2026-11-04
-last_updated: 2026-11-04
+last_updated: 2026-12-07
 threat_actor: null
 summary: State of California Department of Justice data breach disclosure notice
   filed by Hoag Memorial Hospital Presbyterian.
@@ -23,6 +23,15 @@ regulatory_filings:
       under California Civil Code § 1798.82 (SB-24), disclosing unauthorized
       access to personal identifiable information of California residents.
     accession_number: sb24-632407
+  - regulator: California Department of Justice
+    form: SB-24 Data Breach Notice (sb24-632407)
+    accession_number: sb24-632407
+    url: https://oag.ca.gov/ecrime/databreach/reports/sb24-632407
+    filing_date: 2026-12-07
+    description: Official statutory data breach notification submitted by Hoag
+      Memorial Hospital Presbyterian to the California Department of Justice
+      under California Civil Code § 1798.82 (SB-24), disclosing unauthorized
+      access to personal identifiable information of California residents.
 compromised_data:
   - Authentication Credentials
 ---
@@ -49,3 +58,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** California Attorney General Data Breach Notice (SB-24)
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [California Attorney General Data Breach Notice (SB-24)](https://oag.ca.gov/ecrime/databreach/reports/sb24-632407)
+
+### 2026-12-07 17:00 UTC
+- **Event:** California Attorney General Data Breach Notice (SB-24)
+- **Verification:** CONFIRMED BY REGULATOR
+- **Source:** [California Attorney General Data Breach Notice (SB-24)](https://oag.ca.gov/ecrime/databreach/reports/sb24-634017)
