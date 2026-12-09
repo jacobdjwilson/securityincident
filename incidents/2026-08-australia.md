@@ -4,7 +4,7 @@ target: Australia
 domain: australia.com
 status: ACKNOWLEDGED
 first_seen: 2026-08-25
-last_updated: 2026-12-08
+last_updated: 2026-12-09
 threat_actor: null
 summary: Australian officials are urging TeamCity customers to patch an actively
   exploited critical flaw, which follows a similar warning from the US
@@ -152,3 +152,28 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Mainstream Media Pickup: Australia's Woolworths says online services remain offline after cyberattack
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMiygFBVV95cUxQV1ZmdmJIV2pGaVdyaVJBZXFFTXRlblkxR3lwUGlfTUJ6eTM5OHZROUROeGFOSS12ckl2SVU4US1SVGlLM09fV2F0bDVSM2huQTc3NnU1U3lSeEVJQVJEcVVad1ZPZmV0SHllY1BSY1AtTGNhTVVmbTF5eEg5S1M0TDhYVEdPODRwYXlVcFJlZW45cXBtMVdOM2p6T3ozZHdBdUZYMjNXMlFTcHN4UDZ0UGtmYUsxT2tFay1WZDRfVjlLNjh3cjgtQldR?oc=5)
+
+### 2026-12-09 13:59 UTC
+- **Event:** Press Coverage: Australia Post Data Breach Impacts 5.3 Million People
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [SecurityWeek Report](https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/)
+
+### 2026-12-09 12:49 UTC
+- **Event:** Mainstream Media Pickup: National Australia Bank says cyberattack disrupts banking services
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMiywFBVV95cUxPeUtYLUUxajZRWmZYSlRRcHUyd0tXbXpTUEQwSFJFc2FjRVFWZUdBd1NsNmNYYVhjQWxfQ2YyT3A4d3JKNUowd2lGUHhXNTM1ODZ1ZHF0UW9QQS1jUnpzZzZJUjliV0dWd3FXNXMyREtvNTJaWi1TckV3bWIzTkdzU0lSMmt4ajk5UUVZekdMVF9GZmtjeVQ4cFBtMUdxR3JYMm9uSVlyZU1sS2hhMEVxTWJLS0pOZUlKdXJ6YVlQRFpsRXZaaXplMXpRdw?oc=5)
+
+### 2026-12-09 07:31 UTC
+- **Event:** Mainstream Media Pickup: Australia's Megaport says 5 of 20 servers compromised in cybersecurity incident
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMivwFBVV95cUxOUG9DemFqX2g2VEJVbXVCSHFHQXY0c3M2ZFZraDl5YWs1UVRaNG1MSXdWSGVsbHJlb1MwbWViYVFTdlJ4U1pNMllpc2VXRjVpY2NjdFJjdnF4YlctcHVndTNpcDlFY25sQVpPX2RKY3EyWmdibkxTMG5VQmw4VkNyRUVsREU5N1hCdXRNQjFiSnp2XzFybHRjWDVrWVBZcE9DMGRXckZxY1FRR0lRX2xDdG9VNzFtYlVvM0M2Q1BZMA?oc=5)
+
+### 2026-12-09 11:01 UTC
+- **Event:** Mainstream Media Pickup: TikTok first company to be fined under Australia's social media ban
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BBC News Technology Report](https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss)
+
+### 2026-12-09 14:31 UTC
+- **Event:** Press Coverage: 5.3 Million People Affected by Australia Post Data Breach
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Security Affairs Report](https://securityaffairs.com/205106/data-breach/5-3-million-people-affected-by-australia-post-data-breach.html)

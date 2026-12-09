@@ -320,6 +320,30 @@ vendor_advisories:
     url: https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes
     description: December's release included patches for two zero-days under active
       exploitation and a critical .Net flaw dubbed "NemesIIS."
+  - publisher: Microsoft
+    advisory_id: Microsoft Ends Year with Patches for 1541 CVEs Including Fou
+    title: Microsoft Ends Year with Patches for 1541 CVEs Including Four Zero Days
+    severity: Critical
+    release_date: 2026-12-09
+    cve_ids: []
+    url: https://www.infosecurity-magazine.com/news/microsoft-ends-year-patches-1541/
+    description: Microsoft fixed 1541 vulnerabilities in its final Patch Tuesday of
+      2026, including four zero-days, taking the year's total security fixes
+      beyond 6600
+  - publisher: Microsoft
+    advisory_id: Microsoft December Patch Tuesday fixes 1,329 vulnerabilities
+    title: Microsoft December Patch Tuesday fixes 1,329 vulnerabilities, including
+      two zero-days
+    severity: Critical
+    release_date: 2026-12-09
+    cve_ids: []
+    url: https://securityaffairs.com/205030/security/microsoft-december-patch-tuesday-fixes-1329-vulnerabilities-including-two-zero-days.html
+    description: Microsoft December Patch Tuesday fixes 1,329 flaws, including two
+      actively exploited vulnerabilities. Microsoft closes out 2026 with a
+      massive Patch Tuesday, addressing 1,329 vulnerabilities across Windows,
+      Office, Exchange Server, Azure, SQL Server and other products. According
+      to the Zero Day Initiative (ZDI), this brings the number of
+      vulnerabilities fixed by Microsoft this year to more […]
 summary: Microsoft disclosed an intrusion by Russian foreign intelligence threat
   group Midnight Blizzard (APT29), accessing senior leadership corporate emails
   and source code.
@@ -342,6 +366,7 @@ tags:
   - acknowledged
   - cve-2026-80325
   - cve-2026-145693
+  - cve-2026-142748
 cve_ids:
   - CVE-2026-96951
   - CVE-2026-104935
@@ -349,6 +374,7 @@ cve_ids:
   - CVE-2026-124194
   - CVE-2026-80325
   - CVE-2026-145693
+  - CVE-2026-142748
 agency_advisories:
   - agency: CISA Cybersecurity Advisories
     advisory_id: CISA Adds Two Known Exploited Vulnerabilities to Catalog
@@ -1018,3 +1044,28 @@ Microsoft disclosed an intrusion by Russian foreign intelligence threat group Mi
 - **Event:** Press Coverage: Final Patch Tuesday of 2026 puts Microsoft on the naughty list with 1,329 CVEs, 2 zero-days
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [The Register Security Report](https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419)
+
+### 2026-12-09 11:00 UTC
+- **Event:** Press Coverage: Emperador ransomware uses new SystemKiller tool to disable security
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/)
+
+### 2026-12-09 09:00 UTC
+- **Event:** Press Coverage: NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/)
+
+### 2026-12-09 11:41 UTC
+- **Event:** Press Coverage: Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [SecurityWeek Report](https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/)
+
+### 2026-12-09 09:00 UTC
+- **Event:** Press Coverage: Microsoft Ends Year with Patches for 1541 CVEs Including Four Zero Days
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Infosecurity Magazine Report](https://www.infosecurity-magazine.com/news/microsoft-ends-year-patches-1541/)
+
+### 2026-12-09 08:09 UTC
+- **Event:** Press Coverage: Microsoft December Patch Tuesday fixes 1,329 vulnerabilities, including two zero-days
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Security Affairs Report](https://securityaffairs.com/205030/security/microsoft-december-patch-tuesday-fixes-1329-vulnerabilities-including-two-zero-days.html)

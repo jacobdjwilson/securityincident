@@ -4,7 +4,7 @@ target: Disclosed
 domain: disclosed.com
 status: CONFIRMED
 first_seen: 2026-11-02
-last_updated: 2026-12-08
+last_updated: 2026-12-09
 threat_actor: PixelLeaks
 summary: Disclosed was listed on the PixelLeaks ransomware extortion leak
   portal. Unverified extortion claim alleging unauthorized network access and
@@ -338,3 +338,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: AGCO cyberattack disrupts manufacturing, delays customer orders
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/)
+
+### 2026-12-09 14:42 UTC
+- **Event:** Press Coverage: Woolworths halts online shopping after second cyberattack, customer data offered on dark web
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Help Net Security Report](https://www.helpnetsecurity.com/2026/12/09/woolworths-data-breach-online-shopping/)
