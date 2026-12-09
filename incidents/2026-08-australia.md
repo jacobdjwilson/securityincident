@@ -147,3 +147,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Woolworths Australia Website Offline Following Suspected Cyber Incident
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Infosecurity Magazine Report](https://www.infosecurity-magazine.com/news/woolworths-australia-website/)
+
+### 2026-12-08 23:50 UTC
+- **Event:** Mainstream Media Pickup: Australia's Woolworths says online services remain offline after cyberattack
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMiygFBVV95cUxQV1ZmdmJIV2pGaVdyaVJBZXFFTXRlblkxR3lwUGlfTUJ6eTM5OHZROUROeGFOSS12ckl2SVU4US1SVGlLM09fV2F0bDVSM2huQTc3NnU1U3lSeEVJQVJEcVVad1ZPZmV0SHllY1BSY1AtTGNhTVVmbTF5eEg5S1M0TDhYVEdPODRwYXlVcFJlZW45cXBtMVdOM2p6T3ozZHdBdUZYMjNXMlFTcHN4UDZ0UGtmYUsxT2tFay1WZDRfVjlLNjh3cjgtQldR?oc=5)

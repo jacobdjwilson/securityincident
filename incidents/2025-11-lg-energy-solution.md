@@ -76,3 +76,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [SecurityWeek Report](https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/)
+
+### 2026-12-07 23:59 UTC
+- **Event:** Mainstream Media Pickup: LG Energy Solution resumes operations at 13 of its 15 plants after cyberattack
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcFlhZ01aWUY1MjBIZjIwN2FLQUdoaDc3OHgzWWg2MFh5d3dpUmxjWEdQT2VreHBXbEJaaU9xSFVaaUd6emk3ZE1wOWt6ejFVRFVtZ2FHQjI2Z2NrWkUzUDliLW1EZU5yZ01aYUlZOWtlVUU5OWxyeTM5OWtGandrZFRLLWoxS2o5YndtSUpqR0NZUHlhQkszMWc3N2dmWE0tb3pfR2drWFdXN2pQdGJ2aUZlQVI0Y2Q2dzVoTF80NE11Zw?oc=5)

@@ -61,3 +61,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Mainstream Media Pickup: DoorDash linked to breach involving 274 million email addresses, notification service says
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMixAFBVV95cUxPcjlfS2JkMk5RY1RST3NfVFFDM3RvU0N1TldtbFl2dHo4WmZaM2ZvMjhsd1BOSWpxbVlZSjhMRm9EQTV6V0NnVE8zSUpqLXVtTFpab2o5NTVrTngwUW4yOHBvVzBHX1VkamFPYkRoNjlaei1YVkExZENxU2VaRGpjTjJiMmtsc3pxdDNMLThoVThFZ25DdHNEOUw3Nnp2clIwV1pkUm1HWlFhdEZjSmc0OGwwdDk1cU5Pa010ay1WUG55SWxC?oc=5)
+
+### 2026-12-08 17:06 UTC
+- **Event:** Press Coverage: DoorDash data breach exposes information on over 273 million customers
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Security Affairs Report](https://securityaffairs.com/204968/data-breach/doordash-data-breach-exposes-information-on-over-273-million-customers.html)

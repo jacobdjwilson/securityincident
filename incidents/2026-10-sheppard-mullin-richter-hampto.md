@@ -17,6 +17,7 @@ tags:
   - ransomware-claim
   - silentransomgroup
   - emerging
+  - washington
 regulatory_filings:
   - regulator: California Department of Justice
     form: SB-24 Data Breach Notice (sb24-630779)
@@ -27,9 +28,19 @@ regulatory_filings:
       California Civil Code § 1798.82 (SB-24), disclosing unauthorized access to
       personal identifiable information of California residents.
     accession_number: sb24-630779
+  - regulator: Washington Attorney General
+    form: RCW 19.255 Data Breach Notice (BreachM25801)
+    accession_number: BreachM25801
+    url: https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachM25801.pdf
+    filing_date: 2026-10-02
+    description: Official statutory data breach notification submitted by Sheppard,
+      Mullin, Richter & Hampton to the Washington State Office of the Attorney
+      General pursuant to RCW 19.255.010, disclosing unauthorized system access
+      impacting 677 residents.
 industry: Professional Services
 compromised_data:
   - Authentication Credentials
+affected_records: 677
 ---
 
 ## Incident Overview
@@ -59,3 +70,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Sheppard, Mullin, Richter & Hampton Listed on SilentRansomGroup Ransomware Extortion Portal
 - **Verification:** UNVERIFIED CLAIM
 - **Source:** [SilentRansomGroup Ransomware Leak Site Claim](https://www.ransomware.live/id/U2hlcHBhcmQsIE11bGxpbiwgUmljaHRlciAmIEhhbXB0b25AU2lsZW50UmFuc29tR3JvdXA=)
+
+### 2026-10-02 16:30 UTC
+- **Event:** Washington State Attorney General Breach Notice (RCW 19.255)
+- **Verification:** CONFIRMED BY REGULATOR
+- **Source:** [Washington State Attorney General Breach Notice (RCW 19.255)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachM25801.pdf)

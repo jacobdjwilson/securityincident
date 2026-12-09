@@ -2,9 +2,9 @@
 id: 2026-11-jpmorgan
 target: JPMorgan
 domain: jpmorgan.com
-status: DEVELOPING
+status: ACKNOWLEDGED
 first_seen: 2026-11-19
-last_updated: 2026-11-20
+last_updated: 2026-12-08
 threat_actor: null
 summary: Ransomware actor N0n has claimed attacks on JPMorgan, Visa and
   Mastercard, reportedly leaking customer data on its dark web site
@@ -14,6 +14,8 @@ tags:
   - investigative
   - media-pickup
   - emerging
+  - general-media
+  - acknowledged
 compromised_data:
   - Authentication Credentials
 ---
@@ -55,3 +57,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: JPMorgan, Visa and Mastercard Report Third-Party Data Breaches After N0n Claims
 - **Verification:** UNVERIFIED CLAIM
 - **Source:** [Security Affairs Report](https://securityaffairs.com/203614/data-breach/jpmorgan-visa-and-mastercard-report-third-party-data-breaches-after-n0n-claims.html)
+
+### 2026-12-08 19:55 UTC
+- **Event:** Mainstream Media Pickup: JPMorgan investigating alleged data breach, finds no evidence of leak
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMiugFBVV95cUxPTVlSOEdrNF9jTk8wQ0RleHU4RVRFVzB0LVBjbWtKb3FrSG95VVMtMWk4b01yMWJKRWJ2cjRjNUlxaE50N2p4RkRHVmxjN0ZlcU9iTmNUaDdwR3l5VFpFUzFFN3o2ejFiYkFXRlhqdXRqdXEwSkN2YlMtTVJBTGtQOTVwOWI0X0FoLUZ2U1YwdDRyeWliNE5TLXVJTUtSamsxOU5FNXBDRnBGS09GX3cxbFlrQjg4MUNVUVE?oc=5)

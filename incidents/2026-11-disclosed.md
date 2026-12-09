@@ -4,7 +4,7 @@ target: Disclosed
 domain: disclosed.com
 status: CONFIRMED
 first_seen: 2026-11-02
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 threat_actor: PixelLeaks
 summary: Disclosed was listed on the PixelLeaks ransomware extortion leak
   portal. Unverified extortion claim alleging unauthorized network access and
@@ -333,3 +333,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html)
+
+### 2026-12-08 21:55 UTC
+- **Event:** Press Coverage: AGCO cyberattack disrupts manufacturing, delays customer orders
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/)

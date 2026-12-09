@@ -4,7 +4,7 @@ target: Microsoft
 domain: microsoft.com
 status: CONFIRMED
 first_seen: 2024-01-12
-last_updated: 2026-12-07
+last_updated: 2026-12-09
 threat_actor: Midnight Blizzard (APT29)
 industry: Technology
 incident_type: Nation-State Password Spray & Cloud Access
@@ -278,6 +278,48 @@ vendor_advisories:
       zero-day in Outlook Web Access, the webmail interface of on-premises
       Exchange Server. The Microsoft advisory provides few details about the
       attacks. Microsoft sums up the situation in […]
+  - publisher: Microsoft
+    advisory_id: Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, fou
+    title: Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days
+    severity: Critical
+    release_date: 2026-12-08
+    cve_ids: []
+    url: https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/
+    description: Today is Microsoft's December 2026 Patch Tuesday, with security
+      updates addressing a record-breaking 1,541 vulnerabilities, including two
+      publicly disclosed flaws and two zero-days exploited in attacks. [...]
+  - publisher: Microsoft
+    advisory_id: Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day
+    title: Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day
+    severity: Critical
+    release_date: 2026-12-09
+    cve_ids: []
+    url: https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/
+    description: Microsoft today released updates to plug more than 1,300 security
+      holes in Windows and related software, the second-largest Patch Tuesday
+      ever for Redmond. The software giant also warned that attackers are
+      exploiting a critical, as-yet unpatched bug in Outlook Web Access to read
+      or send email from vulnerable Exchange Server mailboxes.
+  - publisher: Microsoft
+    advisory_id: Microsoft’s December Patches Fix 1,300 Flaws but Not the Exc
+    title: Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day
+    severity: Critical
+    release_date: 2026-12-08
+    cve_ids: []
+    url: https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/
+    description: Two of the vulnerabilities fixed with the latest Patch Tuesday
+      updates have been publicly disclosed. The post Microsoft’s December
+      Patches Fix 1,300 Flaws but Not the Exchange Zero-Day appeared first on
+      SecurityWeek .
+  - publisher: Microsoft
+    advisory_id: Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes
+    title: Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes
+    severity: Critical
+    release_date: 2026-12-08
+    cve_ids: []
+    url: https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes
+    description: December's release included patches for two zero-days under active
+      exploitation and a critical .Net flaw dubbed "NemesIIS."
 summary: Microsoft disclosed an intrusion by Russian foreign intelligence threat
   group Midnight Blizzard (APT29), accessing senior leadership corporate emails
   and source code.
@@ -951,3 +993,28 @@ Microsoft disclosed an intrusion by Russian foreign intelligence threat group Mi
 - **Event:** Press Coverage: U.S. CISA adds Microsoft Exchange Server flaw to its Known Exploited Vulnerabilities catalog
 - **Verification:** GOVERNMENT ADVISORY
 - **Source:** [Security Affairs Report](https://securityaffairs.com/204892/hacking/u-s-cisa-adds-microsoft-exchange-server-flaw-to-its-known-exploited-vulnerabilities-catalog.html)
+
+### 2026-12-08 19:03 UTC
+- **Event:** Press Coverage: Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/)
+
+### 2026-12-09 00:42 UTC
+- **Event:** Press Coverage: Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Krebs on Security Report](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)
+
+### 2026-12-08 18:58 UTC
+- **Event:** Press Coverage: Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [SecurityWeek Report](https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/)
+
+### 2026-12-08 22:35 UTC
+- **Event:** Press Coverage: Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Dark Reading Report](https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes)
+
+### 2026-12-08 21:46 UTC
+- **Event:** Press Coverage: Final Patch Tuesday of 2026 puts Microsoft on the naughty list with 1,329 CVEs, 2 zero-days
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Register Security Report](https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419)
