@@ -4,7 +4,7 @@ target: LG Energy Solution
 domain: lgensol.com
 status: ACKNOWLEDGED
 first_seen: 2025-11-17
-last_updated: 2026-12-08
+last_updated: 2026-12-09
 threat_actor: Akira
 summary: LG Energy Solution was listed on the Akira ransomware extortion leak
   portal. Threat actor claims exfiltration of 1.67TB of internal data files.
@@ -81,3 +81,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Mainstream Media Pickup: LG Energy Solution resumes operations at 13 of its 15 plants after cyberattack
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcFlhZ01aWUY1MjBIZjIwN2FLQUdoaDc3OHgzWWg2MFh5d3dpUmxjWEdQT2VreHBXbEJaaU9xSFVaaUd6emk3ZE1wOWt6ejFVRFVtZ2FHQjI2Z2NrWkUzUDliLW1EZU5yZ01aYUlZOWtlVUU5OWxyeTM5OWtGandrZFRLLWoxS2o5YndtSUpqR0NZUHlhQkszMWc3N2dmWE0tb3pfR2drWFdXN2pQdGJ2aUZlQVI0Y2Q2dzVoTF80NE11Zw?oc=5)
+
+### 2026-12-09 14:28 UTC
+- **Event:** Mainstream Media Pickup: Battery maker LG Energy Solution resumes operations at all plants after cyberattack
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMizAFBVV95cUxNcVFBTE1rRjFjV2pTVVNyNzA4LXR1SDlCTnE0QnFxLXZ6c1VvMUZ5OVMyNE42NENEa3JWR2Jxa2p4VTV6bDdJU1pEaHoyX2tzbDhhaG5CaW01ck92QjJ6eUozOHN4QzVCd3U0QnhpbnlHcE5pNjRuZk41TUl3c0dST2ppRHEtY29UcnR3eE04U2dsSWRNLUlsSkYxT0h3NjFTendFVjJjWHlYbmlPN2E3a2xXczhRVVRiTlk4eVcxVXpSRXFWdEw3aHJRR1I?oc=5)

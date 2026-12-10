@@ -4,7 +4,7 @@ target: DoorDash
 domain: doordash.com
 status: DEVELOPING
 first_seen: 2026-12-04
-last_updated: 2026-12-08
+last_updated: 2026-12-10
 threat_actor: null
 summary: Food delivery giant DoorDash said customer contact details and some
   delivery information was accessed after attackers use AI tools to gain initial
@@ -66,3 +66,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: DoorDash data breach exposes information on over 273 million customers
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Security Affairs Report](https://securityaffairs.com/204968/data-breach/doordash-data-breach-exposes-information-on-over-273-million-customers.html)
+
+### 2026-12-10 02:21 UTC
+- **Event:** Press Coverage: Australian minister likens cyberattacks to wildfires: manageable but inevitable
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Register Security Report](https://www.theregister.com/security/2026/12/10/australian-minister-likens-cyberattacks-to-wildfires-manageable-but-inevitable/5315760)

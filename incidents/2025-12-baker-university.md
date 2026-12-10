@@ -4,7 +4,7 @@ target: Baker University
 domain: bakeruniversity.com
 status: CONFIRMED
 first_seen: 2025-12-19
-last_updated: 2025-12-19
+last_updated: 2026-12-09
 threat_actor: null
 summary: State of California Department of Justice data breach disclosure notice
   filed by Baker University.
@@ -13,6 +13,8 @@ tags:
   - state-ag
   - california
   - confirmed
+  - investigative
+  - media-pickup
 regulatory_filings:
   - regulator: California Department of Justice
     form: SB-24 Data Breach Notice (sb24-616031)
@@ -49,3 +51,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** California Attorney General Data Breach Notice (SB-24)
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [California Attorney General Data Breach Notice (SB-24)](https://oag.ca.gov/ecrime/databreach/reports/sb24-616031)
+
+### 2026-12-09 20:32 UTC
+- **Event:** Press Coverage: Kansas attorney general settles data breach lawsuit with Baker University for $50,000
+- **Verification:** CONFIRMED BY REGULATOR
+- **Source:** [DataBreaches.net Report](https://databreaches.net/2026/12/09/kansas-attorney-general-settles-data-breach-lawsuit-with-baker-university-for-50000/)

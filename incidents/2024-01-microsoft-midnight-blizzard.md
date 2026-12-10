@@ -4,7 +4,7 @@ target: Microsoft
 domain: microsoft.com
 status: CONFIRMED
 first_seen: 2024-01-12
-last_updated: 2026-12-09
+last_updated: 2026-12-10
 threat_actor: Midnight Blizzard (APT29)
 industry: Technology
 incident_type: Nation-State Password Spray & Cloud Access
@@ -367,6 +367,7 @@ tags:
   - cve-2026-80325
   - cve-2026-145693
   - cve-2026-142748
+  - cve-2026-23871
 cve_ids:
   - CVE-2026-96951
   - CVE-2026-104935
@@ -375,6 +376,7 @@ cve_ids:
   - CVE-2026-80325
   - CVE-2026-145693
   - CVE-2026-142748
+  - CVE-2026-23871
 agency_advisories:
   - agency: CISA Cybersecurity Advisories
     advisory_id: CISA Adds Two Known Exploited Vulnerabilities to Catalog
@@ -1069,3 +1071,18 @@ Microsoft disclosed an intrusion by Russian foreign intelligence threat group Mi
 - **Event:** Press Coverage: Microsoft December Patch Tuesday fixes 1,329 vulnerabilities, including two zero-days
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Security Affairs Report](https://securityaffairs.com/205030/security/microsoft-december-patch-tuesday-fixes-1329-vulnerabilities-including-two-zero-days.html)
+
+### 2026-12-10 07:35 UTC
+- **Event:** Press Coverage: Critical NemesIIS Microsoft flaw now widely exploited in attacks
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/)
+
+### 2026-12-10 11:01 UTC
+- **Event:** Mainstream Media Pickup: Labour party confirms its systems were hit by ‘cyber incident’
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Guardian Technology Report](https://www.theguardian.com/uk-news/2026/dec/10/labour-party-cyber-security-attack-internal-systems)
+
+### 2026-12-10 08:15 UTC
+- **Event:** Press Coverage: U.S. CISA adds WhatsApp, Linux Kernel, Microsoft .NET Framework, F5, and Cisco Secure Email Gateway flaws to its Known Exploited Vulnerabilities catalog
+- **Verification:** GOVERNMENT ADVISORY
+- **Source:** [Security Affairs Report](https://securityaffairs.com/205132/security/u-s-cisa-adds-whatsapp-linux-kernel-microsoft-net-framework-f5-and-cisco-secure-email-gateway-flaws-to-its-known-exploited-vulnerabilities-catalog.html)

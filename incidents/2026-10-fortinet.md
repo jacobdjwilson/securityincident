@@ -4,7 +4,7 @@ target: Fortinet
 domain: fortinet.com
 status: CONFIRMED
 first_seen: 2026-08-12
-last_updated: 2026-11-25
+last_updated: 2026-12-10
 threat_actor: null
 summary: Fortinet is warning customers of a critical FortiMail vulnerability,
   tracked as CVE-2026-104286, that is being actively exploited in zero-day
@@ -19,10 +19,12 @@ tags:
   - cve-2025-61624
   - cve-2026-102764
   - acknowledged
+  - cve-2026-147577
 cve_ids:
   - CVE-2026-104286
   - CVE-2025-61624
   - CVE-2026-102764
+  - CVE-2026-147577
 vendor_advisories:
   - publisher: Fortinet
     advisory_id: Fortinet FortiMail Advisory
@@ -147,3 +149,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Maritime industry faces growing cyber threats as 50 ships targeted
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Security Affairs Report](https://securityaffairs.com/203918/intelligence/maritime-industry-faces-growing-cyber-threats-as-50-ships-targeted.html)
+
+### 2026-12-10 11:32 UTC
+- **Event:** Press Coverage: Fortinet Warns of Exploited FortiManager Vulnerability
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [SecurityWeek Report](https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/)

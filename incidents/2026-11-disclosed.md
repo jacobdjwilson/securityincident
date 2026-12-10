@@ -343,3 +343,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Woolworths halts online shopping after second cyberattack, customer data offered on dark web
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Help Net Security Report](https://www.helpnetsecurity.com/2026/12/09/woolworths-data-breach-online-shopping/)
+
+### 2026-12-09 23:05 UTC
+- **Event:** Press Coverage: HashiCorp confirms Terraform cloud breach, suspends services
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/)
