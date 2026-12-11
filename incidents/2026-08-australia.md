@@ -2,9 +2,9 @@
 id: 2026-08-australia
 target: Australia
 domain: australia.com
-status: ACKNOWLEDGED
+status: CONFIRMED
 first_seen: 2026-08-25
-last_updated: 2026-12-09
+last_updated: 2026-12-11
 threat_actor: null
 summary: Australian officials are urging TeamCity customers to patch an actively
   exploited critical flaw, which follows a similar warning from the US
@@ -16,6 +16,7 @@ tags:
   - general-media
   - investigative
   - acknowledged
+  - confirmed
 compromised_data:
   - Authentication Credentials
 ---
@@ -182,3 +183,23 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Mainstream Media Pickup: Australia latest victim in global surge of AI-fuelled hacks
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMisgFBVV95cUxOSWNhOVhpV0stNl9MaHF6S2MtRW9nVDY5QVBweW1CdHp5NVBwS0dJektiM25NSkt1UC1tdHhyS2ZjZFUtYjdSOEpycDh6dHByZ1pCWVdnY29JUWRTaC1pOHFoeURNREVmZ3VZNjZhcHhMZjZVb2NuVzgzTlY1VU93bDlyM1Z1WW1OQkFaNnB1TFprSjZKYTVJbnFOa192ekJ1RDVsdzYxU0RuUW54dVNzVlVR?oc=5)
+
+### 2026-12-11 13:31 UTC
+- **Event:** Mainstream Media Pickup: Australia PM to meet AI CEOs as cyberattack surge threatens economy
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMirwFBVV95cUxPVUlBME1RNnRCcVJ4LTRRWERYRHNDZDctTU9MN3JyMW00bUdGN2ZQQ1J4TUhZQmZtc2xqRGFfdFpQZmlMNWQxZUhnazhkM0lJY2g4VHdySmdLY2hSX1NkMEo5bmJ5ZmJJUE9QZWJ2VTJhSnEtc1hTNGFBUWhmR29KYTZxcmZEUzJvNWt6WkVrNVdXd0s0MWtzRmxXQWhQSmNkaVNwaWl4MG0tcFZrRDdB?oc=5)
+
+### 2026-12-11 13:25 UTC
+- **Event:** Mainstream Media Pickup: Australia's David Jones reports cyber leak of customer data
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUmRyLWJqTWxVY2NlaU82X2hmcno1czlVTFVCbjRKTGtfcVlkSGJlVS1qNmJLS3MySHlsTW9fb3ZkalY5QXJrRW56c3FrRDNSdW5DdmhHWF9MUnUtTDVNS05RMXFUc3EtcUowMHlDTy1lVFRfQko5MnVTV0lfZ0lwUnJscmptaVJTNVh6TlB0M25IMklrS2tXci1EODBkSjZlcGtycURKcmowRlBkbHd5N3gxZExEMTVoZE1lVTZwX2pGMEtmUUhwcA?oc=5)
+
+### 2026-12-11 01:56 UTC
+- **Event:** Mainstream Media Pickup: Revealed: Woolworths cyber-attack far greater than reported, with CCTV and checks on hot chickens hit
+- **Verification:** CONFIRMED BY REGULATOR
+- **Source:** [The Guardian Technology Report](https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff)
+
+### 2026-12-11 14:00 UTC
+- **Event:** Mainstream Media Pickup: Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Guardian Technology Report](https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks)

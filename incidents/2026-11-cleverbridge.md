@@ -2,9 +2,9 @@
 id: 2026-11-cleverbridge
 target: Cleverbridge
 domain: cleverbridge.com
-status: DEVELOPING
+status: CONFIRMED
 first_seen: 2026-11-22
-last_updated: 2026-11-23
+last_updated: 2026-12-10
 threat_actor: null
 summary: E-commerce platform Cleverbridge is warning that hackers breached its
   systems and stole customers' payment card information, including credit card
@@ -13,9 +13,23 @@ tags:
   - threat-intel
   - developing
   - media-pickup
+  - regulatory
+  - state-ag
+  - california
+  - confirmed
 compromised_data:
   - Financial & Banking Data
   - Authentication Credentials
+regulatory_filings:
+  - regulator: California Department of Justice
+    form: SB-24 Data Breach Notice (sb24-634150)
+    accession_number: sb24-634150
+    url: https://oag.ca.gov/ecrime/databreach/reports/sb24-634150
+    filing_date: 2026-12-10
+    description: Official statutory data breach notification submitted by
+      Cleverbridge to the California Department of Justice under California
+      Civil Code § 1798.82 (SB-24), disclosing unauthorized access to personal
+      identifiable information of California residents.
 ---
 
 ## Incident Overview
@@ -55,3 +69,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Cleverbridge alerts customers that hackers stole their credit card and CVV numbers
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Help Net Security Report](https://www.helpnetsecurity.com/2026/11/23/cleverbridge-data-breach-card-numbers-cvv/)
+
+### 2026-12-10 17:00 UTC
+- **Event:** California Attorney General Data Breach Notice (SB-24)
+- **Verification:** CONFIRMED BY REGULATOR
+- **Source:** [California Attorney General Data Breach Notice (SB-24)](https://oag.ca.gov/ecrime/databreach/reports/sb24-634150)

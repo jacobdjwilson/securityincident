@@ -4,7 +4,7 @@ target: Disclosed
 domain: disclosed.com
 status: CONFIRMED
 first_seen: 2026-11-02
-last_updated: 2026-12-09
+last_updated: 2026-12-11
 threat_actor: PixelLeaks
 summary: Disclosed was listed on the PixelLeaks ransomware extortion leak
   portal. Unverified extortion claim alleging unauthorized network access and
@@ -348,3 +348,18 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: HashiCorp confirms Terraform cloud breach, suspends services
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/)
+
+### 2026-12-10 13:55 UTC
+- **Event:** Press Coverage: At Least 100,000 Were Compromised in Recent Hack of F.B.I., Lawmaker Says
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [DataBreaches.net Report](https://databreaches.net/2026/12/10/at-least-100000-were-compromised-in-recent-hack-of-f-b-i-lawmaker-says/)
+
+### 2026-12-11 20:16 UTC
+- **Event:** Press Coverage: Ryanair data breach at payment provider impacts 500,000 passengers
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/)
+
+### 2026-12-10 16:35 UTC
+- **Event:** Press Coverage: Frontier AI agents keep mum about past indiscretions
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Register Security Report](https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839)

@@ -4,7 +4,7 @@ target: Fortinet
 domain: fortinet.com
 status: CONFIRMED
 first_seen: 2026-08-12
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 threat_actor: null
 summary: Fortinet is warning customers of a critical FortiMail vulnerability,
   tracked as CVE-2026-104286, that is being actively exploited in zero-day
@@ -20,11 +20,15 @@ tags:
   - cve-2026-102764
   - acknowledged
   - cve-2026-147577
+  - cve-2026-0342
+  - cve-2026-105519
 cve_ids:
   - CVE-2026-104286
   - CVE-2025-61624
   - CVE-2026-102764
   - CVE-2026-147577
+  - CVE-2026-0342
+  - CVE-2026-105519
 vendor_advisories:
   - publisher: Fortinet
     advisory_id: Fortinet FortiMail Advisory
@@ -43,6 +47,21 @@ vendor_advisories:
     url: https://www.fortiguard.com/psirt
     description: Official vendor security advisory disclosing critical remote
       command execution vulnerability affecting FortiMail appliances.
+  - publisher: Fortinet
+    advisory_id: Fortinet Fixes Critical FortiManager Flaw Exploited in the W
+    title: Fortinet Fixes Critical FortiManager Flaw Exploited in the Wild
+    severity: Critical
+    release_date: 2026-12-10
+    cve_ids:
+      - CVE-2026-147577
+    url: https://securityaffairs.com/205197/hacking/fortinet-fixes-critical-fortimanager-flaw-exploited-in-the-wild.html
+    description: Fortinet patches an actively exploited critical flaw in
+      FortiManager and FortiAnalyzer, urging users to update and check for
+      compromise. Fortinet released security updates to address a critical
+      vulnerability, tracked as CVE-2026-147577 (CVSS score 9.6), in
+      FortiManager and FortiAnalyzer that attackers are already exploiting in
+      the wild. The flaw allows unauthenticated attackers to execute
+      unauthorized code […]
 compromised_data:
   - Authentication Credentials
 agency_advisories:
@@ -154,3 +173,18 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Fortinet Warns of Exploited FortiManager Vulnerability
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [SecurityWeek Report](https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/)
+
+### 2026-12-10 23:15 UTC
+- **Event:** Press Coverage: Exposed ransomware server reveals 238 compromised FortiGate firewalls
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/)
+
+### 2026-12-11 07:45 UTC
+- **Event:** Press Coverage: U.S. CISA adds JetBrains TeamCity, Fortinet, and Palo Alto Networks PAN-OS flaws to its Known Exploited Vulnerabilities catalog
+- **Verification:** GOVERNMENT ADVISORY
+- **Source:** [Security Affairs Report](https://securityaffairs.com/205223/hacking/u-s-cisa-adds-jetbrains-teamcity-fortinet-and-palo-alto-networks-pan-os-flaws-to-its-known-exploited-vulnerabilities-catalog.html)
+
+### 2026-12-10 19:20 UTC
+- **Event:** Press Coverage: Fortinet Fixes Critical FortiManager Flaw Exploited in the Wild
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Security Affairs Report](https://securityaffairs.com/205197/hacking/fortinet-fixes-critical-fortimanager-flaw-exploited-in-the-wild.html)

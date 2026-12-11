@@ -4,7 +4,7 @@ target: Palo Alto Networks
 domain: paloaltonetworks.com
 status: DEVELOPING
 first_seen: 2026-10-14
-last_updated: 2026-11-25
+last_updated: 2026-12-10
 threat_actor: Qilin
 summary: Palo Alto Networks has released security updates for a high-severity
   PAN-OS RCE zero-day, tracked as CVE-2026-0322, that has been exploited in
@@ -22,6 +22,7 @@ tags:
   - cve-2026-0257
   - cve-2026-123633
   - cve-2026-123007
+  - cve-2026-0342
 cve_ids:
   - CVE-2026-0322
   - CVE-2026-76519
@@ -30,6 +31,7 @@ cve_ids:
   - CVE-2026-0257
   - CVE-2026-123633
   - CVE-2026-123007
+  - CVE-2026-0342
 compromised_data:
   - Authentication Credentials
 agency_advisories:
@@ -176,3 +178,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Palo Alto Networks warns of Fragnesia flaw exploited in PAN-OS attacks
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/palo-alto-networks-warns-of-fragnesia-flaw-exploited-in-pan-os-attacks/)
+
+### 2026-12-10 18:18 UTC
+- **Event:** Press Coverage: Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html)

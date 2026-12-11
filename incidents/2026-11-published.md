@@ -4,7 +4,7 @@ target: Published
 domain: published.com
 status: CONFIRMED
 first_seen: 2026-09-07
-last_updated: 2026-12-08
+last_updated: 2026-12-11
 threat_actor: PixelLeaks
 summary: Published was listed on the PixelLeaks ransomware extortion leak
   portal. Unverified extortion claim alleging unauthorized network access and
@@ -111,3 +111,13 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: HashiCorp restricts new software releases after credential theft in its build systems
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [CyberScoop Report](https://cyberscoop.com/hashicorp-restricts-software-releases-ci-cd-credential-theft/)
+
+### 2026-12-11 10:58 UTC
+- **Event:** Press Coverage: GitHub says hackers breached 4,300 internal repos in May incident
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/)
+
+### 2026-12-11 07:19 UTC
+- **Event:** Press Coverage: Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html)

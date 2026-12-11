@@ -4,7 +4,7 @@ target: U.S. Department of Defense (Pentagon)
 domain: defense.gov
 status: ACKNOWLEDGED
 first_seen: 2026-09-26
-last_updated: 2026-10-29
+last_updated: 2026-12-11
 threat_actor: Unattributed
 summary: Disclosed a network intrusion
 tags:
@@ -83,3 +83,13 @@ In adherence to statutory breach notification mandates, official filings have be
 - **Event:** Mainstream Media Pickup: Pentagon probes base freezer failures as suspected cyberattack, sources say
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHcW50T0wwRmU5TEpaWHBjUVoxMi1iOFpXdmJVVW1MS09JYmNaMVk5OE9iWXhjNEFPS1o1VlBXcDRpNVozQ0ljZXg4RjM3dF8yUW9oQ1NFTjNyS096ODl4S0xWNHNadUU?oc=5)
+
+### 2026-12-11 07:04 UTC
+- **Event:** Press Coverage: Hackers reportedly breach US Cyber Command, target Pentagon
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/)
+
+### 2026-12-11 11:13 UTC
+- **Event:** Press Coverage: Foreign Nation-State Actors Reportedly Breaches Two US Cyber Command Networks
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Security Affairs Report](https://securityaffairs.com/205256/intelligence/foreign-nation-state-actors-reportedly-breaches-two-us-cyber-command-networks.html)

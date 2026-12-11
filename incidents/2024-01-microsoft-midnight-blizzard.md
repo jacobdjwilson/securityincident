@@ -4,7 +4,7 @@ target: Microsoft
 domain: microsoft.com
 status: CONFIRMED
 first_seen: 2024-01-12
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 threat_actor: Midnight Blizzard (APT29)
 industry: Technology
 incident_type: Nation-State Password Spray & Cloud Access
@@ -344,6 +344,17 @@ vendor_advisories:
       Office, Exchange Server, Azure, SQL Server and other products. According
       to the Zero Day Initiative (ZDI), this brings the number of
       vulnerabilities fixed by Microsoft this year to more […]
+  - publisher: Microsoft
+    advisory_id: Microsoft releases emergency patch for new IIS zero-day expl
+    title: Microsoft releases emergency patch for new IIS zero-day exploited in
+      attacks
+    severity: Critical
+    release_date: 2026-12-10
+    cve_ids: []
+    url: https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/
+    description: Microsoft has released emergency out-of-band security updates to
+      patch a new critical Internet Information Services (IIS) vulnerability
+      that attackers exploited in zero-day attacks. [...]
 summary: Microsoft disclosed an intrusion by Russian foreign intelligence threat
   group Midnight Blizzard (APT29), accessing senior leadership corporate emails
   and source code.
@@ -368,6 +379,8 @@ tags:
   - cve-2026-145693
   - cve-2026-142748
   - cve-2026-23871
+  - cve-2026-145705
+  - cve-2026-105519
 cve_ids:
   - CVE-2026-96951
   - CVE-2026-104935
@@ -377,6 +390,8 @@ cve_ids:
   - CVE-2026-145693
   - CVE-2026-142748
   - CVE-2026-23871
+  - CVE-2026-145705
+  - CVE-2026-105519
 agency_advisories:
   - agency: CISA Cybersecurity Advisories
     advisory_id: CISA Adds Two Known Exploited Vulnerabilities to Catalog
@@ -1086,3 +1101,58 @@ Microsoft disclosed an intrusion by Russian foreign intelligence threat group Mi
 - **Event:** Press Coverage: U.S. CISA adds WhatsApp, Linux Kernel, Microsoft .NET Framework, F5, and Cisco Secure Email Gateway flaws to its Known Exploited Vulnerabilities catalog
 - **Verification:** GOVERNMENT ADVISORY
 - **Source:** [Security Affairs Report](https://securityaffairs.com/205132/security/u-s-cisa-adds-whatsapp-linux-kernel-microsoft-net-framework-f5-and-cisco-secure-email-gateway-flaws-to-its-known-exploited-vulnerabilities-catalog.html)
+
+### 2026-12-10 13:54 UTC
+- **Event:** Press Coverage: Critical NemesIIS Microsoft flaw now widely exploited in attacks
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [DataBreaches.net Report](https://databreaches.net/2026/12/10/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/)
+
+### 2026-12-10 20:18 UTC
+- **Event:** Press Coverage: Microsoft releases emergency patch for new IIS zero-day exploited in attacks
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/)
+
+### 2026-12-11 08:56 UTC
+- **Event:** Press Coverage: Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [SecurityWeek Report](https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/)
+
+### 2026-12-11 13:37 UTC
+- **Event:** Press Coverage: Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html)
+
+### 2026-12-11 12:00 UTC
+- **Event:** Press Coverage: GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html)
+
+### 2026-12-11 09:19 UTC
+- **Event:** Press Coverage: SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html)
+
+### 2026-12-11 05:03 UTC
+- **Event:** Press Coverage: Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html)
+
+### 2026-12-11 18:26 UTC
+- **Event:** Press Coverage: NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Dark Reading Report](https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys)
+
+### 2026-12-11 15:29 UTC
+- **Event:** Mainstream Media Pickup: Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [CNBC Technology Report](https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html)
+
+### 2026-12-11 13:15 UTC
+- **Event:** Press Coverage: China-Linked Hackers Exploit Microsoft SharePoint Bug Two Months Before Patch
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Infosecurity Magazine Report](https://www.infosecurity-magazine.com/news/china-hackers-exploit-microsoft/)
+
+### 2026-12-11 10:30 UTC
+- **Event:** Press Coverage: Microsoft rushes out emergency patch for new exploited IIS vulnerability (CVE-2026-105519)
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Help Net Security Report](https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/)

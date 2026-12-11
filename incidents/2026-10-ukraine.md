@@ -4,8 +4,8 @@ target: Ukraine
 domain: ukraine.com
 status: DEVELOPING
 first_seen: 2026-10-26
-last_updated: 2026-11-19
-threat_actor: null
+last_updated: 2026-12-11
+threat_actor: BlackSuit
 summary: CERT-UA says it has identified cases in which hackers compromised Dahua
   internet-connected cameras and video recorders, changed their settings and
   created unauthorized user accounts.
@@ -91,3 +91,18 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Ukraine arrests key members of ransomware gang that extorted $40.5 million posing as IT support
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Help Net Security Report](https://www.helpnetsecurity.com/2026/11/19/ukraine-ransomware-gang-arrests-fake-it-support-calls/)
+
+### 2026-12-10 14:05 UTC
+- **Event:** Press Coverage: German police dismantle Chaos ransomware network in “Operation Checkmate,” four arrested in Ukraine
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [DataBreaches.net Report](https://databreaches.net/2026/12/10/german-police-dismantle-chaos-ransomware-network-in-operation-checkmate-four-arrested-in-ukraine/)
+
+### 2026-12-11 12:15 UTC
+- **Event:** Press Coverage: Authorities Dismantle Chaos Ransomware Infrastructure
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [SecurityWeek Report](https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/)
+
+### 2026-12-11 19:15 UTC
+- **Event:** Press Coverage: Operation Checkmate Disrupts Chaos Ransomware Network Linked to 670 Victims
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Security Affairs Report](https://securityaffairs.com/205293/cyber-crime/operation-checkmate-disrupts-chaos-ransomware-network-linked-to-670-victims.html)
