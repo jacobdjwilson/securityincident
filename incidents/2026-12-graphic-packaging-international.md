@@ -2,9 +2,9 @@
 id: 2026-12-graphic-packaging-international
 target: Graphic Packaging International
 domain: graphicpkg.com
-status: EMERGING
+status: CONFIRMED
 first_seen: 2026-12-05
-last_updated: 2026-12-05
+last_updated: 2026-12-11
 threat_actor: Takahashi
 summary: "Graphic Packaging International was listed on the Takahashi ransomware
   extortion leak portal. 31,745 employees · 25,559 SSNs · 25,636 DOB · 24,965
@@ -15,12 +15,26 @@ tags:
   - ransomware-claim
   - takahashi
   - emerging
+  - regulatory
+  - state-ag
+  - california
+  - confirmed
 industry: Manufacturing
 affected_records: 31745
 compromised_data:
   - Social Security Numbers (SSNs)
   - Authentication Credentials
   - Customer / Employee PII
+regulatory_filings:
+  - regulator: California Department of Justice
+    form: SB-24 Data Breach Notice (sb24-634277)
+    accession_number: sb24-634277
+    url: https://oag.ca.gov/ecrime/databreach/reports/sb24-634277
+    filing_date: 2026-12-11
+    description: Official statutory data breach notification submitted by Graphic
+      Packaging International to the California Department of Justice under
+      California Civil Code § 1798.82 (SB-24), disclosing unauthorized access to
+      personal identifiable information of California residents.
 ---
 
 ## Incident Overview
@@ -45,3 +59,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Graphic Packaging International Listed on Takahashi Ransomware Extortion Portal
 - **Verification:** UNVERIFIED CLAIM
 - **Source:** [Takahashi Ransomware Leak Site Claim](https://www.ransomware.live/id/R3JhcGhpYyBQYWNrYWdpbmcgSW50ZXJuYXRpb25hbEB0YWthaGFzaGk=)
+
+### 2026-12-11 17:00 UTC
+- **Event:** California Attorney General Data Breach Notice (SB-24)
+- **Verification:** CONFIRMED BY REGULATOR
+- **Source:** [California Attorney General Data Breach Notice (SB-24)](https://oag.ca.gov/ecrime/databreach/reports/sb24-634277)

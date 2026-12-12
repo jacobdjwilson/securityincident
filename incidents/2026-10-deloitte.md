@@ -2,9 +2,9 @@
 id: 2026-10-deloitte
 target: Deloitte
 domain: deloitte.com
-status: EMERGING
+status: CONFIRMED
 first_seen: 2026-10-09
-last_updated: 2026-10-09
+last_updated: 2026-12-11
 threat_actor: Thegentlemen
 summary: Deloitte was listed on the Thegentlemen ransomware extortion leak
   portal. Unverified extortion claim alleging unauthorized network access and
@@ -14,9 +14,23 @@ tags:
   - ransomware-claim
   - thegentlemen
   - emerging
+  - regulatory
+  - state-ag
+  - california
+  - confirmed
 industry: Professional Services
 compromised_data:
   - Authentication Credentials
+regulatory_filings:
+  - regulator: California Department of Justice
+    form: SB-24 Data Breach Notice (sb24-634281)
+    accession_number: sb24-634281
+    url: https://oag.ca.gov/ecrime/databreach/reports/sb24-634281
+    filing_date: 2026-12-11
+    description: Official statutory data breach notification submitted by Deloitte
+      to the California Department of Justice under California Civil Code §
+      1798.82 (SB-24), disclosing unauthorized access to personal identifiable
+      information of California residents.
 ---
 
 ## Incident Overview
@@ -41,3 +55,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Deloitte Listed on Thegentlemen Ransomware Extortion Portal
 - **Verification:** UNVERIFIED CLAIM
 - **Source:** [Thegentlemen Ransomware Leak Site Claim](https://www.ransomware.live/id/RGVsb2l0dGVAdGhlZ2VudGxlbWVu)
+
+### 2026-12-11 17:00 UTC
+- **Event:** California Attorney General Data Breach Notice (SB-24)
+- **Verification:** CONFIRMED BY REGULATOR
+- **Source:** [California Attorney General Data Breach Notice (SB-24)](https://oag.ca.gov/ecrime/databreach/reports/sb24-634281)
