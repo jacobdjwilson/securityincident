@@ -4,7 +4,7 @@ target: Microsoft
 domain: microsoft.com
 status: CONFIRMED
 first_seen: 2024-01-12
-last_updated: 2026-12-11
+last_updated: 2026-12-14
 threat_actor: Midnight Blizzard (APT29)
 industry: Technology
 incident_type: Nation-State Password Spray & Cloud Access
@@ -1156,3 +1156,48 @@ Microsoft disclosed an intrusion by Russian foreign intelligence threat group Mi
 - **Event:** Press Coverage: Microsoft rushes out emergency patch for new exploited IIS vulnerability (CVE-2026-105519)
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Help Net Security Report](https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/)
+
+### 2026-12-14 17:35 UTC
+- **Event:** Press Coverage: Microsoft’s NemesIIS nightmare deepens as ransomware crews pile on
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [DataBreaches.net Report](https://databreaches.net/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-on/)
+
+### 2026-12-14 10:03 UTC
+- **Event:** Press Coverage: Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html)
+
+### 2026-12-14 12:52 UTC
+- **Event:** Mainstream Media Pickup: Microsoft outage hits India's IndiGo, disrupting hundreds of flights
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMitAFBVV95cUxQaXJhT0FDcFFwTU55NjFXbndhYnRQTWpCUnhhYnY2WkVWdDRFUHNWS0dqZWNBZDJOLVZhODVqZDgwcHRnWklEZ0ZudEhJTDJQdFdRSzlkZEcyXzJLZ2FyNXVyNF93dDlSTnhnd2wxYjltZHRZZkhHMkVNanlQUmVDbVFjY1JueE1JYVFHTmZrOGY2UWFFMWRlSGYwVHhZeVZ3Mzhxb1pFWXdiTC1rRTg2Skt2bWU?oc=5)
+
+### 2026-12-14 14:31 UTC
+- **Event:** Press Coverage: Microsoft's NemesIIS nightmare deepens as ransomware crews pile in
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Register Security Report](https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408)
+
+### 2026-12-14 12:34 UTC
+- **Event:** Press Coverage: UK nuclear fusion agency pulls plug on Microsoft services after cyberattack
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Register Security Report](https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366)
+
+### 2026-12-14 12:18 UTC
+- **Event:** Press Coverage: NemesIIS attacks escalate to ransomware, AI-driven intrusions at US government servers
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Help Net Security Report](https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/)
+
+### 2026-12-14 10:05 UTC
+- **Event:** Press Coverage: Cyber incident disrupts Microsoft services at UK’s nuclear fusion research agency
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Help Net Security Report](https://www.helpnetsecurity.com/2026/12/14/uk-atomic-energy-authority-cyber-incident-microsoft-services/)
+
+### 2026-12-14 19:25 UTC
+- **Event:** Press Coverage: Hackers Exploit Microsoft IIS Flaw to Target Hundreds of Government Agencies, including NASA and Energy Department
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Security Affairs Report](https://securityaffairs.com/205495/security/hackers-exploit-microsoft-iis-flaw-to-target-hundreds-of-government-agencies-including-nasa-and-energy-department.html)
+
+### 2026-12-14 07:54 UTC
+- **Event:** Press Coverage: NemesIIS Exploitation Hits 96 Organizations, Including US Government
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Security Affairs Report](https://securityaffairs.com/205454/hacking/nemesiis-exploitation-hits-96-organizations-including-us-government.html)

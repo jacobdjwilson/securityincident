@@ -4,7 +4,7 @@ target: EVE Online
 domain: eveonline.com
 status: DEVELOPING
 first_seen: 2026-12-12
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 threat_actor: null
 summary: "Lawrence Abrams reports: Icelandic video game developer Fenris
   Creations warns it suffered a data breach affecting EVE Online players that
@@ -46,3 +46,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: EVE Online data breach exposes players' real-world identities
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/)
+
+### 2026-12-14 12:24 UTC
+- **Event:** Press Coverage: EVE Online players warned their secret identities are no longer safe after data breach
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Help Net Security Report](https://www.helpnetsecurity.com/2026/12/14/eve-online-data-breach-player-identities/)

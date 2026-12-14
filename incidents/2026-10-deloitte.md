@@ -4,7 +4,7 @@ target: Deloitte
 domain: deloitte.com
 status: CONFIRMED
 first_seen: 2026-10-09
-last_updated: 2026-12-11
+last_updated: 2026-12-14
 threat_actor: Thegentlemen
 summary: Deloitte was listed on the Thegentlemen ransomware extortion leak
   portal. Unverified extortion claim alleging unauthorized network access and
@@ -18,6 +18,9 @@ tags:
   - state-ag
   - california
   - confirmed
+  - threat-intel
+  - developing
+  - media-pickup
 industry: Professional Services
 compromised_data:
   - Authentication Credentials
@@ -60,3 +63,18 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** California Attorney General Data Breach Notice (SB-24)
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [California Attorney General Data Breach Notice (SB-24)](https://oag.ca.gov/ecrime/databreach/reports/sb24-634281)
+
+### 2026-12-14 10:40 UTC
+- **Event:** Press Coverage: Deloitte discloses data breach affecting employee payroll info
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/)
+
+### 2026-12-14 12:06 UTC
+- **Event:** Press Coverage: Deloitte Notifies US Employees of Payroll Data Breach
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [SecurityWeek Report](https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/)
+
+### 2026-12-14 14:12 UTC
+- **Event:** Press Coverage: Deloitte breach exposes employees’ bank account numbers, compensation details
+- **Verification:** CONFIRMED BY REGULATOR
+- **Source:** [Help Net Security Report](https://www.helpnetsecurity.com/2026/12/14/deloitte-breach-exposes-employees-bank-account-numbers-compensation-details/)

@@ -4,7 +4,7 @@ target: Published
 domain: published.com
 status: CONFIRMED
 first_seen: 2026-09-07
-last_updated: 2026-12-11
+last_updated: 2026-12-14
 threat_actor: PixelLeaks
 summary: Published was listed on the PixelLeaks ransomware extortion leak
   portal. Unverified extortion claim alleging unauthorized network access and
@@ -121,3 +121,13 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html)
+
+### 2026-12-14 03:16 UTC
+- **Event:** Mainstream Media Pickup: Australia's Monash IVF says stolen patient data published online after cyberattack
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMivwFBVV95cUxOU2NZU2dNeERpRmZ0bmc0NTZ6NGt1OUtUTjR1MXl6ZlRVVmpYQ2gybGswN1FQd3NJWE5zWjJUYUJlZzhwblg1QU5YWFQ4aVAtZnVTbzV3cFdaU1lUX1RjRkVDREZSaXE0ZUk0ODZkcndtT0R5VGZSdFJwNU9KSWhXYnFzMGJuSkxxdldhTC1fd0tDakVIZEVoSGpxQnY5MDI0UXVvYmsxMDRHdFZQTFYxTGdGdzY2NXhDTXNhNDd5RQ?oc=5)
+
+### 2026-12-14 13:45 UTC
+- **Event:** Press Coverage: Monash IVF Patient Data Published Online Following Cyber-Attack
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Infosecurity Magazine Report](https://www.infosecurity-magazine.com/news/monash-ivf-data-published/)

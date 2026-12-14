@@ -4,7 +4,7 @@ target: Nelson Mullins Riley & Scarborough
 domain: nelsonmullinsrileyscarborough.com
 status: EMERGING
 first_seen: 2026-10-05
-last_updated: 2026-10-05
+last_updated: 2026-12-14
 threat_actor: SilentRansomGroup
 summary: Nelson Mullins Riley & Scarborough was listed on the SilentRansomGroup
   ransomware extortion leak portal. They offered $8.000.000 to keep the data
@@ -14,6 +14,7 @@ tags:
   - ransomware-claim
   - silentransomgroup
   - emerging
+  - syntax
 industry: Professional Services
 compromised_data:
   - Authentication Credentials
@@ -41,3 +42,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Nelson Mullins Riley & Scarborough Listed on SilentRansomGroup Ransomware Extortion Portal
 - **Verification:** UNVERIFIED CLAIM
 - **Source:** [SilentRansomGroup Ransomware Leak Site Claim](https://www.ransomware.live/id/TmVsc29uIE11bGxpbnMgUmlsZXkgJiBTY2FyYm9yb3VnaEBTaWxlbnRSYW5zb21Hcm91cA==)
+
+### 2026-12-14 18:35 UTC
+- **Event:** Nelson Mullins Riley & Scarborough Listed on Syntax Ransomware Extortion Portal
+- **Verification:** UNVERIFIED CLAIM
+- **Source:** [Syntax Ransomware Leak Site Claim](https://www.ransomware.live/id/TmVsc29uIE11bGxpbnMgUmlsZXkgJiBTY2FyYm9yb3VnaEBTeW50YXg=)

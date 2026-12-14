@@ -4,7 +4,7 @@ target: Australia
 domain: australia.com
 status: CONFIRMED
 first_seen: 2026-08-25
-last_updated: 2026-12-11
+last_updated: 2026-12-14
 threat_actor: null
 summary: Australian officials are urging TeamCity customers to patch an actively
   exploited critical flaw, which follows a similar warning from the US
@@ -203,3 +203,18 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Mainstream Media Pickup: Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [The Guardian Technology Report](https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks)
+
+### 2026-12-14 03:15 UTC
+- **Event:** Mainstream Media Pickup: Australia's Wesfarmers flags further customer data breach at Bunnings
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMiugFBVV95cUxNMFNraWRoNHdKUGpXNE11XzY0RVJudnN3RnFpWVFBNjdYZHVjRnI4N1FjblBCczZrWHhGTWF4VkZpT2YwUjBKUGJkY2dnZHZ2T2d4UzFpXzZNUHNHY3Z5SU5YRXNaeEpBaHhDQnBhY2hPNzd3VDhhYVU3M0FnQ0xHM1NQSEdlY19JVjNnRzh1NnR5SXo4akFKelN5aURPS3BZekFoUW1JSUdUb0dTankzeFVpSV9KajRnNWc?oc=5)
+
+### 2026-12-14 12:00 UTC
+- **Event:** Mainstream Media Pickup: AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Guardian Technology Report](https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks)
+
+### 2026-12-14 08:57 UTC
+- **Event:** Press Coverage: Woolworths Puts a A$180 Million Price on a Week of Cyber Attacks
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Security Affairs Report](https://securityaffairs.com/205481/hacking/woolworths-puts-a-a180-million-price-on-a-week-of-cyber-attacks.html)

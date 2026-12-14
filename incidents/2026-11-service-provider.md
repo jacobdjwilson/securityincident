@@ -4,7 +4,7 @@ target: service provider
 domain: serviceprovider.com
 status: DEVELOPING
 first_seen: 2026-10-21
-last_updated: 2026-12-12
+last_updated: 2026-12-14
 threat_actor: null
 summary: Minister calls notification delay 'not acceptable' after October attack
   on Irish banking player Wellington IT came to light in November
@@ -62,3 +62,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Mainstream Media Pickup: LOT Polish Airlines external service provider hit by cyberattack, PGL says
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMixAFBVV95cUxNWFZCSFpoQmp0Wl82YUVjMWs1QUl2TmNkVWFXZE9JbXNiaE0tbzBsY0pvOUNScmFGR2ViczZWVm1oRFpUSGtoZUV6cksxTXB2Z0VRbkdGeUFyOXBXRzhkaF9WUVJKOERMaTEtUW5CX0N0cHlvcmlfZ05sanZKckhNbjFpM1VMeWZIWlRneFAweWNmRUQtbW1ZSlFLeDRuT0lMeV9Cd3hBdkdyVU5IZmxhTWI3MjdTUS1Ua1lZazRDWDVaSnpK?oc=5)
+
+### 2026-12-14 12:19 UTC
+- **Event:** Press Coverage: MedCom Solutions Data Breach Affects 500,000 People
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [SecurityWeek Report](https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/)
