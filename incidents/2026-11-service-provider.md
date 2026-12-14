@@ -4,7 +4,7 @@ target: service provider
 domain: serviceprovider.com
 status: DEVELOPING
 first_seen: 2026-10-21
-last_updated: 2026-12-05
+last_updated: 2026-12-12
 threat_actor: null
 summary: Minister calls notification delay 'not acceptable' after October attack
   on Irish banking player Wellington IT came to light in November
@@ -13,6 +13,7 @@ tags:
   - developing
   - media-pickup
   - cve-2026-58072
+  - general-media
 compromised_data:
   - Authentication Credentials
 cve_ids:
@@ -56,3 +57,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html)
+
+### 2026-12-12 13:43 UTC
+- **Event:** Mainstream Media Pickup: LOT Polish Airlines external service provider hit by cyberattack, PGL says
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMixAFBVV95cUxNWFZCSFpoQmp0Wl82YUVjMWs1QUl2TmNkVWFXZE9JbXNiaE0tbzBsY0pvOUNScmFGR2ViczZWVm1oRFpUSGtoZUV6cksxTXB2Z0VRbkdGeUFyOXBXRzhkaF9WUVJKOERMaTEtUW5CX0N0cHlvcmlfZ05sanZKckhNbjFpM1VMeWZIWlRneFAweWNmRUQtbW1ZSlFLeDRuT0lMeV9Cd3hBdkdyVU5IZmxhTWI3MjdTUS1Ua1lZazRDWDVaSnpK?oc=5)
