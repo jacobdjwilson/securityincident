@@ -36,11 +36,7 @@ jobs:
       - name: Verify Agent Standards & Code Integrity Gate
         run: python .github/scripts/verify_code_integrity.py
 
-      - name: Validate Incident Schema & Verification Compliance
-        run: npm test
-
-      - name: Test Static Site & RSS Feed Build
-        run: npm run build
-
-      - name: Verify Output Artifacts & RSS Compliance
-        run: npm test
+      - name: Build Static Site, Feeds & Validate Schema
+        run: |
+          npm run build
+          npm test

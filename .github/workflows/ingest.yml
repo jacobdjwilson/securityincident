@@ -82,14 +82,10 @@ jobs:
       - name: Downstream Reconciliation & Forensic Audit
         run: npm run reconcile
 
-      - name: Validate Schema Compliance & Verification Standards
-        run: npm test
-
-      - name: Build Static Catalog, JSON Feed v1.1 & RSS 2.0 Feed
-        run: npm run build
-
-      - name: Verify Generated Feed Structure
-        run: npm test
+      - name: Build Static Catalog, Feeds & Validate Schema
+        run: |
+          npm run build
+          npm test
 
       - name: Verify Link Reachability & URL Integrity
         run: npm run test:urls -- --changed

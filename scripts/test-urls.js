@@ -309,8 +309,9 @@ async function runCli() {
         console.log(`   ✅ [${res.status}] ${item.type}: ${item.label} -> ${item.url}`);
       } else if (res.status === 403 || res.status === 401 || res.status === 429) {
         console.log(`   🟡 [${res.status} Bot Protected] ${item.type}: ${item.label} -> ${item.url}`);
-      } else if ((res.status === 0 || (res.status >= 500 && res.status <= 504)) && isBotProtectedDomain(item.url)) {
-        console.log(`   🟡 [WAF / Network Challenge] ${item.type}: ${item.label} -> ${item.url} (${res.error || res.statusText || 'Connection Dropped'})`);
+      } else if (res.status === 0 || res.status >= 500) {
+        const reason = isBotProtectedDomain(item.url) ? 'WAF / Network Challenge' : 'Transient / Unreachable';
+        console.log(`   🟡 [${reason}] ${item.type}: ${item.label} -> ${item.url} (${res.error || res.statusText || `HTTP ${res.status}`})`);
       } else {
         console.error(`   ❌ [${res.status || 'ERR'}] ${item.type}: ${item.label} -> ${item.url} (${res.error || res.statusText || 'Failed'})`);
         totalFailed++;

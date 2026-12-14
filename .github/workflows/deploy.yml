@@ -53,11 +53,10 @@ jobs:
       - name: Verify Agent Standards & Code Integrity Gate
         run: python .github/scripts/verify_code_integrity.py
 
-      - name: Validate Schema & Milestones
-        run: npm test
-
-      - name: Build Static Site & RSS Feed
-        run: npm run build
+      - name: Build Static Site, Feeds & Validate Schema
+        run: |
+          npm run build
+          npm test
 
       - name: Setup GitHub Pages
         uses: actions/configure-pages@v6
