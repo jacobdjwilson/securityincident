@@ -4,7 +4,7 @@ target: Anthropic
 domain: anthropic.com
 status: DEVELOPING
 first_seen: 2026-08-06
-last_updated: 2026-11-30
+last_updated: 2026-12-15
 threat_actor: null
 summary: Anthropic's latest research adds to the growing safety concerns around
   AI from the ability for models to carry out cyberattacks to the technology
@@ -91,3 +91,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Mainstream Media Pickup: Anthropic has found a theoretical way to crack advanced encryption
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [NPR Technology Report](https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption)
+
+### 2026-12-15 13:30 UTC
+- **Event:** Mainstream Media Pickup: AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [CNBC Technology Report](https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html)

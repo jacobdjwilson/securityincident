@@ -4,7 +4,7 @@ target: Microsoft
 domain: microsoft.com
 status: CONFIRMED
 first_seen: 2024-01-12
-last_updated: 2026-12-14
+last_updated: 2026-12-15
 threat_actor: Midnight Blizzard (APT29)
 industry: Technology
 incident_type: Nation-State Password Spray & Cloud Access
@@ -1201,3 +1201,23 @@ Microsoft disclosed an intrusion by Russian foreign intelligence threat group Mi
 - **Event:** Press Coverage: NemesIIS Exploitation Hits 96 Organizations, Including US Government
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Security Affairs Report](https://securityaffairs.com/205454/hacking/nemesiis-exploitation-hits-96-organizations-including-us-government.html)
+
+### 2026-12-15 16:00 UTC
+- **Event:** Press Coverage: Trend Micro discloses data breach after NemesIIS attacks
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/)
+
+### 2026-12-15 09:27 UTC
+- **Event:** Press Coverage: Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html)
+
+### 2026-12-14 18:26 UTC
+- **Event:** Mainstream Media Pickup: Microsoft outages cancel flights in India and disrupt range of services in Europe
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Guardian Technology Report](https://www.theguardian.com/technology/2026/dec/14/microsoft-outages-cancel-india-flights-disrupt-europe-services)
+
+### 2026-12-15 10:03 UTC
+- **Event:** Press Coverage: ESET identified a self-spreading worm that exploits the NemesIIS vulnerability
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Security Affairs Report](https://securityaffairs.com/205607/hacking/eset-identified-a-self-spreading-worm-that-exploits-the-nemesiis-vulnerability.html)

@@ -4,7 +4,7 @@ target: Australia
 domain: australia.com
 status: CONFIRMED
 first_seen: 2026-08-25
-last_updated: 2026-12-14
+last_updated: 2026-12-15
 threat_actor: null
 summary: Australian officials are urging TeamCity customers to patch an actively
   exploited critical flaw, which follows a similar warning from the US
@@ -218,3 +218,13 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Woolworths Puts a A$180 Million Price on a Week of Cyber Attacks
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Security Affairs Report](https://securityaffairs.com/205481/hacking/woolworths-puts-a-a180-million-price-on-a-week-of-cyber-attacks.html)
+
+### 2026-12-15 13:24 UTC
+- **Event:** Press Coverage: Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [SecurityWeek Report](https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/)
+
+### 2026-12-15 06:08 UTC
+- **Event:** Mainstream Media Pickup: Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [AP News Report](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaEJaS0EyX0UzNTlyUU1nc09KZHJ4akF6b0FuTFlPR3JQTkM2d3J2WkpHTkZEOTNMcjRzN19uUGp2MkJHMjZRM1AzSlljM05lSHRlSGVGVWt0MHQ0MjNya0FpalhOclhjSXNfSjJ4WkpzS3JkUkExLTlpWkRMd2pIamZjTk1QNS1rNk9QaWQyWFdYNy1QRWp5aDNuUmhveDJ4a0NlZ204M2ZobWRqa2VxNWp2bF9JUTlES2tjV1AtX24?oc=5)

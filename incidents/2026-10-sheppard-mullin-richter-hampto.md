@@ -4,7 +4,7 @@ target: Sheppard, Mullin, Richter & Hampton
 domain: sheppardmullinrichterhampto.com
 status: CONFIRMED
 first_seen: 2026-10-02
-last_updated: 2026-10-05
+last_updated: 2026-12-15
 threat_actor: SilentRansomGroup
 summary: State of California Department of Justice data breach disclosure notice
   filed by Sheppard, Mullin, Richter & Hampton.
@@ -18,6 +18,9 @@ tags:
   - silentransomgroup
   - emerging
   - washington
+  - investigative
+  - developing
+  - media-pickup
 regulatory_filings:
   - regulator: California Department of Justice
     form: SB-24 Data Breach Notice (sb24-630779)
@@ -75,3 +78,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Washington State Attorney General Breach Notice (RCW 19.255)
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [Washington State Attorney General Breach Notice (RCW 19.255)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachM25801.pdf)
+
+### 2026-12-15 01:14 UTC
+- **Event:** Press Coverage: FTC Rescinds Policy Statement On Breaches Suffered By Health Apps
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [DataBreaches.net Report](https://databreaches.net/2026/12/14/ftc-rescinds-policy-statement-on-breaches-suffered-by-health-apps/)

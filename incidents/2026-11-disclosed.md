@@ -4,7 +4,7 @@ target: Disclosed
 domain: disclosed.com
 status: CONFIRMED
 first_seen: 2026-11-02
-last_updated: 2026-12-11
+last_updated: 2026-12-15
 threat_actor: PixelLeaks
 summary: Disclosed was listed on the PixelLeaks ransomware extortion leak
   portal. Unverified extortion claim alleging unauthorized network access and
@@ -26,6 +26,7 @@ tags:
   - cve-2026-133275
   - cve-2026-136858
   - cve-2026-129817
+  - cve-2026-140097
 industry: Other
 compromised_data:
   - Authentication Credentials
@@ -36,6 +37,7 @@ cve_ids:
   - CVE-2026-133275
   - CVE-2026-136858
   - CVE-2026-129817
+  - CVE-2026-140097
 vendor_advisories:
   - publisher: Disclosed
     advisory_id: N-able Kills Legacy APIs, Patches 17 N-central Zero-Days
@@ -363,3 +365,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Frontier AI agents keep mum about past indiscretions
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [The Register Security Report](https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839)
+
+### 2026-12-15 13:14 UTC
+- **Event:** Press Coverage: Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097)
+- **Verification:** GOVERNMENT ADVISORY
+- **Source:** [Help Net Security Report](https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/)

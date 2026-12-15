@@ -4,7 +4,7 @@ target: service provider
 domain: serviceprovider.com
 status: DEVELOPING
 first_seen: 2026-10-21
-last_updated: 2026-12-14
+last_updated: 2026-12-15
 threat_actor: null
 summary: Minister calls notification delay 'not acceptable' after October attack
   on Irish banking player Wellington IT came to light in November
@@ -14,6 +14,7 @@ tags:
   - media-pickup
   - cve-2026-58072
   - general-media
+  - investigative
 compromised_data:
   - Authentication Credentials
 cve_ids:
@@ -67,3 +68,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: MedCom Solutions Data Breach Affects 500,000 People
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [SecurityWeek Report](https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/)
+
+### 2026-12-15 01:08 UTC
+- **Event:** Press Coverage: Barnes & Noble warns customers of data breach
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [DataBreaches.net Report](https://databreaches.net/2026/12/14/barnes-noble-warns-customers-of-data-breach/)
