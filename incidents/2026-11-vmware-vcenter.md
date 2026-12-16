@@ -4,7 +4,7 @@ target: VMware vCenter
 domain: vmwarevcenter.com
 status: DEVELOPING
 first_seen: 2026-11-20
-last_updated: 2026-11-24
+last_updated: 2026-12-16
 threat_actor: null
 summary: Broadcom has shipped patches to address 23 vulnerabilities impacting
   VMware ESX, vCenter, Workstation, Fusion, and Avi Load Balancer, including one
@@ -62,3 +62,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: China's 'Armory Castle' Lays Siege to VMware vCenter Zero-Day
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Dark Reading Report](https://www.darkreading.com/cyberattacks-data-breaches/china-armory-castle-vmware-vcenter-zero-day)
+
+### 2026-12-16 05:46 UTC
+- **Event:** Press Coverage: CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks
+- **Verification:** GOVERNMENT ADVISORY
+- **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html)

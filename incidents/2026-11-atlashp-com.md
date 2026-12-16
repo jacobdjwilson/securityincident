@@ -4,7 +4,7 @@ target: atlashp.com
 domain: atlashp.com
 status: EMERGING
 first_seen: 2026-11-11
-last_updated: 2026-11-11
+last_updated: 2026-12-15
 threat_actor: Curious Worm
 summary: atlashp.com was listed on the Curious Worm ransomware extortion leak
   portal. Unverified extortion claim alleging unauthorized network access and
@@ -14,6 +14,7 @@ tags:
   - ransomware-claim
   - curious worm
   - emerging
+  - braincipher
 industry: Technology
 compromised_data:
   - Authentication Credentials
@@ -41,3 +42,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** atlashp.com Listed on Curious Worm Ransomware Extortion Portal
 - **Verification:** UNVERIFIED CLAIM
 - **Source:** [Curious Worm Ransomware Leak Site Claim](https://www.ransomware.live/id/YXRsYXNocC5jb21AQ3VyaW91cyBXb3Jt)
+
+### 2026-12-15 18:26 UTC
+- **Event:** atlashp.com Listed on BrainCipher Ransomware Extortion Portal
+- **Verification:** UNVERIFIED CLAIM
+- **Source:** [BrainCipher Ransomware Leak Site Claim](https://www.ransomware.live/id/YXRsYXNocC5jb21AQnJhaW5DaXBoZXI=)

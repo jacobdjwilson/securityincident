@@ -4,7 +4,7 @@ target: Woolworths
 domain: woolworths.com
 status: DEVELOPING
 first_seen: 2026-12-15
-last_updated: 2026-12-15
+last_updated: 2026-12-16
 threat_actor: null
 summary: Australian retail giant Woolworths reported $180 million in sales
   losses after a cyberattack forced it to shut down online shopping last week.
@@ -12,6 +12,8 @@ summary: Australian retail giant Woolworths reported $180 million in sales
 tags:
   - threat-intel
   - developing
+  - general-media
+  - media-pickup
 compromised_data:
   - Authentication Credentials
 ---
@@ -38,3 +40,13 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Woolworths reports $180 million sales loss after cyberattacks
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/)
+
+### 2026-12-16 06:27 UTC
+- **Event:** Mainstream Media Pickup: Australia's Woolworths delays online shopping restart until 2027 after cyberattacks
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQS0xMbmM4bHdiOU9oR0NnS3lYdVJnZzRoVjZMazhyZzJNRVd4UFRkak5LRl9zcGxGeUltMFV5ZHlaYUpBdWV2bWNCTE1KNVJZeEhsWTlnUTE2VmVvbWxXaXBUMFdOTHhDYzg4M2liRktIRTVsWXBmZ1Fsb0M5QkI4N3M2RGhpeTNVTXhyaTdBUDQ5WjRQcjFoWEJtYXdocTUtT29rNkJac3RMWGFtRmNiQUdVTFFxZkU5cFpSU0pIZzVOdw?oc=5)
+
+### 2026-12-16 07:42 UTC
+- **Event:** Mainstream Media Pickup: Australian retail giant Woolworths says hacked websites will be down until next year
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BBC News Technology Report](https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss)

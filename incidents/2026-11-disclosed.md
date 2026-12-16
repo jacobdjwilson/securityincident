@@ -370,3 +370,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097)
 - **Verification:** GOVERNMENT ADVISORY
 - **Source:** [Help Net Security Report](https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/)
+
+### 2026-12-15 20:53 UTC
+- **Event:** Press Coverage: Hackers breach Redsys payment gateway, 500,000 credit cards exposed
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/)
