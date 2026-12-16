@@ -3,7 +3,7 @@ id: 2026-12-woolworths
 target: Woolworths
 domain: woolworths.com
 status: DEVELOPING
-first_seen: 2026-12-15
+first_seen: 2026-12-08
 last_updated: 2026-12-16
 threat_actor: null
 summary: Australian retail giant Woolworths reported $180 million in sales
@@ -50,3 +50,13 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Mainstream Media Pickup: Australian retail giant Woolworths says hacked websites will be down until next year
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [BBC News Technology Report](https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss)
+
+### 2026-12-14 01:08 UTC
+- **Event:** Press Coverage: Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Register Security Report](https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291)
+
+### 2026-12-08 07:53 UTC
+- **Event:** Press Coverage: Supermarket chain takes itself offline after seeing criminal activity ‘across additional systems’
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Register Security Report](https://www.theregister.com/security/2026/12/08/supermarket-chain-takes-itself-offline-after-seeing-criminal-activity-across-additional-systems/5315202)

@@ -15,6 +15,7 @@ tags:
   - general-media
   - developing
   - media-pickup
+  - threat-intel
 regulatory_filings:
   - regulator: SEC
     form: Form 8-K Item 8.01
@@ -108,3 +109,18 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Mainstream Media Pickup: Allstate investigates AI-driven cyberattacks, sees no material financial impact
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMiywFBVV95cUxOaG1IOFpQTmhZS25Nb28zMGJfY24yQ0lFWklZN1A0ZXBxOHVhc05Yem5sSm9iTWhwczlrdFM5MGw0Z2p4cTV0T0ZvNFBYNHJHNTBvb2hhRHlmVjdGa3pIYmdKcHFuR25kOGtvWGlZVjJBSk9PT0F5ZE03cGw3Z1ZtNnpsSmtTeXhFS3J3aFg5bFo4Z3h5QTZjOGF0WG53Um9nVFg0aXp5cWpNV21XT2w4cjhPLTZIM1dEZDFkeDhNd09vUGFGd0lIdHgxbw?oc=5)
+
+### 2026-12-16 09:34 UTC
+- **Event:** Press Coverage: Allstate blames service disruptions on AI-driven cyberattacks
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/)
+
+### 2026-12-16 11:31 UTC
+- **Event:** Press Coverage: Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [SecurityWeek Report](https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/)
+
+### 2026-12-16 09:45 UTC
+- **Event:** Press Coverage: Allstate blames AI-driven cyberattacks for widespread system outages
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Help Net Security Report](https://www.helpnetsecurity.com/2026/12/16/allstate-ai-driven-cyberattacks-outage/)

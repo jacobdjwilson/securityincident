@@ -4,7 +4,7 @@ target: Times Car
 domain: timescar.jp
 status: CONFIRMED
 first_seen: 2026-09-28
-last_updated: 2026-10-28
+last_updated: 2026-12-16
 threat_actor: Unknown / Unattributed
 summary: Disclosed a confirmed network intrusion at Times Car resulting in the
   unauthorized exfiltration of sensitive personal identifiable information and
@@ -54,3 +54,8 @@ In adherence to statutory breach notification mandates, official filings have be
 - **Event:** Press Coverage: JPN: Times Car reporting ¥5.5 billion loss has firms bracing for data breach fallout
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [DataBreaches.net Report](https://databreaches.net/2026/10/28/jpn-times-car-reporting-%c2%a55-5-billion-loss-has-firms-bracing-for-data-breach-fallout/)
+
+### 2026-12-16 15:01 UTC
+- **Event:** Press Coverage: JPN: Outgoing Park24 Chief Apologizes for Times Car Data Breach
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [DataBreaches.net Report](https://databreaches.net/2026/12/16/jpn-outgoing-park24-chief-apologizes-for-times-car-data-breach/)

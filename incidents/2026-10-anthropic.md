@@ -4,7 +4,7 @@ target: Anthropic
 domain: anthropic.com
 status: DEVELOPING
 first_seen: 2026-08-06
-last_updated: 2026-12-15
+last_updated: 2026-12-16
 threat_actor: null
 summary: Anthropic's latest research adds to the growing safety concerns around
   AI from the ability for models to carry out cyberattacks to the technology
@@ -96,3 +96,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Mainstream Media Pickup: AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [CNBC Technology Report](https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html)
+
+### 2026-12-16 16:47 UTC
+- **Event:** Press Coverage: Four states sued AI companies, citing ‘reckless’ agentic hacking spree
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [CyberScoop Report](https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/)

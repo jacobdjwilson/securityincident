@@ -17,10 +17,12 @@ tags:
   - media-pickup
   - cve-2026-129448
   - cve-2026-123890
+  - cve-2026-142119
 cve_ids:
   - CVE-2026-123903
   - CVE-2026-129448
   - CVE-2026-123890
+  - CVE-2026-142119
 compromised_data:
   - Authentication Credentials
 ---
@@ -67,3 +69,18 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks
 - **Verification:** GOVERNMENT ADVISORY
 - **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html)
+
+### 2026-12-16 08:18 UTC
+- **Event:** Press Coverage: Critical VMware vCenter Flaw Exploited in AI-Assisted Attack
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [SecurityWeek Report](https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/)
+
+### 2026-12-15 22:21 UTC
+- **Event:** Press Coverage: Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets
+- **Verification:** GOVERNMENT ADVISORY
+- **Source:** [The Register Security Report](https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858)
+
+### 2026-12-16 08:13 UTC
+- **Event:** Press Coverage: U.S. CISA adds ONLYOFFICE Workspace and VMware vCenter Server flaws to its Known Exploited Vulnerabilities catalog
+- **Verification:** GOVERNMENT ADVISORY
+- **Source:** [Security Affairs Report](https://securityaffairs.com/205662/hacking/u-s-cisa-adds-onlyoffice-workspace-and-vmware-vcenter-server-flaws-to-its-known-exploited-vulnerabilities-catalog.html)

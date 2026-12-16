@@ -4,7 +4,7 @@ target: Published
 domain: published.com
 status: CONFIRMED
 first_seen: 2026-09-07
-last_updated: 2026-12-14
+last_updated: 2026-12-16
 threat_actor: PixelLeaks
 summary: Published was listed on the PixelLeaks ransomware extortion leak
   portal. Unverified extortion claim alleging unauthorized network access and
@@ -20,6 +20,7 @@ tags:
   - investigative
   - confirmed
   - general-media
+  - cve-2026-142748
 industry: Technology
 compromised_data:
   - Authentication Credentials
@@ -32,6 +33,8 @@ vendor_advisories:
     cve_ids: []
     url: https://www.infosecurity-magazine.com/news/n-able-n-central-able2shell-0day/
     description: N-able fixes seven N-central CVEs after 33 alleged zero-days are published
+cve_ids:
+  - CVE-2026-142748
 ---
 
 ## Incident Overview
@@ -131,3 +134,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Monash IVF Patient Data Published Online Following Cyber-Attack
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Infosecurity Magazine Report](https://www.infosecurity-magazine.com/news/monash-ivf-data-published/)
+
+### 2026-12-16 11:04 UTC
+- **Event:** Press Coverage: NemesIIS hits Trend Micro; self-spreading worm hunts for vulnerable IIS servers
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Help Net Security Report](https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/)

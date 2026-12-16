@@ -4,7 +4,7 @@ target: Disclosed
 domain: disclosed.com
 status: CONFIRMED
 first_seen: 2026-11-02
-last_updated: 2026-12-15
+last_updated: 2026-12-16
 threat_actor: PixelLeaks
 summary: Disclosed was listed on the PixelLeaks ransomware extortion leak
   portal. Unverified extortion claim alleging unauthorized network access and
@@ -375,3 +375,13 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Hackers breach Redsys payment gateway, 500,000 credit cards exposed
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/)
+
+### 2026-12-16 16:56 UTC
+- **Event:** Press Coverage: Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/hackers-breach-julia-programming.html)
+
+### 2026-12-16 15:16 UTC
+- **Event:** Press Coverage: New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html)

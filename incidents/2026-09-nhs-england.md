@@ -4,7 +4,7 @@ target: NHS England
 domain: nhs.uk
 status: CONFIRMED
 first_seen: 2024-01-25
-last_updated: 2026-11-13
+last_updated: 2026-12-16
 threat_actor: Qilin
 summary: Disclosed a confirmed ransomware extortion incident involving the Qilin
   collective that breached NHS England core operational servers and cloud
@@ -115,3 +115,13 @@ In adherence to statutory breach notification mandates, official filings have be
 - **Event:** South Tees Hospitals NHS Foundation Trust reprimanded for “serious, harmful” data breach - ICO
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [ICO Report](https://news.google.com/rss/articles/CBMi6wFBVV95cUxORU5rRlg3VmJGaVg0dWlYdEhGallldU15XzdKMTVicGpjWHBVeGdtb2xuRl9ENkNUVmRLMV9fZ3JYcDdvUWJfZDdEcXVKa3YyMUNYWHVsQUZORENVUUZ0ZTRJRFl3ZVd0NEk1RVN3NXVnTEg0YkN4a1ZQNEtzZ3ZoRlBvby1mUjlRMVVRZE5FbVYwcF8xQzFnYl9KZENhN0c2UV85MEZ1NC00OEVIRkh1WHpCQjZlVWp6XzlhS08xNkliRTRHLU8zTXZ6UGUzemVLalNqN0JpNEdjdGZCSk42X3ZCYUJQY29FbkpR?oc=5)
+
+### 2026-12-16 10:10 UTC
+- **Event:** £102,900 fine issued to NHS Dumfries and Galloway following major cyber attack - ICO
+- **Verification:** CONFIRMED BY REGULATOR
+- **Source:** [ICO Report](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQV2FOenpXOVBDRDdMd1VGbHR4S0h0NWhJd2VzQlZJOHV3ZjRhSTdEenJodzZJdjhva3JhNmVxcEs1MXo3TThKNkpaT2U1YXg0ZERzNDRfOUF6S1k3YmhOcjdwVUgwVTVSc3p6bEJlaHpPamk2UXRNWE0zbFFJbkNjTWQ0Y2tVbTBjS080Z00zTTEycHpXS3Uxdmlqcy0wcDdlLU5pMHA0RE9ZTlNPMnpuUEVJSFhZZGRVcjJ3YXp4eTVRdXVDUWhNdHhmc3NpVmJjWWxwMU5pOWpWVWF1bFFRNg?oc=5)
+
+### 2026-12-16 13:30 UTC
+- **Event:** Press Coverage: Scottish health board warned twice before hackers stole two decades of patient data
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Record by Recorded Future Report](https://therecord.media/nhs-cyberattack-scotland-ransomware)
