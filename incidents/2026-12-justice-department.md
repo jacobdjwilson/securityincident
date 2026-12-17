@@ -12,6 +12,8 @@ summary: The U.S. Department of Justice (DOJ) is investigating a data breach
 tags:
   - threat-intel
   - acknowledged
+  - developing
+  - media-pickup
 compromised_data:
   - Authentication Credentials
 ---
@@ -38,3 +40,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** US Justice Department confirms cyberattack amid AI hacking wave
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/)
+
+### 2026-12-17 08:01 UTC
+- **Event:** Press Coverage: Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html)

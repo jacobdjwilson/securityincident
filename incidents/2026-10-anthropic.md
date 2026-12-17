@@ -4,7 +4,7 @@ target: Anthropic
 domain: anthropic.com
 status: DEVELOPING
 first_seen: 2026-08-06
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 threat_actor: null
 summary: Anthropic's latest research adds to the growing safety concerns around
   AI from the ability for models to carry out cyberattacks to the technology
@@ -101,3 +101,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Four states sued AI companies, citing ‘reckless’ agentic hacking spree
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [CyberScoop Report](https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/)
+
+### 2026-12-17 04:18 UTC
+- **Event:** Mainstream Media Pickup: Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMivAFBVV95cUxNeUkzREEwLTZtc1RQSHZ4YkwyZktpWG5VWUdLUkNNSUJLQTFEZ1M0ellSYUNGaWppT0VvOG5aNk9heklkYnI0bTgyS3ItUEY1LUdtTnc4MjJMS210a2dzSDFPVDQ0RzdWbWRlV1RfbFF2RmRHQndBZjNaTk1idUxjRmN2UHBYampfb3NHX0FQRFBNQVBVYUI1RFo4aXJ5QW5mZU82N3NyNktVUHdvbmwxU1AwUGJLRkg0cFprXw?oc=5)

@@ -4,7 +4,7 @@ target: NHS England
 domain: nhs.uk
 status: CONFIRMED
 first_seen: 2024-01-25
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 threat_actor: Qilin
 summary: Disclosed a confirmed ransomware extortion incident involving the Qilin
   collective that breached NHS England core operational servers and cloud
@@ -125,3 +125,8 @@ In adherence to statutory breach notification mandates, official filings have be
 - **Event:** Press Coverage: Scottish health board warned twice before hackers stole two decades of patient data
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [The Record by Recorded Future Report](https://therecord.media/nhs-cyberattack-scotland-ransomware)
+
+### 2026-12-17 08:23 UTC
+- **Event:** Press Coverage: ICO Fines NHS Dumfries & Galloway After 4.7TB Data Theft
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Infosecurity Magazine Report](https://www.infosecurity-magazine.com/news/ico-fines-nhs-dumfries-galloway/)

@@ -4,7 +4,7 @@ target: Published
 domain: published.com
 status: CONFIRMED
 first_seen: 2026-09-07
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 threat_actor: PixelLeaks
 summary: Published was listed on the PixelLeaks ransomware extortion leak
   portal. Unverified extortion claim alleging unauthorized network access and
@@ -139,3 +139,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: NemesIIS hits Trend Micro; self-spreading worm hunts for vulnerable IIS servers
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Help Net Security Report](https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/)
+
+### 2026-12-17 08:43 UTC
+- **Event:** Press Coverage: Harness automates container image hardening to accelerate zero-day remediation
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Help Net Security Report](https://www.helpnetsecurity.com/2026/12/17/harness-hardened-images-security-testing-agent/)

@@ -4,7 +4,7 @@ target: Blank Rome
 domain: blankrome.com
 status: CONFIRMED
 first_seen: 2026-06-26
-last_updated: 2026-06-26
+last_updated: 2026-12-16
 threat_actor: null
 summary: State of California Department of Justice data breach disclosure notice
   filed by Blank Rome.
@@ -13,6 +13,9 @@ tags:
   - state-ag
   - california
   - confirmed
+  - general-media
+  - developing
+  - media-pickup
 regulatory_filings:
   - regulator: California Department of Justice
     form: SB-24 Data Breach Notice (sb24-625527)
@@ -49,3 +52,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** California Attorney General Data Breach Notice (SB-24)
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [California Attorney General Data Breach Notice (SB-24)](https://oag.ca.gov/ecrime/databreach/reports/sb24-625527)
+
+### 2026-12-16 21:24 UTC
+- **Event:** Mainstream Media Pickup: Morrison Foerster, Blank Rome disclose data breaches as law firm cyberattacks mount
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMizAFBVV95cUxOcHZvclFta0x0Y2hTbFJ1bmlnNWlZaTJUZWROdTdxdmNlUmdGUkg1cFJoOUNncHZXei04dHhVbWF2WVc3UFZMeFVlZ2hCLXk0YlpBcUxOWm5HTURKNUpXM19icE9vRXExNWU1YzZWeTk4bEN4ZEpXb3o1MVBvbURIblFKQmJDVzRBemV3a0lmRHFxREhJdXV5OTVfcEw2TmpOaFRtMzNydWRqY05kYThXaml6eUxrRmRTUFhXUGJ3dmgzY0JjOXNhOVhLYVU?oc=5)

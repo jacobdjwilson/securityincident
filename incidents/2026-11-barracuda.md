@@ -4,7 +4,7 @@ target: Barracuda
 domain: barracuda.com
 status: DEVELOPING
 first_seen: 2026-11-16
-last_updated: 2026-11-16
+last_updated: 2026-12-17
 threat_actor: null
 summary: Chinese threat actors are broadly adopting the agentic AI penetration
   testing framework to accelerate their attacks. The post Barracuda Hacked Amid
@@ -44,3 +44,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Barracuda links cloud breach to ARTEX AI-powered cyberattack
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/barracuda-links-cloud-breach-to-artex-ai-powered-cyberattack/)
+
+### 2026-12-17 08:36 UTC
+- **Event:** Press Coverage: Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html)
