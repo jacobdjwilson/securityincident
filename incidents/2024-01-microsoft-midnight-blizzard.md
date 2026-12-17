@@ -1231,3 +1231,8 @@ Microsoft disclosed an intrusion by Russian foreign intelligence threat group Mi
 - **Event:** Press Coverage: NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [The Register Security Report](https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807)
+
+### 2026-12-16 22:01 UTC
+- **Event:** Press Coverage: AI-powered attack reportedly breached US Justice Department exploiting NemesIIS flaw
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Security Affairs Report](https://securityaffairs.com/205755/hacking/ai-powered-attack-reportedly-breached-us-justice-department-exploiting-nemesiis-flaw.html)

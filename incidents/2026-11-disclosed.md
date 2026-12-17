@@ -385,3 +385,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html)
+
+### 2026-12-16 22:32 UTC
+- **Event:** Press Coverage: Luxury watchmaker OMEGA discloses data breach impacting customers
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/)

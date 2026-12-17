@@ -4,7 +4,7 @@ target: Woolworths
 domain: woolworths.com
 status: DEVELOPING
 first_seen: 2026-12-08
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 threat_actor: null
 summary: Australian retail giant Woolworths reported $180 million in sales
   losses after a cyberattack forced it to shut down online shopping last week.
@@ -60,3 +60,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Supermarket chain takes itself offline after seeing criminal activity ‘across additional systems’
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [The Register Security Report](https://www.theregister.com/security/2026/12/08/supermarket-chain-takes-itself-offline-after-seeing-criminal-activity-across-additional-systems/5315202)
+
+### 2026-12-17 02:13 UTC
+- **Event:** Mainstream Media Pickup: Australian grocery chain Woolworths won't reopen online shopping until 2027 after cyberattacks
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [AP News Report](https://news.google.com/rss/articles/CBMixgFBVV95cUxOUUU5N0ZtVmQ4b3JlNmFfdHlZcGxCeVQzNG4zWWdUMUxfNm9LOTFZZ1pxeHlfWWdlZlhaNk5TZlNSNmp6aExBZzA2aTBHVGJBS0FIaFBlUm5mVU9MbGM4NmFFOXEydUxJSXFFTnBNcXVkRWx5bXdncGhUYlZtQnZMRnRGX01DYlpkM050bzlZdVFLR2JaeTJRTXhzX0lHbEhyYXFGYUl1cDBESjBMa0F5em4xSWhDUEZRZWYtN3VoUHJkaHRBZ2c?oc=5)
