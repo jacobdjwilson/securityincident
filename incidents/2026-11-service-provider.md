@@ -4,7 +4,7 @@ target: service provider
 domain: serviceprovider.com
 status: DEVELOPING
 first_seen: 2026-10-21
-last_updated: 2026-12-15
+last_updated: 2026-12-17
 threat_actor: null
 summary: Minister calls notification delay 'not acceptable' after October attack
   on Irish banking player Wellington IT came to light in November
@@ -73,3 +73,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Barnes & Noble warns customers of data breach
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [DataBreaches.net Report](https://databreaches.net/2026/12/14/barnes-noble-warns-customers-of-data-breach/)
+
+### 2026-12-17 20:19 UTC
+- **Event:** Press Coverage: Booking.com warns of third-party breach exposing ID verification data
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/)

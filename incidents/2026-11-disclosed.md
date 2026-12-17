@@ -4,7 +4,7 @@ target: Disclosed
 domain: disclosed.com
 status: CONFIRMED
 first_seen: 2026-11-02
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 threat_actor: PixelLeaks
 summary: Disclosed was listed on the PixelLeaks ransomware extortion leak
   portal. Unverified extortion claim alleging unauthorized network access and
@@ -390,3 +390,13 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Luxury watchmaker OMEGA discloses data breach impacting customers
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/)
+
+### 2026-12-17 19:24 UTC
+- **Event:** Press Coverage: Redis suffers security breach exposing customer database backups
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/)
+
+### 2026-12-17 14:49 UTC
+- **Event:** Press Coverage: AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html)

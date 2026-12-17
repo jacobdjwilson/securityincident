@@ -45,3 +45,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html)
+
+### 2026-12-17 12:34 UTC
+- **Event:** Press Coverage: US Justice Department Reportedly Hacked via NemesIIS Vulnerability
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [SecurityWeek Report](https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/)
