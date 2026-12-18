@@ -4,7 +4,7 @@ target: Disclosed
 domain: disclosed.com
 status: CONFIRMED
 first_seen: 2026-11-02
-last_updated: 2026-12-17
+last_updated: 2026-12-18
 threat_actor: PixelLeaks
 summary: Disclosed was listed on the PixelLeaks ransomware extortion leak
   portal. Unverified extortion claim alleging unauthorized network access and
@@ -27,6 +27,7 @@ tags:
   - cve-2026-136858
   - cve-2026-129817
   - cve-2026-140097
+  - cve-2017-10271
 industry: Other
 compromised_data:
   - Authentication Credentials
@@ -38,6 +39,7 @@ cve_ids:
   - CVE-2026-136858
   - CVE-2026-129817
   - CVE-2026-140097
+  - CVE-2017-10271
 vendor_advisories:
   - publisher: Disclosed
     advisory_id: N-able Kills Legacy APIs, Patches 17 N-central Zero-Days
@@ -400,3 +402,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html)
+
+### 2026-12-18 15:22 UTC
+- **Event:** Press Coverage: British tax agency was hacked and never told 8.5 million people their data was stolen
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Record by Recorded Future Report](https://therecord.media/british-tax-agency-hacked-and-never-told-victims)

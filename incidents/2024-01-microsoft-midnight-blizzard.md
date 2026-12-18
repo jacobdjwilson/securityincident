@@ -4,7 +4,7 @@ target: Microsoft
 domain: microsoft.com
 status: CONFIRMED
 first_seen: 2024-01-12
-last_updated: 2026-12-17
+last_updated: 2026-12-18
 threat_actor: Midnight Blizzard (APT29)
 industry: Technology
 incident_type: Nation-State Password Spray & Cloud Access
@@ -1246,3 +1246,8 @@ Microsoft disclosed an intrusion by Russian foreign intelligence threat group Mi
 - **Event:** Press Coverage: What We Missed: Chinese Code Found in Air Force's Platform One
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Dark Reading Report](https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one)
+
+### 2026-12-18 12:53 UTC
+- **Event:** Press Coverage: Microsoft Security Scan Triggered Major Azure Outage
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [SecurityWeek Report](https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/)

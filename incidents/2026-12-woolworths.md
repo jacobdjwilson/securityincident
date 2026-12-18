@@ -4,7 +4,7 @@ target: Woolworths
 domain: woolworths.com
 status: DEVELOPING
 first_seen: 2026-12-08
-last_updated: 2026-12-17
+last_updated: 2026-12-18
 threat_actor: null
 summary: Australian retail giant Woolworths reported $180 million in sales
   losses after a cyberattack forced it to shut down online shopping last week.
@@ -14,6 +14,7 @@ tags:
   - developing
   - general-media
   - media-pickup
+  - investigative
 compromised_data:
   - Authentication Credentials
 ---
@@ -65,3 +66,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Mainstream Media Pickup: Australian grocery chain Woolworths won't reopen online shopping until 2027 after cyberattacks
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [AP News Report](https://news.google.com/rss/articles/CBMixgFBVV95cUxOUUU5N0ZtVmQ4b3JlNmFfdHlZcGxCeVQzNG4zWWdUMUxfNm9LOTFZZ1pxeHlfWWdlZlhaNk5TZlNSNmp6aExBZzA2aTBHVGJBS0FIaFBlUm5mVU9MbGM4NmFFOXEydUxJSXFFTnBNcXVkRWx5bXdncGhUYlZtQnZMRnRGX01DYlpkM050bzlZdVFLR2JaeTJRTXhzX0lHbEhyYXFGYUl1cDBESjBMa0F5em4xSWhDUEZRZWYtN3VoUHJkaHRBZ2c?oc=5)
+
+### 2026-12-18 13:12 UTC
+- **Event:** Press Coverage: Woolworths cyberattack: online shopping shut until 2027 after A$180 million sales hit
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [DataBreaches.net Report](https://databreaches.net/2026/12/18/woolworths-cyberattack-online-shopping-shut-until-2027-after-a180-million-sales-hit/)

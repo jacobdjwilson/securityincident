@@ -71,3 +71,13 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: 1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html)
+
+### 2026-12-18 14:31 UTC
+- **Event:** Press Coverage: Fake Job Interview Led to 1Password Data Breach
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [SecurityWeek Report](https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/)
+
+### 2026-12-18 14:27 UTC
+- **Event:** Press Coverage: 1Password to ditch corporate Linux devices after bogus job interview led to breach
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Register Security Report](https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662)

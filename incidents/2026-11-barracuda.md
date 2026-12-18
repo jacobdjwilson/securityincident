@@ -62,3 +62,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Barracuda Warns of Third Exploited ESG Vulnerability Since November
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [SecurityWeek Report](https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/)
+
+### 2026-12-18 13:02 UTC
+- **Event:** Press Coverage: Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Help Net Security Report](https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/)

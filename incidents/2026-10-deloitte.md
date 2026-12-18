@@ -83,3 +83,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Deloitte data breach exposed info of nearly 390,000 employees
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/)
+
+### 2026-12-18 14:36 UTC
+- **Event:** Press Coverage: In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [SecurityWeek Report](https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/)
