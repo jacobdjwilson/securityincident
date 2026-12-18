@@ -4,7 +4,7 @@ target: 1Password
 domain: 1password.com
 status: DEVELOPING
 first_seen: 2026-11-25
-last_updated: 2026-12-03
+last_updated: 2026-12-18
 threat_actor: null
 summary: "Dave Barr reports: Malicious code sent through one employee’s
   corporate GitHub account made 1Password’s own backend services download
@@ -61,3 +61,13 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: What We Missed: 1Password Breached Via GitHub Account
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Dark Reading Report](https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account)
+
+### 2026-12-18 08:13 UTC
+- **Event:** Press Coverage: 1Password links November security breach to fake job interview
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/)
+
+### 2026-12-18 06:04 UTC
+- **Event:** Press Coverage: 1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html)

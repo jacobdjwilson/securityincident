@@ -4,7 +4,7 @@ target: Barracuda
 domain: barracuda.com
 status: DEVELOPING
 first_seen: 2026-11-16
-last_updated: 2026-12-17
+last_updated: 2026-12-18
 threat_actor: null
 summary: Chinese threat actors are broadly adopting the agentic AI penetration
   testing framework to accelerate their attacks. The post Barracuda Hacked Amid
@@ -13,8 +13,11 @@ tags:
   - threat-intel
   - developing
   - media-pickup
+  - cve-2026-151754
 compromised_data:
   - Authentication Credentials
+cve_ids:
+  - CVE-2026-151754
 ---
 
 ## Incident Overview
@@ -49,3 +52,13 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html)
+
+### 2026-12-18 11:24 UTC
+- **Event:** Press Coverage: New Barracuda ESG vulnerability exploited in zero-day attacks
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/)
+
+### 2026-12-18 09:12 UTC
+- **Event:** Press Coverage: Barracuda Warns of Third Exploited ESG Vulnerability Since November
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [SecurityWeek Report](https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/)

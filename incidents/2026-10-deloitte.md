@@ -4,7 +4,7 @@ target: Deloitte
 domain: deloitte.com
 status: CONFIRMED
 first_seen: 2026-10-09
-last_updated: 2026-12-14
+last_updated: 2026-12-18
 threat_actor: Thegentlemen
 summary: Deloitte was listed on the Thegentlemen ransomware extortion leak
   portal. Unverified extortion claim alleging unauthorized network access and
@@ -78,3 +78,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Deloitte breach exposes employees’ bank account numbers, compensation details
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [Help Net Security Report](https://www.helpnetsecurity.com/2026/12/14/deloitte-breach-exposes-employees-bank-account-numbers-compensation-details/)
+
+### 2026-12-18 10:20 UTC
+- **Event:** Press Coverage: Deloitte data breach exposed info of nearly 390,000 employees
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/)

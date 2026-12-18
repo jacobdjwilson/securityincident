@@ -4,7 +4,7 @@ target: service provider
 domain: serviceprovider.com
 status: DEVELOPING
 first_seen: 2026-10-21
-last_updated: 2026-12-17
+last_updated: 2026-12-18
 threat_actor: null
 summary: Minister calls notification delay 'not acceptable' after October attack
   on Irish banking player Wellington IT came to light in November
@@ -78,3 +78,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Booking.com warns of third-party breach exposing ID verification data
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/)
+
+### 2026-12-18 09:46 UTC
+- **Event:** Press Coverage: Booking.com discloses second breach this year, customers’ ID verification data exposed
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Help Net Security Report](https://www.helpnetsecurity.com/2026/12/18/booking-com-identity-verification-data-breach/)
