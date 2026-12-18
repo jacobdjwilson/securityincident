@@ -67,3 +67,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Help Net Security Report](https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/)
+
+### 2026-12-18 18:38 UTC
+- **Event:** Press Coverage: Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack
+- **Verification:** GOVERNMENT ADVISORY
+- **Source:** [Dark Reading Report](https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack)
