@@ -1241,3 +1241,8 @@ Microsoft disclosed an intrusion by Russian foreign intelligence threat group Mi
 - **Event:** Press Coverage: Microsoft: Windows IIS2Bleed flaw now exploited in attacks
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/)
+
+### 2026-12-17 21:30 UTC
+- **Event:** Press Coverage: What We Missed: Chinese Code Found in Air Force's Platform One
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Dark Reading Report](https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one)

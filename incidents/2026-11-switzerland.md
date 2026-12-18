@@ -2,9 +2,9 @@
 id: 2026-11-switzerland
 target: Switzerland
 domain: switzerland.com
-status: DEVELOPING
+status: CONFIRMED
 first_seen: 2026-11-25
-last_updated: 2026-11-27
+last_updated: 2026-12-17
 threat_actor: null
 summary: Switzerland reports its first AI-agent cyberattacks, including critical
   infrastructure breaches, and urges patching internet-facing systems within 24
@@ -14,6 +14,8 @@ tags:
   - threat-intel
   - developing
   - media-pickup
+  - investigative
+  - confirmed
 compromised_data:
   - Authentication Credentials
 ---
@@ -45,3 +47,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [The Hacker News Report](https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html)
+
+### 2026-12-17 23:02 UTC
+- **Event:** Press Coverage: Switzerland Indicted Two Russian Nationals in 8Base Ransomware Investigation; They Admitted to Crimes
+- **Verification:** CONFIRMED BY REGULATOR
+- **Source:** [DataBreaches.net Report](https://databreaches.net/2026/12/17/switzerland-indicted-two-russian-nationals-in-8base-ransomware-investigation-they-admitted-to-crimes/)
