@@ -4,7 +4,7 @@ target: UCA General Insurance Services, Inc
 domain: ucageneralinsuranceservicesinc.com
 status: EMERGING
 first_seen: 2026-11-22
-last_updated: 2026-11-22
+last_updated: 2026-12-19
 threat_actor: EndZone
 summary: UCA General Insurance Services, Inc was listed on the EndZone
   ransomware extortion leak portal. Threat actor claims exfiltration of 250GB of
@@ -41,3 +41,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** UCA General Insurance Services, Inc Listed on EndZone Ransomware Extortion Portal
 - **Verification:** UNVERIFIED CLAIM
 - **Source:** [EndZone Ransomware Leak Site Claim](https://www.ransomware.live/id/VUNBIEdlbmVyYWwgSW5zdXJhbmNlIFNlcnZpY2VzLCBJbmNARW5kWm9uZQ==)
+
+### 2026-12-19 02:51 UTC
+- **Event:** UCA General Insurance Services, Inc. Listed on EndZone Ransomware Extortion Portal
+- **Verification:** UNVERIFIED CLAIM
+- **Source:** [EndZone Ransomware Leak Site Claim](https://www.ransomware.live/id/VUNBIEdlbmVyYWwgSW5zdXJhbmNlIFNlcnZpY2VzLCBJbmMuQEVuZFpvbmU=)
