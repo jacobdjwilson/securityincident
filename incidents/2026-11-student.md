@@ -2,9 +2,9 @@
 id: 2026-11-student
 target: Student
 domain: student.com
-status: ACKNOWLEDGED
+status: CONFIRMED
 first_seen: 2026-11-04
-last_updated: 2026-11-30
+last_updated: 2026-12-19
 threat_actor: null
 summary: "Iceland Review reports: A security breach affected Inna, the
   student-information system used by Icelandic upper-secondary schools. It
@@ -18,6 +18,7 @@ tags:
   - media-pickup
   - threat-intel
   - emerging
+  - confirmed
 compromised_data:
   - Authentication Credentials
 ---
@@ -69,3 +70,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Turnitin confirms student data exposed in education platform breach
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/)
+
+### 2026-12-19 16:15 UTC
+- **Event:** Press Coverage: Oxnard Union confirms data breach two weeks after cyberattack
+- **Verification:** CONFIRMED BY TARGET
+- **Source:** [DataBreaches.net Report](https://databreaches.net/2026/12/19/oxnard-union-confirms-data-breach-two-weeks-after-cyberattack/)
