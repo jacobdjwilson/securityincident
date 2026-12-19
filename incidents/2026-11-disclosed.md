@@ -4,7 +4,7 @@ target: Disclosed
 domain: disclosed.com
 status: CONFIRMED
 first_seen: 2026-11-02
-last_updated: 2026-12-18
+last_updated: 2026-12-19
 threat_actor: PixelLeaks
 summary: Disclosed was listed on the PixelLeaks ransomware extortion leak
   portal. Unverified extortion claim alleging unauthorized network access and
@@ -407,3 +407,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: British tax agency was hacked and never told 8.5 million people their data was stolen
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [The Record by Recorded Future Report](https://therecord.media/british-tax-agency-hacked-and-never-told-victims)
+
+### 2026-12-19 15:17 UTC
+- **Event:** Press Coverage: Konami breach impacts up to 2.24 million accounts dating back to 2003
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/)

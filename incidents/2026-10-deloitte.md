@@ -4,7 +4,7 @@ target: Deloitte
 domain: deloitte.com
 status: CONFIRMED
 first_seen: 2026-10-09
-last_updated: 2026-12-18
+last_updated: 2026-12-19
 threat_actor: Thegentlemen
 summary: Deloitte was listed on the Thegentlemen ransomware extortion leak
   portal. Unverified extortion claim alleging unauthorized network access and
@@ -21,6 +21,7 @@ tags:
   - threat-intel
   - developing
   - media-pickup
+  - investigative
 industry: Professional Services
 compromised_data:
   - Authentication Credentials
@@ -88,3 +89,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [SecurityWeek Report](https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/)
+
+### 2026-12-19 13:11 UTC
+- **Event:** Press Coverage: Deloitte data breach exposed info of nearly 390,000 employees
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [DataBreaches.net Report](https://databreaches.net/2026/12/19/deloitte-data-breach-exposed-info-of-nearly-390000-employees/)
