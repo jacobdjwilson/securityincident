@@ -4,7 +4,7 @@ target: Coinbase
 domain: coinbase.com
 status: CONFIRMED
 first_seen: 2025-05-15
-last_updated: 2025-05-20
+last_updated: 2026-12-18
 threat_actor: null
 summary: Official SEC Form 8-K Item 1.05 disclosure filed by Coinbase regarding
   a material cybersecurity incident.
@@ -14,6 +14,7 @@ tags:
   - confirmed
   - state-ag
   - washington
+  - california
 regulatory_filings:
   - regulator: SEC
     form: Form 8-K Item 1.05
@@ -127,6 +128,15 @@ regulatory_filings:
       19.255.010, disclosing unauthorized system access impacting 3,337
       residents.
     accession_number: BreachA33375
+  - regulator: California Department of Justice
+    form: SB-24 Data Breach Notice (sb24-634701)
+    accession_number: sb24-634701
+    url: https://oag.ca.gov/ecrime/databreach/reports/sb24-634701
+    filing_date: 2026-12-18
+    description: Official statutory data breach notification submitted by Coinbase
+      to the California Department of Justice under California Civil Code §
+      1798.82 (SB-24), disclosing unauthorized access to personal identifiable
+      information of California residents.
 incident_type: Material Cybersecurity Incident
 affected_records: 3337
 ---
@@ -158,3 +168,8 @@ Specific classes of compromised records, infrastructure, or operational systems 
 - **Event:** Washington State Attorney General Breach Notice (RCW 19.255)
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [Washington State Attorney General Breach Notice (RCW 19.255)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA33375.pdf)
+
+### 2026-12-18 17:00 UTC
+- **Event:** California Attorney General Data Breach Notice (SB-24)
+- **Verification:** CONFIRMED BY REGULATOR
+- **Source:** [California Attorney General Data Breach Notice (SB-24)](https://oag.ca.gov/ecrime/databreach/reports/sb24-634701)
