@@ -4,7 +4,7 @@ target: Australia
 domain: australia.com
 status: CONFIRMED
 first_seen: 2026-08-25
-last_updated: 2026-12-16
+last_updated: 2026-12-20
 threat_actor: null
 summary: Australian officials are urging TeamCity customers to patch an actively
   exploited critical flaw, which follows a similar warning from the US
@@ -243,3 +243,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Australia grapples with dozens of cyberattacks as PM blames AI
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [The Record by Recorded Future Report](https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai)
+
+### 2026-12-20 01:39 UTC
+- **Event:** Mainstream Media Pickup: Australia’s Home Affairs hit by cyber attack on online services
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMiowFBVV95cUxOVjZaSExtZXlnZ3RMaGZGX3ZpMTF3b1V4TGNveE90MG5VcjRGc2FCLUVOSVVwcDg4UWpySkhIemZmNXFhSW1SNm5KUFBSZFMzbXpObmpES281MTluMUtwNlpFcThhSnYwUmVqdm1Wa3FHQjJTeWlwT01FNEZJRTUwdExHMFBaVEpyODcyQ1ZkVnkzd0pJdk55WWZjeVBaWEY2M3Bv?oc=5)

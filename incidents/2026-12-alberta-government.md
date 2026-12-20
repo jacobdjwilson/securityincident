@@ -4,7 +4,7 @@ target: Alberta government
 domain: albertagovernment.com
 status: ACKNOWLEDGED
 first_seen: 2026-12-17
-last_updated: 2026-12-17
+last_updated: 2026-12-19
 threat_actor: null
 summary: "Jennifer Keiller reports: The Alberta government is investigating
   after a cyberattack hit its information technology systems, Technology and
@@ -13,6 +13,8 @@ summary: "Jennifer Keiller reports: The Alberta government is investigating
 tags:
   - investigative
   - acknowledged
+  - developing
+  - media-pickup
 compromised_data:
   - Authentication Credentials
 ---
@@ -39,3 +41,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Alberta government hit by cyberattack, personal data accessed: minister
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [DataBreaches.net Report](https://databreaches.net/2026/12/17/alberta-government-hit-by-cyberattack-personal-data-accessed-minister/)
+
+### 2026-12-19 20:38 UTC
+- **Event:** Press Coverage: About 350,000 Albertans may be affected by cyberattack, province says
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [DataBreaches.net Report](https://databreaches.net/2026/12/19/about-350000-albertans-may-be-affected-by-cyberattack-province-says/)

@@ -19,6 +19,7 @@ tags:
   - state-ag
   - california
   - confirmed
+  - general-media
 regulatory_filings:
   - regulator: SEC
     form: Form 8-K Item 8.01
@@ -126,3 +127,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Quest Diagnostics breach exposes health data of 2.45 million patients
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/)
+
+### 2026-12-18 21:56 UTC
+- **Event:** Mainstream Media Pickup: Quest Diagnostics says over 2 million people hit by October data breach
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTk9Sd2drOGFBY3BYWWxCdkR0V0Z4d2lNeUJkRDZrNGQyNHhVTkkzR1Z0YXdMR1NSdEE1d1NEVExyMzUyc19mNlFfNnNqTC1zUXZTYVA4aUdyN05oRnNLODVTRHZCLUVORWFfMWprb2U2eVNHX2hCTXpzMjFLcXlRNzFfZTFTc2RFcGQzeE9TRF9QbGZfMndmaldRV2dDaGdPaHc5ckJLb19NNWdNdmJPOFYxTERXazVHWDI4TnRfYl9TUQ?oc=5)
