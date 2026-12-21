@@ -1,0 +1,88 @@
+---
+id: 2026-12-voya-financial
+target: Voya Financial
+domain: voyafinancial.com
+status: ACKNOWLEDGED
+first_seen: 2026-12-21
+last_updated: 2026-12-21
+threat_actor: null
+summary: Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by
+  Voya Financial acknowledging an ongoing investigation or operational
+  disruption.
+tags:
+  - regulatory
+  - sec-8k
+  - acknowledged
+regulatory_filings:
+  - regulator: SEC
+    form: Form 8-K Item 8.01
+    accession_number: 0001535929-26-000202
+    url: https://www.sec.gov/Archives/edgar/data/1535929/000153592926000202/0001535929-26-000202-index.htm
+    filing_date: 2026-12-21
+    description: >-
+      Item 8.01 Other Events
+
+
+      On October 29, 2026, Voya Financial, Inc. ("Voya" or the "Company")
+      identified a cybersecurity incident involving unauthorized access to two
+      online portals. The incident was promptly contained, with no evidence of
+      further unauthorized activity. The security of customer funds was
+      maintained at all times. The incident did not disrupt the Company's
+      operations or customer account access during regular business hours. Since
+      the time of the incident, all of the Company's systems have remained
+      online and fully operational.
+
+
+      Immediately following the incident, the Company commenced an
+      investigation, with the assistance of a market-leading cybersecurity
+      forensics firm, to assess the incident and ascertain what information may
+      have been accessed. While the investigation is not yet complete, the
+      Company has identified a significant number of financial advisors whose
+      personal information was obtained. The Company is notifying affected
+      individuals directly, while also making required regulatory notifications
+      to relevant state authorities. The Company has offered complimentary
+      credit monitoring and other support to affected individuals. 
+
+
+      As of the date of this Current Report on Form 8-K, the incident has not
+      had any material effect on the Company or its operations, and the Company
+      does not believe that it will have any future material effect.
+
+
+      The information in this current report on Form 8-K includes
+      forward-looking statements within the meaning of the Private Securities
+      Litigation Reform Act of 1995. The Company does not assume any obligation
+      to revise or update these statements to reflect new information,
+      subsequent events or changes in strategy. Factors that may cause actual
+      results to differ from those in any forward-looking statement also include
+      those described under "Risk Factors" and "Management's Discussion and
+      Analysis of Financial Condition and Results of Operations — Trends and
+      Uncertainties" in the Company's Annual Report on Form 10-K, Quarterly
+      Reports on Form 10-Q and in other documents filed from time to time with
+      the SEC, as applicable, all of which are available at www.sec.gov.
+compromised_data:
+  - Authentication Credentials
+---
+
+## Incident Overview
+
+Voya Financial, within its operating sector, has been subject to a cybersecurity incident. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+
+Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by Voya Financial acknowledging an ongoing investigation or operational disruption.
+
+## Compromised Assets & Data Scope
+
+The specific volume of affected customer or organizational records remains under active forensic investigation. Primary affected online infrastructure and perimeter domains include `voyafinancial.com`.
+
+Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
+
+## Statutory Disclosures & Compliance
+
+- **SEC Filing:** Form 8-K Item 8.01 (0001535929-26-000202) - [Filing Link](https://www.sec.gov/Archives/edgar/data/1535929/000153592926000202/0001535929-26-000202-index.htm)
+
+## Timeline
+
+### 2026-12-21 16:00 UTC
+- **Event:** SEC Form 8-K Item 8.01 Disclosure
+- **Verification:** CONFIRMED BY REGULATOR
+- **Source:** [SEC EDGAR 8-K Item 8.01 Filing (0001535929-26-000202)](https://www.sec.gov/Archives/edgar/data/1535929/000153592926000202/0001535929-26-000202-index.htm)

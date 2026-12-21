@@ -4,7 +4,7 @@ target: Microsoft
 domain: microsoft.com
 status: CONFIRMED
 first_seen: 2024-01-12
-last_updated: 2026-12-18
+last_updated: 2026-12-21
 threat_actor: Midnight Blizzard (APT29)
 industry: Technology
 incident_type: Nation-State Password Spray & Cloud Access
@@ -1251,3 +1251,8 @@ Microsoft disclosed an intrusion by Russian foreign intelligence threat group Mi
 - **Event:** Press Coverage: Microsoft Security Scan Triggered Major Azure Outage
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [SecurityWeek Report](https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/)
+
+### 2026-12-21 10:55 UTC
+- **Event:** Mainstream Media Pickup: Microsoft CEO warns AI could impose a &apos;permanent tax&apos; on businesses defending against cyberattacks
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [CNBC Technology Report](https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html)

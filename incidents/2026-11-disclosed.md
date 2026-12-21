@@ -4,7 +4,7 @@ target: Disclosed
 domain: disclosed.com
 status: CONFIRMED
 first_seen: 2026-11-02
-last_updated: 2026-12-19
+last_updated: 2026-12-21
 threat_actor: PixelLeaks
 summary: Disclosed was listed on the PixelLeaks ransomware extortion leak
   portal. Unverified extortion claim alleging unauthorized network access and
@@ -412,3 +412,13 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Konami breach impacts up to 2.24 million accounts dating back to 2003
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/)
+
+### 2026-12-21 13:15 UTC
+- **Event:** Press Coverage: Rail operator Eurostar discloses data breach involving third-party software provider
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Record by Recorded Future Report](https://therecord.media/eurostar-cyberattack-europe-trains)
+
+### 2026-12-21 08:28 UTC
+- **Event:** Press Coverage: Native Instruments discloses customer data breach caused by an unrevoked credential
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Help Net Security Report](https://www.helpnetsecurity.com/2026/12/21/native-instruments-data-breach/)
