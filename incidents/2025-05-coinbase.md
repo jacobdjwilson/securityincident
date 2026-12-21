@@ -4,7 +4,7 @@ target: Coinbase
 domain: coinbase.com
 status: CONFIRMED
 first_seen: 2025-05-15
-last_updated: 2026-12-18
+last_updated: 2026-12-21
 threat_actor: null
 summary: Official SEC Form 8-K Item 1.05 disclosure filed by Coinbase regarding
   a material cybersecurity incident.
@@ -15,6 +15,9 @@ tags:
   - state-ag
   - washington
   - california
+  - threat-intel
+  - developing
+  - media-pickup
 regulatory_filings:
   - regulator: SEC
     form: Form 8-K Item 1.05
@@ -173,3 +176,8 @@ Specific classes of compromised records, infrastructure, or operational systems 
 - **Event:** California Attorney General Data Breach Notice (SB-24)
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [California Attorney General Data Breach Notice (SB-24)](https://oag.ca.gov/ecrime/databreach/reports/sb24-634701)
+
+### 2026-12-21 15:26 UTC
+- **Event:** Press Coverage: Coinbase discloses vendor data breach exposing KYC verification info
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/)

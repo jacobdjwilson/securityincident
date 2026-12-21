@@ -4,7 +4,7 @@ target: Quest Diagnostics
 domain: questdiagnostics.com
 status: CONFIRMED
 first_seen: 2026-10-22
-last_updated: 2026-12-18
+last_updated: 2026-12-21
 threat_actor: null
 summary: Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by
   Quest Diagnostics.
@@ -132,3 +132,13 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Mainstream Media Pickup: Quest Diagnostics says over 2 million people hit by October data breach
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTk9Sd2drOGFBY3BYWWxCdkR0V0Z4d2lNeUJkRDZrNGQyNHhVTkkzR1Z0YXdMR1NSdEE1d1NEVExyMzUyc19mNlFfNnNqTC1zUXZTYVA4aUdyN05oRnNLODVTRHZCLUVORWFfMWprb2U2eVNHX2hCTXpzMjFLcXlRNzFfZTFTc2RFcGQzeE9TRF9QbGZfMndmaldRV2dDaGdPaHc5ckJLb19NNWdNdmJPOFYxTERXazVHWDI4TnRfYl9TUQ?oc=5)
+
+### 2026-12-21 16:15 UTC
+- **Event:** Press Coverage: Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Record by Recorded Future Report](https://therecord.media/quest-cyberattack-data-sec)
+
+### 2026-12-21 13:45 UTC
+- **Event:** Press Coverage: Quest Diagnostics Data Breach Impacts 2.45 Million People
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [SecurityWeek Report](https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/)

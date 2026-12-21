@@ -1256,3 +1256,13 @@ Microsoft disclosed an intrusion by Russian foreign intelligence threat group Mi
 - **Event:** Mainstream Media Pickup: Microsoft CEO warns AI could impose a &apos;permanent tax&apos; on businesses defending against cyberattacks
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [CNBC Technology Report](https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html)
+
+### 2026-12-21 18:53 UTC
+- **Event:** Press Coverage: Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html)
+
+### 2026-12-21 15:10 UTC
+- **Event:** Press Coverage: ⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html)
