@@ -427,3 +427,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Apple wraps up another iPhone zero-day just in time for Christmas
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [The Register Security Report](https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126)
+
+### 2026-12-22 22:32 UTC
+- **Event:** Press Coverage: Insurance giant Sompo warns of breach exposing 27.6 million records
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/)

@@ -1276,3 +1276,8 @@ Microsoft disclosed an intrusion by Russian foreign intelligence threat group Mi
 - **Event:** Press Coverage: Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [SecurityWeek Report](https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/)
+
+### 2026-12-22 21:25 UTC
+- **Event:** Press Coverage: Hackers breach Microsoft Cloud Partner environments at Dicker Data
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/)

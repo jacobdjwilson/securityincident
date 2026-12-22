@@ -4,8 +4,8 @@ target: Bay Area Community Health
 domain: bayareacommunityhealth.com
 status: CONFIRMED
 first_seen: 2026-01-16
-last_updated: 2026-01-16
-threat_actor: null
+last_updated: 2026-12-22
+threat_actor: Morpheus
 summary: State of California Department of Justice data breach disclosure notice
   filed by Bay Area Community Health.
 tags:
@@ -13,6 +13,10 @@ tags:
   - state-ag
   - california
   - confirmed
+  - extortion
+  - ransomware-claim
+  - morpheus
+  - emerging
 regulatory_filings:
   - regulator: California Department of Justice
     form: SB-24 Data Breach Notice (sb24-617255)
@@ -25,6 +29,7 @@ regulatory_filings:
     accession_number: sb24-617255
 compromised_data:
   - Authentication Credentials
+industry: Healthcare
 ---
 
 ## Incident Overview
@@ -49,3 +54,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** California Attorney General Data Breach Notice (SB-24)
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [California Attorney General Data Breach Notice (SB-24)](https://oag.ca.gov/ecrime/databreach/reports/sb24-617255)
+
+### 2026-12-22 09:17 UTC
+- **Event:** Bay Area Community Health Listed on Morpheus Ransomware Extortion Portal
+- **Verification:** UNVERIFIED CLAIM
+- **Source:** [Morpheus Ransomware Leak Site Claim](https://www.ransomware.live/id/QmF5IEFyZWEgQ29tbXVuaXR5IEhlYWx0aEBtb3JwaGV1cw==)
