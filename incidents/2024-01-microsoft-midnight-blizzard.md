@@ -1271,3 +1271,8 @@ Microsoft disclosed an intrusion by Russian foreign intelligence threat group Mi
 - **Event:** Press Coverage: Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html)
+
+### 2026-12-22 10:50 UTC
+- **Event:** Press Coverage: Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [SecurityWeek Report](https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/)

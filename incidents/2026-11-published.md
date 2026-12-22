@@ -4,7 +4,7 @@ target: Published
 domain: published.com
 status: CONFIRMED
 first_seen: 2026-09-07
-last_updated: 2026-12-17
+last_updated: 2026-12-22
 threat_actor: PixelLeaks
 summary: Published was listed on the PixelLeaks ransomware extortion leak
   portal. Unverified extortion claim alleging unauthorized network access and
@@ -144,3 +144,13 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Harness automates container image hardening to accelerate zero-day remediation
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Help Net Security Report](https://www.helpnetsecurity.com/2026/12/17/harness-hardened-images-security-testing-agent/)
+
+### 2026-12-22 12:19 UTC
+- **Event:** Press Coverage: AI agents used in hacking campaign targeting US, European defense industries
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Record by Recorded Future Report](https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies)
+
+### 2026-12-22 07:17 UTC
+- **Event:** Press Coverage: Open-weight AI models are just a few months behind the best closed ones at hacking
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Help Net Security Report](https://www.helpnetsecurity.com/2026/12/22/ai-models-offensive-cyber-capabilities/)

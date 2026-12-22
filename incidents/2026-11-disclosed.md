@@ -4,7 +4,7 @@ target: Disclosed
 domain: disclosed.com
 status: CONFIRMED
 first_seen: 2026-11-02
-last_updated: 2026-12-21
+last_updated: 2026-12-22
 threat_actor: PixelLeaks
 summary: Disclosed was listed on the PixelLeaks ransomware extortion leak
   portal. Unverified extortion claim alleging unauthorized network access and
@@ -422,3 +422,8 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Native Instruments discloses customer data breach caused by an unrevoked credential
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Help Net Security Report](https://www.helpnetsecurity.com/2026/12/21/native-instruments-data-breach/)
+
+### 2026-12-22 12:18 UTC
+- **Event:** Press Coverage: Apple wraps up another iPhone zero-day just in time for Christmas
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Register Security Report](https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126)
