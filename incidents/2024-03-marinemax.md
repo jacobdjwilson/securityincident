@@ -158,21 +158,14 @@ regulatory_filings:
 incident_type: Material Cybersecurity Incident
 ---
 
-## Incident Overview
-
-Marinemax, within its operating sector, has been subject to a cybersecurity incident disclosed to federal securities regulators. Ground-truth telemetry indicates the event prompted statutory disclosure under SEC cybersecurity reporting mandates.
+## Summary
 
 Official SEC Form 8-K Item 1.05 disclosure filed by Marinemax regarding a material cybersecurity incident.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-The specific volume of affected customer, employee, or organizational records remains under active technical audit or disclosed in primary filings. Primary online perimeter and corporate domains include `marinemax.com`.
-
-Specific classes of compromised records, infrastructure, or operational systems are detailed in the official statutory filings below.
-
-## Statutory Disclosures & Compliance
-
-- **SEC Filing:** Form 8-K Item 1.05 (0000950170-24-030041) - [Filing Link](https://www.sec.gov/Archives/edgar/data/1057060/000095017024030041/0000950170-24-030041-index.htm)
+- **SEC:** [Form 8-K Item 1.05](https://www.sec.gov/Archives/edgar/data/1057060/000095017024030041/0000950170-24-030041-index.htm) (2024-03-12)
+- **SEC:** [Form 8-K Item 1.05](https://www.sec.gov/Archives/edgar/data/1057060/000095017024038881/0000950170-24-038881-index.htm) (2024-04-01)
 
 ## Timeline
 
@@ -180,8 +173,3 @@ Specific classes of compromised records, infrastructure, or operational systems 
 - **Event:** SEC Form 8-K Item 1.05 Disclosure
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [SEC EDGAR 8-K Filing (0000950170-24-030041)](https://www.sec.gov/Archives/edgar/data/1057060/000095017024030041/0000950170-24-030041-index.htm)
-
-### 2024-04-01 16:00 UTC
-- **Event:** SEC Form 8-K Item 1.05 Disclosure
-- **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [SEC EDGAR 8-K Filing (0000950170-24-038881)](https://www.sec.gov/Archives/edgar/data/1057060/000095017024038881/0000950170-24-038881-index.htm)

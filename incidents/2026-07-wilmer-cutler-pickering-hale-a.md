@@ -38,21 +38,14 @@ compromised_data:
   - Authentication Credentials
 ---
 
-## Incident Overview
-
-Wilmer Cutler Pickering Hale and Dorr, within its operating sector, has been subject to a cybersecurity incident. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+## Summary
 
 Washington State Attorney General formal data breach disclosure notice filed by Wilmer Cutler Pickering Hale and Dorr affecting 17,253 residents.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-Current disclosures quantify the affected population at approximately 17,253 records/individuals. Primary affected online infrastructure and perimeter domains include `wilmercutlerpickeringhalea.com`.
-
-Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
-
-## Statutory Disclosures & Compliance
-
-- **Washington Attorney General Filing:** RCW 19.255 Data Breach Notice (2026-07-15) - [Filing Link](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA41816.pdf)
+- **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA41816)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA41816.pdf) (2026-07-15)
+- **California Department of Justice:** [SB-24 Data Breach Notice (sb24-626307)](https://oag.ca.gov/ecrime/databreach/reports/sb24-626307) (2026-07-10)
 
 ## Timeline
 

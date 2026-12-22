@@ -23,21 +23,13 @@ regulatory_filings:
 incident_type: Unauthorized System Access / Active Investigation
 ---
 
-## Incident Overview
-
-Dick'S Sporting Goods, within its operating sector, has been subject to a cybersecurity incident disclosed to federal securities regulators. Ground-truth telemetry indicates the event prompted statutory disclosure under SEC cybersecurity reporting mandates.
+## Summary
 
 Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by Dick'S Sporting Goods.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-The specific volume of affected customer, employee, or organizational records remains under active technical audit or disclosed in primary filings. Primary online perimeter and corporate domains include `dickssportinggoods.com`.
-
-Specific classes of compromised records, infrastructure, or operational systems are detailed in the official statutory filings below.
-
-## Statutory Disclosures & Compliance
-
-- **SEC Filing:** Form 8-K Item 8.01 (0001089063-24-000104) - [Filing Link](https://www.sec.gov/Archives/edgar/data/1089063/000108906324000104/0001089063-24-000104-index.htm)
+- **SEC:** [Form 8-K Item 8.01](https://www.sec.gov/Archives/edgar/data/1089063/000108906324000104/0001089063-24-000104-index.htm) (2024-08-28)
 
 ## Timeline
 

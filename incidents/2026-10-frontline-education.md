@@ -42,23 +42,36 @@ compromised_data:
 affected_records: 40494
 ---
 
-## Incident Overview
-
-Frontline Education, within its operating sector, has been subject to a cybersecurity incident. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+## Summary
 
 State of California Department of Justice data breach disclosure notice filed by Frontline Education.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-The specific volume of affected customer or organizational records remains under active forensic investigation. Primary affected online infrastructure and perimeter domains include `frontlineeducation.com`.
-
-Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
-
-## Statutory Disclosures & Compliance
-
-- **California Department of Justice Filing:** SB-24 Data Breach Notice (2026-10-26) - [Filing Link](https://oag.ca.gov/ecrime/databreach/reports/sb24-631925)
+- **California Department of Justice:** [SB-24 Data Breach Notice (sb24-631925)](https://oag.ca.gov/ecrime/databreach/reports/sb24-631925) (2026-10-26)
+- **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA43502)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43502.pdf) (2026-10-27)
 
 ## Timeline
+
+### 2026-11-09 10:09 UTC
+- **Event:** Press Coverage: Over 3 Million People Hit by Frontline Education Data Breach
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [SecurityWeek Report](https://www.securityweek.com/3-million-people-hit-by-frontline-education-data-breach/)
+
+### 2026-11-03 14:32 UTC
+- **Event:** Press Coverage: Frontline Education Data Breach Impacts Over 1.3 Million
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [SecurityWeek Report](https://www.securityweek.com/frontline-education-data-breach-impacts-over-1-3-million/)
+
+### 2026-10-29 19:45 UTC
+- **Event:** Press Coverage: Student SSNs and Medicaid IDs Exposed in Frontline School Software Breach
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [DataBreaches.net Report](https://databreaches.net/2026/10/29/student-ssns-and-medicaid-ids-exposed-in-frontline-school-software-breach/)
+
+### 2026-10-27 16:30 UTC
+- **Event:** Washington State Attorney General Breach Notice (RCW 19.255)
+- **Verification:** CONFIRMED BY REGULATOR
+- **Source:** [Washington State Attorney General Breach Notice (RCW 19.255)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43502.pdf)
 
 ### 2026-10-26 17:00 UTC
 - **Event:** California Attorney General Data Breach Notice (SB-24)
@@ -69,23 +82,3 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Frontline Education Breach Impacts K-12 School District Staff
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Infosecurity Magazine Report](https://www.infosecurity-magazine.com/news/frontline-education-breach-k12/)
-
-### 2026-10-29 19:45 UTC
-- **Event:** Press Coverage: Student SSNs and Medicaid IDs Exposed in Frontline School Software Breach
-- **Verification:** INDEPENDENT VERIFICATION
-- **Source:** [DataBreaches.net Report](https://databreaches.net/2026/10/29/student-ssns-and-medicaid-ids-exposed-in-frontline-school-software-breach/)
-
-### 2026-11-03 14:32 UTC
-- **Event:** Press Coverage: Frontline Education Data Breach Impacts Over 1.3 Million
-- **Verification:** INDEPENDENT VERIFICATION
-- **Source:** [SecurityWeek Report](https://www.securityweek.com/frontline-education-data-breach-impacts-over-1-3-million/)
-
-### 2026-10-27 16:30 UTC
-- **Event:** Washington State Attorney General Breach Notice (RCW 19.255)
-- **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [Washington State Attorney General Breach Notice (RCW 19.255)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43502.pdf)
-
-### 2026-11-09 10:09 UTC
-- **Event:** Press Coverage: Over 3 Million People Hit by Frontline Education Data Breach
-- **Verification:** INDEPENDENT VERIFICATION
-- **Source:** [SecurityWeek Report](https://www.securityweek.com/3-million-people-hit-by-frontline-education-data-breach/)

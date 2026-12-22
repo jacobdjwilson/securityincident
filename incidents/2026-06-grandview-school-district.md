@@ -28,21 +28,13 @@ compromised_data:
   - Authentication Credentials
 ---
 
-## Incident Overview
-
-Grandview School District, within its operating sector, has been subject to a cybersecurity incident. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+## Summary
 
 Washington State Attorney General formal data breach disclosure notice filed by Grandview School District affecting 9,414 residents.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-Current disclosures quantify the affected population at approximately 9,414 records/individuals. Primary affected online infrastructure and perimeter domains include `grandviewschooldistrict.com`.
-
-Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
-
-## Statutory Disclosures & Compliance
-
-- **Washington Attorney General Filing:** RCW 19.255 Data Breach Notice (2026-06-15) - [Filing Link](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA41325.pdf)
+- **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA41325)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA41325.pdf) (2026-06-15)
 
 ## Timeline
 

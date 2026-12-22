@@ -21,7 +21,7 @@
     "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
     "type": "agency-advisory",
     "defaultVerification": "GOVERNMENT ADVISORY",
-    "enabled": true
+    "enabled": false
   },
   {
     "id": "databreaches-net",
@@ -85,7 +85,7 @@
     "url": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml",
     "type": "agency-advisory",
     "defaultVerification": "GOVERNMENT ADVISORY",
-    "enabled": true
+    "enabled": false
   },
   {
     "id": "hipaa-journal",

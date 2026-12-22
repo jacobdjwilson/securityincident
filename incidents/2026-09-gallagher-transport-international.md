@@ -40,22 +40,14 @@ regulatory_filings:
       impacting 1,554 residents.
 ---
 
-## Incident Overview
+## Summary
 
-The **Gallagher Transport International** cybersecurity event represents a confirmed **Network Intrusion & Data Exfiltration** within the **Transportation & Logistics** sector, attributed to the **Unknown / Unattributed** cyber threat collective. Discovered through technical indicators and regulatory breach filings, the event resulted in unauthorized access to sensitive internal IT environments, with the exact population scope undergoing regulatory audit.
+State of California Department of Justice data breach disclosure notice filed by Gallagher Transport International.
 
-Initial forensics indicate that threat actors successfully circumvented boundary defenses, leading to anomalous data staging and unauthorized exfiltration of sensitive assets. Following discovery, incident response teams initiated containment procedures, isolated affected nodes, and engaged external digital forensics specialists.
+## Regulatory Filings
 
-## Compromised Assets & Data Scope
-
-Forensic telemetry and statutory disclosure filings confirm exposure of the following sensitive asset categories:
-- **Primary Data Classes:** Personal Identifiable Information (PII), Corporate Contact Records.
-- **Infrastructure Impact:** Core operational servers and cloud databases subjected to unauthorized query and exfiltration.
-- **Risk Assessment:** Compromised credentials and identity data carry heightened risk of secondary spearphishing, fraudulent identity claims, and unauthorized account access.
-
-## Statutory Disclosures & Compliance
-
-In adherence to statutory breach notification mandates, official filings have been registered with federal and state regulatory authorities to inform affected stakeholders and oversight bodies. Regulatory authorities continue to monitor post-incident technical remediation and audit controls.
+- **State of California Department of Justice:** [SB-24 Data Breach Notice (sb24-630300)](https://oag.ca.gov/ecrime/databreach/reports/sb24-630300)
+- **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA43005)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43005.pdf) (2026-09-25)
 
 ## Timeline
 

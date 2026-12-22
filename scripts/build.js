@@ -2,7 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import matter from './matter.js';
 import { marked } from 'marked';
-import { calculateConfidenceScore, extractDomainFromUrl } from './weights.js';
+import { calculateConfidenceScore, calculatePriorityScore, extractDomainFromUrl } from './weights.js';
 
 const ROOT_DIR = process.cwd();
 const INCIDENTS_DIR = path.join(ROOT_DIR, 'incidents');
@@ -174,7 +174,10 @@ function formatRssPubDate(dateStr, milestones) {
 
 function generateRssFeed(incidents) {
   const buildDate = new Date().toUTCString();
-  const itemsXml = incidents.map(inc => {
+  const feedItems = [...incidents]
+    .sort((a, b) => (b.last_updated || '').localeCompare(a.last_updated || ''))
+    .slice(0, 50);
+  const itemsXml = feedItems.map(inc => {
     const permalink = `${SITE_URL}/incidents/${inc.id}.html`;
     const pubDate = formatRssPubDate(inc.last_updated, inc.milestones);
     const title = `[${inc.status}] ${inc.target} — ${inc.summary}`;
@@ -258,7 +261,10 @@ function generateJsonFeed(incidents) {
         url: `${SITE_URL}/about.html`
       }
     ],
-    items: incidents.map(inc => {
+    items: [...incidents]
+      .sort((a, b) => (b.last_updated || '').localeCompare(a.last_updated || ''))
+      .slice(0, 50)
+      .map(inc => {
       const permalink = `${SITE_URL}/incidents/${inc.id}.html`;
       const dateModified = inc.last_updated ? `${inc.last_updated}T00:00:00Z` : undefined;
       const datePublished = inc.first_seen ? `${inc.first_seen}T00:00:00Z` : dateModified;
@@ -600,6 +606,7 @@ function generateFeedCardHtml(inc) {
        data-actor="${inc.threat_actor || ''}" 
        data-tags="${(inc.tags || []).join(' ')}"
        data-confidence="${conf.confidencePercent}"
+       data-priority="${(inc.priority || 0).toFixed(4)}"
        data-updated="${inc.last_updated || ''}"
        data-first-seen="${inc.first_seen || ''}"
        data-month="${month}"
@@ -2508,8 +2515,9 @@ async function build() {
       narrativeHtml
     };
 
-    // Calculate deterministic Open Weights Confidence Score
+    // Calculate deterministic Open Weights Confidence Score & time-decayed Priority Score
     incidentObj.confidence = calculateConfidenceScore(incidentObj);
+    incidentObj.priority = calculatePriorityScore(incidentObj);
 
     incidents.push(incidentObj);
 
@@ -2518,8 +2526,12 @@ async function build() {
     fs.writeFileSync(path.join(DIST_INCIDENTS_DIR, `${incidentObj.id}.html`), incidentHtml, 'utf-8');
   }
 
-  // Sort incidents by last_updated descending by default
-  incidents.sort((a, b) => (b.last_updated || '').localeCompare(a.last_updated || ''));
+  // Sort incidents by time-decayed Priority Score descending by default
+  incidents.sort((a, b) => {
+    const diff = (b.priority || 0) - (a.priority || 0);
+    if (Math.abs(diff) > 0.001) return diff;
+    return (b.last_updated || '').localeCompare(a.last_updated || '');
+  });
 
   // Compute global telemetry stats & trends
   const stats = computeTelemetryStats(incidents);
@@ -2565,8 +2577,9 @@ async function build() {
   // Output pipeline-status.json
   fs.writeFileSync(path.join(DIST_DIR, 'pipeline-status.json'), JSON.stringify(pipelineStatus, null, 2), 'utf-8');
 
-  // Output search index JSON for instant client search
-  fs.writeFileSync(path.join(DIST_DIR, 'search-index.json'), JSON.stringify(incidents, null, 2), 'utf-8');
+  // Output compact search index JSON for instant client search (strip rendered narrativeHtml)
+  const searchIndex = incidents.map(({ narrativeHtml, ...rest }) => rest);
+  fs.writeFileSync(path.join(DIST_DIR, 'search-index.json'), JSON.stringify(searchIndex), 'utf-8');
 
   // Output standard RSS 2.0 Feed
   const rssXml = generateRssFeed(incidents);

@@ -7,8 +7,7 @@ first_seen: 2024-03-01
 last_updated: 2024-03-01
 threat_actor: null
 summary: Official SEC Form 8-K Item 1.05 disclosure filed by Federal Home Loan
-  Bank of New York  (CIK 0001329842) regarding a material cybersecurity
-  incident.
+  Bank of New York (CIK 0001329842) regarding a material cybersecurity incident.
 tags:
   - regulatory
   - sec-8k
@@ -49,22 +48,13 @@ regulatory_filings:
 incident_type: Material Cybersecurity Incident
 ---
 
+## Summary
 
-## Incident Overview
+Official SEC Form 8-K Item 1.05 disclosure filed by Federal Home Loan Bank of New York (CIK 0001329842) regarding a material cybersecurity incident.
 
-Federal Home Loan Bank of New York  (CIK 0001329842), within its operating sector, has been subject to a cybersecurity incident disclosed to federal securities regulators. Ground-truth telemetry indicates the event prompted statutory disclosure under SEC cybersecurity reporting mandates.
+## Regulatory Filings
 
-Official SEC Form 8-K Item 1.05 disclosure filed by Federal Home Loan Bank of New York  (CIK 0001329842) regarding a material cybersecurity incident.
-
-## Compromised Assets & Data Scope
-
-The specific volume of affected customer, employee, or organizational records remains under active technical audit or disclosed in primary filings. Primary online perimeter and corporate domains include `federalhomeloanbankofnew.com`.
-
-Specific classes of compromised records, infrastructure, or operational systems are detailed in the official statutory filings below.
-
-## Statutory Disclosures & Compliance
-
-- **SEC Filing:** Form 8-K Item 1.05 (0001654954-24-002505) - [Filing Link](https://www.sec.gov/Archives/edgar/data/1329842/000165495424002505/0001654954-24-002505-index.htm)
+- **SEC:** [Form 8-K Item 1.05](https://www.sec.gov/Archives/edgar/data/1329842/000165495424002505/0001654954-24-002505-index.htm) (2024-03-01)
 
 ## Timeline
 
@@ -72,4 +62,3 @@ Specific classes of compromised records, infrastructure, or operational systems 
 - **Event:** SEC Form 8-K Item 1.05 Disclosure
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [SEC EDGAR 8-K Filing (0001654954-24-002505)](https://www.sec.gov/Archives/edgar/data/1329842/000165495424002505/0001654954-24-002505-index.htm)
-

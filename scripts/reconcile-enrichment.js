@@ -204,81 +204,11 @@ const NON_REGULATOR_TERMS = [
 ];
 
 /**
- * Synthesizes a structured 3-part technical briefing for dossiers that lack full narrative sections.
- * Guarantees every incident has:
- *   ## Incident Overview
- *   ## Compromised Assets & Data Scope
- *   ## Statutory Disclosures & Compliance (or ## Authoritative Directives & Vendor Disclosures)
- *   ## Timeline
+ * Preserves clean, zero-boilerplate dossier body.
+ * Leaves existing fact-only sections and Timeline untouched instead of stamping filler prose.
  */
 function synthesizeStructuredDossierBody(data, body) {
-  if (body.includes('## Incident Overview') && body.includes('## Compromised Assets & Data Scope')) {
-    return body;
-  }
-
-  let timelineContent = '';
-  if (body.includes('## Timeline')) {
-    const timelineIdx = body.indexOf('## Timeline');
-    timelineContent = body.slice(timelineIdx);
-  } else {
-    timelineContent = `## Timeline\n\n${body.trim()}`;
-  }
-
-  const targetName = data.target || 'The target organization';
-  const sectorStr = data.industry ? `operating within the ${data.industry} sector` : 'within its operating sector';
-  const actorStr = data.threat_actor ? `attributed to threat actor ${data.threat_actor}` : 'currently unconfirmed or under forensic attribution';
-  const cveStr = Array.isArray(data.cve_ids) && data.cve_ids.length > 0
-    ? ` Active vulnerability telemetry tracks associated Common Vulnerabilities and Exposures: ${data.cve_ids.join(', ')}.`
-    : '';
-  const incidentTypeStr = data.incident_type ? ` classified as ${data.incident_type}` : '';
-  const firstSeenStr = data.first_seen ? ` initially observed on ${data.first_seen}` : '';
-
-  const overviewParagraph1 = `${targetName}, ${sectorStr}, has been subject to a cybersecurity incident${incidentTypeStr}${firstSeenStr}. Ground-truth telemetry indicates the threat activity is ${actorStr}.${cveStr}`;
-  const summaryContext = data.summary && data.summary.trim().length > 20
-    ? `\n\n${data.summary.trim()}`
-    : '';
-
-  const recordsStr = typeof data.affected_records === 'number'
-    ? `Current disclosures quantify the affected population at approximately ${data.affected_records.toLocaleString()} records/individuals.`
-    : 'The specific volume of affected customer or organizational records remains under active forensic investigation.';
-
-  let dataClassesStr = '';
-  if (Array.isArray(data.compromised_data) && data.compromised_data.length > 0) {
-    dataClassesStr = `\n\nIdentified categories of compromised data and impacted assets include:\n${data.compromised_data.map(d => `- ${d}`).join('\n')}`;
-  } else {
-    dataClassesStr = '\n\nSpecific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.';
-  }
-
-  const domainStr = data.domain ? ` Primary affected online infrastructure and perimeter domains include \`${data.domain}\`.` : '';
-
-  let disclosuresTitle = '';
-  let disclosuresContent = '';
-
-  const hasStatutory = Array.isArray(data.regulatory_filings) && data.regulatory_filings.length > 0;
-  const hasAgencies = Array.isArray(data.agency_advisories) && data.agency_advisories.length > 0;
-  const hasVendors = Array.isArray(data.vendor_advisories) && data.vendor_advisories.length > 0;
-
-  if (hasStatutory) {
-    disclosuresTitle = '## Statutory Disclosures & Compliance';
-    disclosuresContent = data.regulatory_filings.map(f =>
-      `- **${f.regulator} Filing:** ${f.form || 'Statutory Disclosure'} (${f.accession_number || f.filing_date || 'Document'}) - [Filing Link](${f.url})`
-    ).join('\n');
-  } else if (hasAgencies || hasVendors) {
-    disclosuresTitle = '## Authoritative Directives & Vendor Disclosures';
-    const parts = [];
-    if (hasAgencies) {
-      parts.push(...data.agency_advisories.map(a => `- **${a.agency} Advisory:** ${a.advisory_id || 'Alert'} - [Agency Direct Link](${a.url})`));
-    }
-    if (hasVendors) {
-      parts.push(...data.vendor_advisories.map(v => `- **${v.publisher || targetName} Security Bulletin:** ${v.advisory_id || 'Security Bulletin'} - [Vendor Bulletin Link](${v.url})`));
-    }
-    disclosuresContent = parts.join('\n');
-  } else {
-    disclosuresTitle = '## Authoritative Directives & Vendor Disclosures';
-    disclosuresContent = `- **Continuous Telemetry Monitoring:** Formal statutory regulatory filings (SEC Form 8-K, State AG portals) and sovereign agency advisories (CISA, NCSC) are continuously monitored via automated ingestion pipeline.`;
-  }
-
-  return `## Incident Overview\n\n${overviewParagraph1}${summaryContext}\n\n## Compromised Assets & Data Scope\n\n${recordsStr}${domainStr}${dataClassesStr}\n\n${disclosuresTitle}\n\n${disclosuresContent}\n\n${timelineContent}`;
+  return body;
 }
 
 /**

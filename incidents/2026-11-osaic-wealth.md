@@ -41,33 +41,26 @@ compromised_data:
 affected_records: 55131
 ---
 
-## Incident Overview
-
-Osaic Wealth, within its operating sector, has been subject to a cybersecurity incident. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+## Summary
 
 State of California Department of Justice data breach disclosure notice filed by Osaic Wealth.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-The specific volume of affected customer or organizational records remains under active forensic investigation. Primary affected online infrastructure and perimeter domains include `osaicwealth.com`.
-
-Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
-
-## Statutory Disclosures & Compliance
-
-- **California Department of Justice Filing:** SB-24 Data Breach Notice (sb24-633513) (sb24-633513) - [Filing Link](https://oag.ca.gov/ecrime/databreach/reports/sb24-633513)
+- **California Department of Justice:** [SB-24 Data Breach Notice (sb24-633513)](https://oag.ca.gov/ecrime/databreach/reports/sb24-633513) (2026-11-30)
+- **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA44235)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA44235.pdf) (2026-11-30)
 
 ## Timeline
-
-### 2026-11-30 17:00 UTC
-- **Event:** California Attorney General Data Breach Notice (SB-24)
-- **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [California Attorney General Data Breach Notice (SB-24)](https://oag.ca.gov/ecrime/databreach/reports/sb24-633513)
 
 ### 2026-12-02 08:15 UTC
 - **Event:** Press Coverage: Osaic Wealth Data Breach Affects 3.3 Million Individuals
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [SecurityWeek Report](https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/)
+
+### 2026-11-30 17:00 UTC
+- **Event:** California Attorney General Data Breach Notice (SB-24)
+- **Verification:** CONFIRMED BY REGULATOR
+- **Source:** [California Attorney General Data Breach Notice (SB-24)](https://oag.ca.gov/ecrime/databreach/reports/sb24-633513)
 
 ### 2026-11-30 16:30 UTC
 - **Event:** Washington State Attorney General Breach Notice (RCW 19.255)

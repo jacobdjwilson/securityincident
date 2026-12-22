@@ -17,21 +17,9 @@ compromised_data:
   - Authentication Credentials
 ---
 
-## Incident Overview
-
-GlobeTopper, within its operating sector, has been subject to a cybersecurity incident. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+## Summary
 
 Hackers breached GlobeTopper, a B2B digital gift card and top-up platform, and stole API credentials belonging to some of its business customers, while gift cards worth about $70,000 were redeemed without authorization. According to a filing with...
-
-## Compromised Assets & Data Scope
-
-The specific volume of affected customer or organizational records remains under active forensic investigation. Primary affected online infrastructure and perimeter domains include `globetopper.com`.
-
-Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
-
-## Authoritative Directives & Vendor Disclosures
-
-- **Continuous Telemetry Monitoring:** Formal statutory regulatory filings (SEC Form 8-K, State AG portals) and sovereign agency advisories (CISA, NCSC) are continuously monitored via automated ingestion pipeline.
 
 ## Timeline
 

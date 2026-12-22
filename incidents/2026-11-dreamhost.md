@@ -40,40 +40,33 @@ compromised_data:
 affected_records: 871
 ---
 
-## Incident Overview
-
-DreamHost, within its operating sector, has been subject to a cybersecurity incident. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+## Summary
 
 State of California Department of Justice data breach disclosure notice filed by DreamHost.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-The specific volume of affected customer or organizational records remains under active forensic investigation. Primary affected online infrastructure and perimeter domains include `dreamhost.com`.
-
-Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
-
-## Statutory Disclosures & Compliance
-
-- **California Department of Justice Filing:** SB-24 Data Breach Notice (2026-11-02) - [Filing Link](https://oag.ca.gov/ecrime/databreach/reports/sb24-632268)
+- **California Department of Justice:** [SB-24 Data Breach Notice (sb24-632268)](https://oag.ca.gov/ecrime/databreach/reports/sb24-632268) (2026-11-02)
+- **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA43628)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43628.pdf) (2026-11-04)
 
 ## Timeline
-
-### 2026-11-02 17:00 UTC
-- **Event:** California Attorney General Data Breach Notice (SB-24)
-- **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [California Attorney General Data Breach Notice (SB-24)](https://oag.ca.gov/ecrime/databreach/reports/sb24-632268)
-
-### 2026-11-04 19:05 UTC
-- **Event:** Press Coverage: DreamHost confirms data breach exposed FTP logins and webmail sessions
-- **Verification:** CONFIRMED BY TARGET
-- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/dreamhost-confirms-data-breach-exposed-ftp-logins-and-webmail-sessions/)
 
 ### 2026-11-05 14:41 UTC
 - **Event:** Press Coverage: ThreatsDay: Apache OFBiz RCE, DreamHost Breach, DeFi Site Hijacks + 17 More Stories
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [The Hacker News Report](https://thehackernews.com/2026/11/threatsday-apache-ofbiz-rce-dreamhost.html)
 
+### 2026-11-04 19:05 UTC
+- **Event:** Press Coverage: DreamHost confirms data breach exposed FTP logins and webmail sessions
+- **Verification:** CONFIRMED BY TARGET
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/dreamhost-confirms-data-breach-exposed-ftp-logins-and-webmail-sessions/)
+
 ### 2026-11-04 16:30 UTC
 - **Event:** Washington State Attorney General Breach Notice (RCW 19.255)
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [Washington State Attorney General Breach Notice (RCW 19.255)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43628.pdf)
+
+### 2026-11-02 17:00 UTC
+- **Event:** California Attorney General Data Breach Notice (SB-24)
+- **Verification:** CONFIRMED BY REGULATOR
+- **Source:** [California Attorney General Data Breach Notice (SB-24)](https://oag.ca.gov/ecrime/databreach/reports/sb24-632268)

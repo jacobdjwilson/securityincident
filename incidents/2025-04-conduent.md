@@ -106,35 +106,27 @@ regulatory_filings:
 incident_type: Material Cybersecurity Incident
 ---
 
-## Incident Overview
-
-Conduent, within its operating sector, has been subject to a cybersecurity incident disclosed to federal securities regulators. Ground-truth telemetry indicates the event prompted statutory disclosure under SEC cybersecurity reporting mandates.
+## Summary
 
 Official SEC Form 8-K Item 1.05 disclosure filed by Conduent regarding a material cybersecurity incident.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-The specific volume of affected customer, employee, or organizational records remains under active technical audit or disclosed in primary filings. Primary online perimeter and corporate domains include `conduent.com`.
-
-Specific classes of compromised records, infrastructure, or operational systems are detailed in the official statutory filings below.
-
-## Statutory Disclosures & Compliance
-
-- **SEC Filing:** Form 8-K Item 1.05 (0001677703-25-000067) - [Filing Link](https://www.sec.gov/Archives/edgar/data/1677703/000167770325000067/0001677703-25-000067-index.htm)
+- **SEC:** [Form 8-K Item 1.05](https://www.sec.gov/Archives/edgar/data/1677703/000167770325000067/0001677703-25-000067-index.htm) (2025-04-14)
 
 ## Timeline
 
-### 2025-04-14 16:00 UTC
-- **Event:** SEC Form 8-K Item 1.05 Disclosure
-- **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [SEC EDGAR 8-K Filing (0001677703-25-000067)](https://www.sec.gov/Archives/edgar/data/1677703/000167770325000067/0001677703-25-000067-index.htm)
+### 2026-10-27 18:21 UTC
+- **Event:** Press Coverage: Conduent to pay $80M to settle 3rd-largest healthcare data breach
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [DataBreaches.net Report](https://databreaches.net/2026/10/27/conduent-to-pay-80m-to-settle-3rd-largest-healthcare-data-breach/)
 
 ### 2026-10-19 14:15 UTC
 - **Event:** Press Coverage: Conduent Agrees to Pay $80m to Settle Data Breach Class Action
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Infosecurity Magazine Report](https://www.infosecurity-magazine.com/news/conduent-settle-data-breach-action/)
 
-### 2026-10-27 18:21 UTC
-- **Event:** Press Coverage: Conduent to pay $80M to settle 3rd-largest healthcare data breach
-- **Verification:** INDEPENDENT VERIFICATION
-- **Source:** [DataBreaches.net Report](https://databreaches.net/2026/10/27/conduent-to-pay-80m-to-settle-3rd-largest-healthcare-data-breach/)
+### 2025-04-14 16:00 UTC
+- **Event:** SEC Form 8-K Item 1.05 Disclosure
+- **Verification:** CONFIRMED BY REGULATOR
+- **Source:** [SEC EDGAR 8-K Filing (0001677703-25-000067)](https://www.sec.gov/Archives/edgar/data/1677703/000167770325000067/0001677703-25-000067-index.htm)

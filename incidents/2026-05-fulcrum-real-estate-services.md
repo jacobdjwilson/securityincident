@@ -28,21 +28,13 @@ compromised_data:
   - Authentication Credentials
 ---
 
-## Incident Overview
-
-Fulcrum Real Estate Services, within its operating sector, has been subject to a cybersecurity incident. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+## Summary
 
 Washington State Attorney General formal data breach disclosure notice filed by Fulcrum Real Estate Services affecting 1,360 residents.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-Current disclosures quantify the affected population at approximately 1,360 records/individuals. Primary affected online infrastructure and perimeter domains include `fulcrumrealestateservices.com`.
-
-Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
-
-## Statutory Disclosures & Compliance
-
-- **Washington Attorney General Filing:** RCW 19.255 Data Breach Notice (2026-05-29) - [Filing Link](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachM24323.pdf)
+- **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachM24323)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachM24323.pdf) (2026-05-29)
 
 ## Timeline
 

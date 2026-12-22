@@ -64,21 +64,13 @@ compromised_data:
   - Authentication Credentials
 ---
 
-## Incident Overview
-
-Voya Financial, within its operating sector, has been subject to a cybersecurity incident. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+## Summary
 
 Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by Voya Financial acknowledging an ongoing investigation or operational disruption.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-The specific volume of affected customer or organizational records remains under active forensic investigation. Primary affected online infrastructure and perimeter domains include `voyafinancial.com`.
-
-Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
-
-## Statutory Disclosures & Compliance
-
-- **SEC Filing:** Form 8-K Item 8.01 (0001535929-26-000202) - [Filing Link](https://www.sec.gov/Archives/edgar/data/1535929/000153592926000202/0001535929-26-000202-index.htm)
+- **SEC:** [Form 8-K Item 8.01](https://www.sec.gov/Archives/edgar/data/1535929/000153592926000202/0001535929-26-000202-index.htm) (2026-12-21)
 
 ## Timeline
 

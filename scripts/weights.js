@@ -203,3 +203,51 @@ export function calculateConfidenceScore(incident) {
     tierLabel: `${confidencePercent}% Confidence`
   };
 }
+
+/**
+ * Calculates a bounded, time-decayed Priority Score for homepage Trending ranking.
+ * Prevents long-lived mega-dossiers from permanently dominating new high-impact breaches.
+ * Half-life: 14 days on last_updated.
+ *
+ * @param {Object} incident
+ * @returns {number}
+ */
+export function calculatePriorityScore(incident) {
+  const data = incident.data || incident;
+  const status = (data.status || 'EMERGING').toUpperCase();
+  if (status === 'REFUTED') return 0;
+
+  const statusWeights = {
+    CONFIRMED: 2.0,
+    ACKNOWLEDGED: 1.65,
+    DEVELOPING: 1.45,
+    EMERGING: 0.7
+  };
+  const statusScore = statusWeights[status] ?? 0.5;
+
+  const affected = typeof data.affected_records === 'number' && data.affected_records > 0 ? data.affected_records : 0;
+  const impactScore = affected > 0 ? Math.min(Math.log10(affected) / 7, 1.0) * 1.5 : 0;
+
+  const conf = incident.confidence || {};
+  const uniqueSources = conf.uniqueSourcesCount || 1;
+  const corrobScore = Math.min(Math.log2(1 + uniqueSources) / 4, 1.0) * 1.2;
+
+  const filings = Array.isArray(data.regulatory_filings) ? data.regulatory_filings : [];
+  const hasSec = filings.some(f => /sec|8-k/i.test(`${f.regulator || ''} ${f.form || ''} ${f.url || ''}`));
+  const filingScore = hasSec ? 0.8 : (filings.length > 0 ? 0.4 : 0);
+
+  const msCount = Array.isArray(incident.milestones) ? incident.milestones.length : 1;
+  const milestoneScore = Math.min(Math.log2(1 + msCount) / 3, 1.0) * 0.6;
+
+  const rawDate = data.last_updated || data.first_seen || '';
+  let ageDays = 365;
+  if (rawDate) {
+    const dt = new Date(rawDate);
+    if (!isNaN(dt.getTime())) {
+      ageDays = Math.max(0, (Date.now() - dt.getTime()) / (1000 * 60 * 60 * 24));
+    }
+  }
+  const decay = Math.pow(0.5, ageDays / 14);
+  const rawScore = statusScore + impactScore + corrobScore + filingScore + milestoneScore;
+  return Number((rawScore * decay).toFixed(4));
+}

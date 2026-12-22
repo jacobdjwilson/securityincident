@@ -94,21 +94,15 @@ incident_type: Material Cybersecurity Incident
 affected_records: 3486
 ---
 
-## Incident Overview
-
-Bitcoin Depot, within its operating sector, has been subject to a cybersecurity incident disclosed to federal securities regulators. Ground-truth telemetry indicates the event prompted statutory disclosure under SEC cybersecurity reporting mandates.
+## Summary
 
 Official SEC Form 8-K Item 1.05 disclosure filed by Bitcoin Depot regarding a material cybersecurity incident.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-The specific volume of affected customer, employee, or organizational records remains under active technical audit or disclosed in primary filings. Primary online perimeter and corporate domains include `bitcoindepot.com`.
-
-Specific classes of compromised records, infrastructure, or operational systems are detailed in the official statutory filings below.
-
-## Statutory Disclosures & Compliance
-
-- **SEC Filing:** Form 8-K Item 1.05 (0001193125-26-147772) - [Filing Link](https://www.sec.gov/Archives/edgar/data/1901799/000119312526147772/0001193125-26-147772-index.htm)
+- **SEC:** [Form 8-K Item 1.05](https://www.sec.gov/Archives/edgar/data/1901799/000119312526147772/0001193125-26-147772-index.htm) (2026-04-08)
+- **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA33873)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA33873.pdf) (2025-07-07)
+- **California Department of Justice:** [SB-24 Data Breach Notice (sb24-605105)](https://oag.ca.gov/ecrime/databreach/reports/sb24-605105) (2025-07-07)
 
 ## Timeline
 
@@ -117,12 +111,12 @@ Specific classes of compromised records, infrastructure, or operational systems 
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [SEC EDGAR 8-K Filing (0001193125-26-147772)](https://www.sec.gov/Archives/edgar/data/1901799/000119312526147772/0001193125-26-147772-index.htm)
 
-### 2025-07-07 16:30 UTC
-- **Event:** Washington State Attorney General Breach Notice (RCW 19.255)
-- **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [Washington State Attorney General Breach Notice (RCW 19.255)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA33873.pdf)
-
 ### 2025-07-07 17:00 UTC
 - **Event:** California Attorney General Data Breach Notice (SB-24)
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [California Attorney General Data Breach Notice (SB-24)](https://oag.ca.gov/ecrime/databreach/reports/sb24-605105)
+
+### 2025-07-07 16:30 UTC
+- **Event:** Washington State Attorney General Breach Notice (RCW 19.255)
+- **Verification:** CONFIRMED BY REGULATOR
+- **Source:** [Washington State Attorney General Breach Notice (RCW 19.255)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA33873.pdf)

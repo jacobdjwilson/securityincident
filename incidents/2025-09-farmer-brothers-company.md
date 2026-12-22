@@ -38,21 +38,14 @@ compromised_data:
   - Authentication Credentials
 ---
 
-## Incident Overview
-
-Farmer Brothers Company, within its operating sector, has been subject to a cybersecurity incident. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+## Summary
 
 Washington State Attorney General formal data breach disclosure notice filed by Farmer Brothers Company affecting 1,573 residents.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-Current disclosures quantify the affected population at approximately 1,573 records/individuals. Primary affected online infrastructure and perimeter domains include `farmerbrotherscompany.com`.
-
-Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
-
-## Statutory Disclosures & Compliance
-
-- **Washington Attorney General Filing:** RCW 19.255 Data Breach Notice (2025-09-10) - [Filing Link](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA34618.pdf)
+- **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA34618)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA34618.pdf) (2025-09-10)
+- **California Department of Justice:** [SB-24 Data Breach Notice (sb24-608356)](https://oag.ca.gov/ecrime/databreach/reports/sb24-608356) (2025-09-09)
 
 ## Timeline
 

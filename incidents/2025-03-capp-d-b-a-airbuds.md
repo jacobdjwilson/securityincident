@@ -7,7 +7,7 @@ first_seen: 2025-03-04
 last_updated: 2025-03-04
 threat_actor: null
 summary: Washington State Attorney General formal data breach disclosure notice
-  filed by Capp,  d/b/a Airbuds affecting 33,538 residents.
+  filed by Capp, d/b/a Airbuds affecting 33,538 residents.
 tags:
   - regulatory
   - state-ag
@@ -28,21 +28,13 @@ compromised_data:
   - Authentication Credentials
 ---
 
-## Incident Overview
+## Summary
 
-Capp,  d/b/a Airbuds, within its operating sector, has been subject to a cybersecurity incident. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+Washington State Attorney General formal data breach disclosure notice filed by Capp, d/b/a Airbuds affecting 33,538 residents.
 
-Washington State Attorney General formal data breach disclosure notice filed by Capp,  d/b/a Airbuds affecting 33,538 residents.
+## Regulatory Filings
 
-## Compromised Assets & Data Scope
-
-Current disclosures quantify the affected population at approximately 33,538 records/individuals. Primary affected online infrastructure and perimeter domains include `cappdbaairbuds.com`.
-
-Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
-
-## Statutory Disclosures & Compliance
-
-- **Washington Attorney General Filing:** RCW 19.255 Data Breach Notice (2025-03-04) - [Filing Link](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA32592.pdf)
+- **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA32592)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA32592.pdf) (2025-03-04)
 
 ## Timeline
 

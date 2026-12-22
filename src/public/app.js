@@ -524,13 +524,9 @@ document.addEventListener('DOMContentLoaded', () => {
   function sortItems() {
     const sortFn = (a, b) => {
       if (currentSort === 'trending') {
-        const affA = parseInt(a.getAttribute('data-affected') || '0', 10);
-        const affB = parseInt(b.getAttribute('data-affected') || '0', 10);
-        const mA = parseInt(a.getAttribute('data-milestones') || '0', 10);
-        const mB = parseInt(b.getAttribute('data-milestones') || '0', 10);
-        const scoreA = (affA > 0 ? Math.log10(affA) : 0) + (mA * 2);
-        const scoreB = (affB > 0 ? Math.log10(affB) : 0) + (mB * 2);
-        if (Math.abs(scoreB - scoreA) > 1.5) return scoreB - scoreA;
+        const prioA = parseFloat(a.getAttribute('data-priority') || '0');
+        const prioB = parseFloat(b.getAttribute('data-priority') || '0');
+        if (Math.abs(prioB - prioA) > 0.001) return prioB - prioA;
         return (b.getAttribute('data-updated') || '').localeCompare(a.getAttribute('data-updated') || '');
       }
       if (currentSort === 'affected') {

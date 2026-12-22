@@ -48,30 +48,23 @@ regulatory_filings:
 incident_type: Material Cybersecurity Incident
 ---
 
-## Incident Overview
-
-Ufp Technologies, within its operating sector, has been subject to a cybersecurity incident disclosed to federal securities regulators. Ground-truth telemetry indicates the event prompted statutory disclosure under SEC cybersecurity reporting mandates.
+## Summary
 
 Official SEC Form 8-K Item 1.05 disclosure filed by Ufp Technologies regarding a material cybersecurity incident.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-The specific volume of affected customer, employee, or organizational records remains under active technical audit or disclosed in primary filings. Primary online perimeter and corporate domains include `ufptechnologies.com`.
-
-Specific classes of compromised records, infrastructure, or operational systems are detailed in the official statutory filings below.
-
-## Statutory Disclosures & Compliance
-
-- **SEC Filing:** Form 8-K Item 1.05 (0001628280-26-011152) - [Filing Link](https://www.sec.gov/Archives/edgar/data/914156/000162828026011152/0001628280-26-011152-index.htm)
+- **SEC:** [Form 8-K Item 1.05](https://www.sec.gov/Archives/edgar/data/914156/000162828026011152/0001628280-26-011152-index.htm) (2026-02-24)
+- **California Department of Justice:** [SB-24 Data Breach Notice (sb24-632469)](https://oag.ca.gov/ecrime/databreach/reports/sb24-632469) (2026-11-05)
 
 ## Timeline
-
-### 2026-02-24 16:00 UTC
-- **Event:** SEC Form 8-K Item 1.05 Disclosure
-- **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [SEC EDGAR 8-K Filing (0001628280-26-011152)](https://www.sec.gov/Archives/edgar/data/914156/000162828026011152/0001628280-26-011152-index.htm)
 
 ### 2026-11-05 17:00 UTC
 - **Event:** California Attorney General Data Breach Notice (SB-24)
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [California Attorney General Data Breach Notice (SB-24)](https://oag.ca.gov/ecrime/databreach/reports/sb24-632469)
+
+### 2026-02-24 16:00 UTC
+- **Event:** SEC Form 8-K Item 1.05 Disclosure
+- **Verification:** CONFIRMED BY REGULATOR
+- **Source:** [SEC EDGAR 8-K Filing (0001628280-26-011152)](https://www.sec.gov/Archives/edgar/data/914156/000162828026011152/0001628280-26-011152-index.htm)

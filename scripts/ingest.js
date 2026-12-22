@@ -6,7 +6,6 @@ import { fetchSecItem105Filings } from './regulatory/sec-edgar.js';
 import { fetchAllStateAgNotices } from './regulatory/state-ag.js';
 import { fetchHhsOcrBreaches } from './regulatory/hhs-ocr.js';
 import { fetchIcoDisclosures } from './regulatory/ico.js';
-import { fetchDarkWebVictims } from './regulatory/darkweb.js';
 import { reconcileIncidents } from './reconcile-enrichment.js';
 import { calculateConfidenceScore } from './weights.js';
 
@@ -116,14 +115,14 @@ const INCIDENT_KEYWORDS = [
 
 const EXCLUSION_KEYWORDS = [
   'how to', 'best practices', 'webinar', 'podcast', 'top 10', 'top 5',
-  'roundup', 'newsletter', 'patch tuesday review', 'opinion:', 'sponsor',
+  'roundup', 'newsletter', 'patch tuesday', 'opinion:', 'sponsor',
   'career', 'hiring', 'salary', 'market report', 'tips for', 'cheat sheet',
   'interview with', 'cyber security month', 'overview of', 'guide to',
   'review:', 'hands-on:', 'deal:', 'discount', 'movie review', 'game review',
-  'sports roundup', 'box office'
+  'sports roundup', 'box office', 'a guide', 'breach examples', 'breach reporting'
 ];
 
-// Blocklist for non-organization phrases extracted from headlines
+// Blocklist for non-organization phrases, countries, generic words, and agencies
 const INVALID_TARGETS = new Set([
   'unknown organization', 'us soldier', 'former us', 'still on', '77 of',
   'making forensic', 'critical zeroday', 'two alleged', 'canadian man',
@@ -143,6 +142,14 @@ const INVALID_TARGETS = new Set([
   'cyberattack', 'victim', 'japan', 'venture global', 'google will end',
   'millions of iphones', 'ai minister', 'ai agents', 'fridges',
   'south korean banks', 'south korean banks were likely', 'gaming giant capcom', 'a...n',
+  'disclosed', 'published', 'group', 'forum', 'student', 'service provider',
+  'service-provider', 'city', 'ico', 'unknown', 'company', 'report', 'reports',
+  'update', 'alert', 'notice', 'advisory', 'breach', 'suspected', 'reported',
+  'australia', 'ukraine', 'italy', 'switzerland', 'colorado', 'texas',
+  'canada', 'china', 'russia', 'france', 'germany', 'india', 'uk', 'us', 'usa',
+  'european commission', 'european-commission', 'google', 'microsoft',
+  'drupal', 'cisco', 'fortinet', 'ivanti', 'citrix', 'palo alto networks',
+  'vmware vcenter', 'check point', 'barracuda', 'sonicwall', 'fortra', 'synology', 'qnap',
   'cisa', 'ftc', 'sec', 'fbi', 'ncsc', 'doj', 'europol', 'enisa', 'cert-in', 'us cert',
   'bleepingcomputer', 'the register', 'cyberscoop', 'reuters', 'krebs on security', 'securityweek',
   'verification', 'probe', 'sample'
@@ -415,22 +422,13 @@ function extractTargetEntity(title, link = '', description = '', customTargets =
 
   for (const [key, info] of Object.entries(targets)) {
     const safeKey = escapeRegex(key);
+    if (INVALID_TARGETS.has(key.toLowerCase()) || INVALID_TARGETS.has((info.slug || '').toLowerCase())) {
+      continue;
+    }
     if (new RegExp(`\\b(?:fake|impersonating|spoofing|masquerading as)\\s+${safeKey}\\b`, 'i').test(lowerTitle)) {
       continue;
     }
     if (new RegExp(`\\b${safeKey}\\b`, 'i').test(lowerTitle)) {
-      return { target: info.name, domain: info.domain, slug: info.slug };
-    }
-  }
-
-  // Fallback: check article summary/description for known target entities if headline was generic
-  const lowerDesc = (description || '').toLowerCase();
-  for (const [key, info] of Object.entries(targets)) {
-    const safeKey = escapeRegex(key);
-    if (new RegExp(`\\b(?:fake|impersonating|spoofing|masquerading as)\\s+${safeKey}\\b`, 'i').test(lowerDesc)) {
-      continue;
-    }
-    if (new RegExp(`\\b${safeKey}\\b`, 'i').test(lowerDesc)) {
       return { target: info.name, domain: info.domain, slug: info.slug };
     }
   }
@@ -520,27 +518,43 @@ function loadExistingSourceUrls() {
 /**
  * Searches across all existing markdown files to find if an incident for this target already exists
  */
-function findExistingIncidentFilePath(targetSlug, targetName) {
+function findExistingIncidentFilePath(targetSlug, targetName, dateIso = null) {
   if (!fs.existsSync(INCIDENTS_DIR)) return null;
   const files = fs.readdirSync(INCIDENTS_DIR).filter(f => f.endsWith('.md'));
 
-  // 1. Direct slug match on filename: YYYY-MM-<targetSlug>.md
+  const isWithinWindow = (filePath) => {
+    if (!dateIso) return true;
+    try {
+      const content = fs.readFileSync(filePath, 'utf-8');
+      const { data } = matter(content);
+      const refDate = data?.last_updated || data?.first_seen;
+      if (!refDate) return true;
+      const diffDays = Math.abs(new Date(dateIso) - new Date(refDate)) / (1000 * 60 * 60 * 24);
+      return isNaN(diffDays) || diffDays <= 45;
+    } catch {
+      return true;
+    }
+  };
+
+  // 1. Direct slug match on filename: YYYY-MM-<targetSlug>.md within 45-day event window
   for (const f of files) {
     const m = f.match(/^\d{4}-\d{2}-(.+)\.md$/);
     if (m && m[1] === targetSlug) {
-      return path.join(INCIDENTS_DIR, f);
+      const fullPath = path.join(INCIDENTS_DIR, f);
+      if (isWithinWindow(fullPath)) return fullPath;
     }
   }
 
-  // 2. Check frontmatter target or id
+  // 2. Check frontmatter target name within 45-day event window
   const targetLower = (targetName || '').toLowerCase().trim();
   if (targetLower) {
     for (const f of files) {
       try {
-        const content = fs.readFileSync(path.join(INCIDENTS_DIR, f), 'utf-8');
+        const fullPath = path.join(INCIDENTS_DIR, f);
+        const content = fs.readFileSync(fullPath, 'utf-8');
         const { data } = matter(content);
-        if (data && data.target && data.target.toLowerCase().trim() === targetLower) {
-          return path.join(INCIDENTS_DIR, f);
+        if (data && data.target && data.target.toLowerCase().trim() === targetLower && isWithinWindow(fullPath)) {
+          return fullPath;
         }
       } catch {}
     }
@@ -550,82 +564,30 @@ function findExistingIncidentFilePath(targetSlug, targetName) {
 }
 
 /**
- * Synthesizes a structured 3-part technical briefing for new and updated dossiers.
- * Guarantees every incident has:
- *   ## Incident Overview
- *   ## Compromised Assets & Data Scope
- *   ## Statutory Disclosures & Compliance (or ## Authoritative Directives & Vendor Disclosures)
- *   ## Timeline
+ * Synthesizes a clean, zero-boilerplate dossier body.
+ * Only renders sections containing actual verifiable facts.
  */
 function buildStructuredDossierBody({
-  target,
-  domain,
-  industry,
-  incidentType,
-  threatActor,
   summary,
-  cveIds = [],
-  affectedRecords = null,
-  compromisedData = [],
   regulatoryFilings = [],
-  agencyAdvisories = [],
-  vendorAdvisories = [],
   timelineBody = ''
 }) {
-  const targetName = target || 'The target organization';
-  const sectorStr = industry ? `operating within the ${industry} sector` : 'within its operating sector';
-  const actorStr = threatActor ? `attributed to threat actor ${threatActor}` : 'currently unconfirmed or under forensic attribution';
-  const cveStr = Array.isArray(cveIds) && cveIds.length > 0
-    ? ` Active vulnerability telemetry tracks associated Common Vulnerabilities and Exposures: ${cveIds.join(', ')}.`
-    : '';
-  const incidentTypeStr = incidentType ? ` classified as ${incidentType}` : '';
+  const sections = [];
 
-  const overviewParagraph1 = `${targetName}, ${sectorStr}, has been subject to a cybersecurity incident${incidentTypeStr}. Ground-truth telemetry indicates the threat activity is ${actorStr}.${cveStr}`;
-  const summaryContext = summary && summary.trim().length > 20
-    ? `\n\n${summary.trim()}`
-    : '';
-
-  const recordsStr = typeof affectedRecords === 'number'
-    ? `Current disclosures quantify the affected population at approximately ${affectedRecords.toLocaleString()} records/individuals.`
-    : 'The specific volume of affected customer or organizational records remains under active forensic investigation.';
-
-  let dataClassesStr = '';
-  if (Array.isArray(compromisedData) && compromisedData.length > 0) {
-    dataClassesStr = `\n\nIdentified categories of compromised data and impacted assets include:\n${compromisedData.map(d => `- ${d}`).join('\n')}`;
-  } else {
-    dataClassesStr = '\n\nSpecific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.';
+  const cleanSum = (summary || '').replace(/\s*The post .+$/i, '').trim();
+  if (cleanSum && cleanSum.length >= 15) {
+    sections.push(`## Summary\n\n${cleanSum}`);
   }
 
-  const domainStr = domain ? ` Primary affected online infrastructure and perimeter domains include \`${domain}\`.` : '';
-
-  let disclosuresTitle = '';
-  let disclosuresContent = '';
-
-  const hasStatutory = Array.isArray(regulatoryFilings) && regulatoryFilings.length > 0;
-  const hasAgencies = Array.isArray(agencyAdvisories) && agencyAdvisories.length > 0;
-  const hasVendors = Array.isArray(vendorAdvisories) && vendorAdvisories.length > 0;
-
-  if (hasStatutory) {
-    disclosuresTitle = '## Statutory Disclosures & Compliance';
-    disclosuresContent = regulatoryFilings.map(f =>
-      `- **${f.regulator} Filing:** ${f.form || 'Statutory Disclosure'} (${f.accession_number || f.filing_date || 'Document'}) - [Filing Link](${f.url})`
-    ).join('\n');
-  } else if (hasAgencies || hasVendors) {
-    disclosuresTitle = '## Authoritative Directives & Vendor Disclosures';
-    const parts = [];
-    if (hasAgencies) {
-      parts.push(...agencyAdvisories.map(a => `- **${a.agency} Advisory:** ${a.advisory_id || 'Alert'} - [Agency Direct Link](${a.url})`));
-    }
-    if (hasVendors) {
-      parts.push(...vendorAdvisories.map(v => `- **${v.publisher || targetName} Security Bulletin:** ${v.advisory_id || 'Security Bulletin'} - [Vendor Bulletin Link](${v.url})`));
-    }
-    disclosuresContent = parts.join('\n');
-  } else {
-    disclosuresTitle = '## Authoritative Directives & Vendor Disclosures';
-    disclosuresContent = `- **Continuous Telemetry Monitoring:** Formal statutory regulatory filings (SEC Form 8-K, State AG portals) and sovereign agency advisories (CISA, NCSC) are continuously monitored via automated ingestion pipeline.`;
+  if (Array.isArray(regulatoryFilings) && regulatoryFilings.length > 0) {
+    const regLines = regulatoryFilings.map(f =>
+      `- **${f.regulator || 'Regulator'}:** [${f.form || f.regulator || 'Filing'}](${f.url})${f.filing_date ? ` (${f.filing_date})` : ''}`
+    );
+    sections.push(`## Regulatory Filings\n\n${regLines.join('\n')}`);
   }
 
-  return `## Incident Overview\n\n${overviewParagraph1}${summaryContext}\n\n## Compromised Assets & Data Scope\n\n${recordsStr}${domainStr}${dataClassesStr}\n\n${disclosuresTitle}\n\n${disclosuresContent}\n\n${timelineBody.trim()}\n`;
+  sections.push(timelineBody.trim());
+  return sections.join('\n\n') + '\n';
 }
 
 /**
@@ -969,8 +931,9 @@ export async function ingestFeeds() {
           existingSourceUrls.add(notice.sourceUrl);
         }
       } else {
-        // Only create new incidents if organization passes strict candidate checks
+        // Only create new State AG incidents for high-impact disclosures (>= 1,000 records)
         if (!isValidTargetCandidate(target)) continue;
+        if (typeof notice.affectedRecords !== 'number' || notice.affectedRecords < 1000) continue;
 
         const ym = notice.fileDate.slice(0, 7);
         const incidentId = `${ym}-${targetSlug}`;
@@ -1123,74 +1086,9 @@ export async function ingestFeeds() {
   }
 
   // =========================================================================
-  // 5. Real-Time Dark Web Ransomware Extortion Leak Telemetry Pipeline
+  // 5. Dark Web Extortion Claims — Disabled in v2 (low-signal uncorroborated noise)
   // =========================================================================
-  console.log('\n--- 5. Dark Web Extortion Telemetry Pipeline ---');
-  try {
-    const darkWebVictims = await fetchDarkWebVictims({ limit: 40 });
-    for (const victim of darkWebVictims) {
-      if (existingSourceUrls.has(victim.sourceUrl)) continue;
-
-      const targetSlug = victim.targetSlug;
-      const target = victim.target;
-      const existingFile = findExistingIncidentFilePath(targetSlug, target);
-
-      if (existingFile) {
-        const res = upsertIncidentMilestone({
-          incidentId: path.basename(existingFile, '.md'),
-          target,
-          domain: victim.domain,
-          status: victim.status,
-          verification: victim.verification,
-          event: victim.event,
-          sourceTitle: victim.sourceTitle,
-          sourceUrl: victim.sourceUrl,
-          timeUtc: victim.timeUtc,
-          dateIso: victim.fileDate,
-          summary: victim.summary,
-          tags: victim.tags,
-          threatActor: victim.threatActor,
-          industry: victim.industry,
-          affectedRecords: victim.affectedRecords
-        });
-
-        if (res.action === 'updated') {
-          totalUpdated++;
-          existingSourceUrls.add(victim.sourceUrl);
-        }
-      } else {
-        if (!isValidTargetCandidate(target)) continue;
-
-        const ym = victim.fileDate.slice(0, 7);
-        const incidentId = `${ym}-${targetSlug}`;
-
-        const res = upsertIncidentMilestone({
-          incidentId,
-          target,
-          domain: victim.domain,
-          status: victim.status,
-          verification: victim.verification,
-          event: victim.event,
-          sourceTitle: victim.sourceTitle,
-          sourceUrl: victim.sourceUrl,
-          timeUtc: victim.timeUtc,
-          dateIso: victim.fileDate,
-          summary: victim.summary,
-          tags: victim.tags,
-          threatActor: victim.threatActor,
-          industry: victim.industry,
-          affectedRecords: victim.affectedRecords
-        });
-
-        if (res.action === 'created') {
-          totalNew++;
-          existingSourceUrls.add(victim.sourceUrl);
-        }
-      }
-    }
-  } catch (err) {
-    console.warn('⚠️ Dark web telemetry ingestion error:', err.message);
-  }
+  console.log('\n--- 5. Dark Web Extortion Telemetry (Disabled in v2 signal-first mode) ---');
 
   // =========================================================================
   // 5. RSS / Atom Threat Intelligence & Investigative News Feeds
@@ -1279,6 +1177,11 @@ export async function ingestFeeds() {
           continue;
         }
 
+        // v2: Always drop pure CVE / Patch Tuesday / vendor software flaw advisories
+        if (isVendorPatchAdvisory(item.title, item.description)) {
+          continue;
+        }
+
         const entityInfo = extractTargetEntity(item.title, item.link, item.description, targetIndex);
         if (!entityInfo) {
           continue;
@@ -1286,7 +1189,7 @@ export async function ingestFeeds() {
 
         const { target, domain } = entityInfo;
         const targetSlug = entityInfo.slug || slugify(target);
-        if (!targetSlug || INVALID_TARGETS.has(targetSlug)) {
+        if (!targetSlug || INVALID_TARGETS.has(targetSlug) || INVALID_TARGETS.has(target.toLowerCase())) {
           continue;
         }
 
@@ -1300,13 +1203,7 @@ export async function ingestFeeds() {
         const dateUtc = formatUtcTimestamp(itemDate);
         const ym = dateIso.slice(0, 7);
         const incidentId = `${ym}-${targetSlug}`;
-        const existingPath = findExistingIncidentFilePath(targetSlug, target);
-
-        if (isVendorPatchAdvisory(item.title, item.description)) {
-          if (!existingPath) {
-            continue;
-          }
-        }
+        const existingPath = findExistingIncidentFilePath(targetSlug, target, dateIso);
 
         const status = detectStatus(item.title, item.description);
         const threatActor = detectThreatActor(`${item.title} ${item.description}`);

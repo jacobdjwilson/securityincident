@@ -138,35 +138,23 @@ regulatory_filings:
 incident_type: Material Cybersecurity Incident
 ---
 
-## Incident Overview
-
-Coupang, within its operating sector, has been subject to a cybersecurity incident disclosed to federal securities regulators. Ground-truth telemetry indicates the event prompted statutory disclosure under SEC cybersecurity reporting mandates.
+## Summary
 
 Official SEC Form 8-K Item 1.05 disclosure filed by Coupang regarding a material cybersecurity incident.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-The specific volume of affected customer, employee, or organizational records remains under active technical audit or disclosed in primary filings. Primary online perimeter and corporate domains include `coupang.com`.
-
-Specific classes of compromised records, infrastructure, or operational systems are detailed in the official statutory filings below.
-
-## Statutory Disclosures & Compliance
-
-- **SEC Filing:** Form 8-K Item 1.05 (0001834584-25-000196) - [Filing Link](https://www.sec.gov/Archives/edgar/data/1834584/000183458425000196/0001834584-25-000196-index.htm)
+- **SEC:** [Form 8-K Item 1.05](https://www.sec.gov/Archives/edgar/data/1834584/000183458425000196/0001834584-25-000196-index.htm) (2025-12-16)
+- **SEC:** [Form 8-K Item 1.05](https://www.sec.gov/Archives/edgar/data/1834584/000183458425000202/0001834584-25-000202-index.htm) (2025-12-29)
 
 ## Timeline
-
-### 2025-12-16 16:00 UTC
-- **Event:** SEC Form 8-K Item 1.05 Disclosure
-- **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [SEC EDGAR 8-K Filing (0001834584-25-000196)](https://www.sec.gov/Archives/edgar/data/1834584/000183458425000196/0001834584-25-000196-index.htm)
-
-### 2025-12-29 16:00 UTC
-- **Event:** SEC Form 8-K Item 1.05 Disclosure
-- **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [SEC EDGAR 8-K Filing (0001834584-25-000202)](https://www.sec.gov/Archives/edgar/data/1834584/000183458425000202/0001834584-25-000202-index.htm)
 
 ### 2026-11-05 12:40 UTC
 - **Event:** Press Coverage: Korean court keeps Coupang’s record data breach fine in force, delays corrective action plan for 30 days
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [DataBreaches.net Report](https://databreaches.net/2026/11/05/korean-court-keeps-coupangs-record-data-breach-fine-in-force-delays-corrective-action-plan-for-30-days/)
+
+### 2025-12-16 16:00 UTC
+- **Event:** SEC Form 8-K Item 1.05 Disclosure
+- **Verification:** CONFIRMED BY REGULATOR
+- **Source:** [SEC EDGAR 8-K Filing (0001834584-25-000196)](https://www.sec.gov/Archives/edgar/data/1834584/000183458425000196/0001834584-25-000196-index.htm)

@@ -116,31 +116,27 @@ vendor_advisories:
       hard-coded credentials vulnerability that"
 ---
 
-## Incident Overview
+## Summary
 
 Hewlett Packard Enterprise filed Form 8-K Item 1.05 disclosing that nation-state actor Midnight Blizzard compromised its cloud-based Office 365 email environment.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-- **Primary Data Classes:** Cybersecurity Team Mailboxes, Executive Communications, Legal & Business Unit Records.
-
-## Statutory Disclosures & Compliance
-
-- Statutory filing submitted to SEC (Form 8-K (Item 1.05)) under accession 0001645590-24-000009.
+- **SEC:** [Form 8-K Item 1.05](https://www.sec.gov/Archives/edgar/data/1645590/000164559024000009/0001645590-24-000009-index.htm) (2024-01-24)
 
 ## Timeline
 
-### 2024-01-19 16:30 UTC
-- **Event:** HPE notified that nation-state actor Midnight Blizzard gained unauthorized access to Office 365 cloud email environment.
-- **Verification:** CONFIRMED BY TARGET
-- **Source:** [SEC EDGAR 8-K Item 1.05 Filing (hpe-20240119.htm)](https://www.sec.gov/Archives/edgar/data/1645590/000164559024000009/hpe-20240119.htm)
+### 2026-12-02 14:57 UTC
+- **Event:** Press Coverage: HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html)
 
 ### 2024-01-24 16:00 UTC
 - **Event:** SEC Form 8-K Item 1.05 Disclosure
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [SEC EDGAR 8-K Filing (0001645590-24-000009)](https://www.sec.gov/Archives/edgar/data/1645590/000164559024000009/0001645590-24-000009-index.htm)
 
-### 2026-12-02 14:57 UTC
-- **Event:** Press Coverage: HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access
-- **Verification:** INDEPENDENT VERIFICATION
-- **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html)
+### 2024-01-19 16:30 UTC
+- **Event:** HPE notified that nation-state actor Midnight Blizzard gained unauthorized access to Office 365 cloud email environment.
+- **Verification:** CONFIRMED BY TARGET
+- **Source:** [SEC EDGAR 8-K Item 1.05 Filing (hpe-20240119.htm)](https://www.sec.gov/Archives/edgar/data/1645590/000164559024000009/hpe-20240119.htm)

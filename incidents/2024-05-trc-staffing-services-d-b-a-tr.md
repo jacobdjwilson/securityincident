@@ -7,7 +7,7 @@ first_seen: 2024-05-24
 last_updated: 2024-05-24
 threat_actor: null
 summary: Washington State Attorney General formal data breach disclosure notice
-  filed by TRC Staffing Services,  d/b/a TRC Talent Solutions affecting 2,792
+  filed by TRC Staffing Services, d/b/a TRC Talent Solutions affecting 2,792
   residents.
 tags:
   - regulatory
@@ -29,21 +29,13 @@ compromised_data:
   - Authentication Credentials
 ---
 
-## Incident Overview
+## Summary
 
-TRC Staffing Services,  d/b/a TRC Talent Solutions, within its operating sector, has been subject to a cybersecurity incident. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+Washington State Attorney General formal data breach disclosure notice filed by TRC Staffing Services, d/b/a TRC Talent Solutions affecting 2,792 residents.
 
-Washington State Attorney General formal data breach disclosure notice filed by TRC Staffing Services,  d/b/a TRC Talent Solutions affecting 2,792 residents.
+## Regulatory Filings
 
-## Compromised Assets & Data Scope
-
-Current disclosures quantify the affected population at approximately 2,792 records/individuals. Primary affected online infrastructure and perimeter domains include `trcstaffingservicesdbatr.com`.
-
-Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
-
-## Statutory Disclosures & Compliance
-
-- **Washington Attorney General Filing:** RCW 19.255 Data Breach Notice (2024-05-24) - [Filing Link](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA29258.pdf)
+- **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA29258)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA29258.pdf) (2024-05-24)
 
 ## Timeline
 

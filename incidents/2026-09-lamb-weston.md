@@ -39,21 +39,14 @@ compromised_data:
   - Authentication Credentials
 ---
 
-## Incident Overview
-
-Lamb Weston, operating within the Food & Agriculture sector, has been subject to a cybersecurity incident classified as Data Breach initially observed on 2026-09-29. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+## Summary
 
 Oregon Department of Justice formal data breach disclosure notice filed by Lamb Weston affecting 7,175 Oregon residents.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-Current disclosures quantify the affected population at approximately 7,175 records/individuals. Primary affected online infrastructure and perimeter domains include `lambweston.com`.
-
-Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
-
-## Statutory Disclosures & Compliance
-
-- **Oregon Department of Justice Filing:** ORS 646A.604 Data Breach Notice (2026-09-29) - [Filing Link](https://justice.oregon.gov/consumer/databreach/)
+- **Oregon Department of Justice:** [ORS 646A.604 Data Breach Notice](https://justice.oregon.gov/consumer/databreach/) (2026-09-29)
+- **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA43066)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43066.pdf) (2026-09-29)
 
 ## Timeline
 

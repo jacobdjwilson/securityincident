@@ -38,21 +38,14 @@ compromised_data:
 affected_records: 3181
 ---
 
-## Incident Overview
-
-Glucobit, within its operating sector, has been subject to a cybersecurity incident. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+## Summary
 
 State of California Department of Justice data breach disclosure notice filed by Glucobit.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-The specific volume of affected customer or organizational records remains under active forensic investigation. Primary affected online infrastructure and perimeter domains include `glucobit.com`.
-
-Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
-
-## Statutory Disclosures & Compliance
-
-- **California Department of Justice Filing:** SB-24 Data Breach Notice (2026-06-30) - [Filing Link](https://oag.ca.gov/ecrime/databreach/reports/sb24-625744)
+- **California Department of Justice:** [SB-24 Data Breach Notice (sb24-625744)](https://oag.ca.gov/ecrime/databreach/reports/sb24-625744) (2026-06-30)
+- **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachM24496)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachM24496.pdf) (2026-06-30)
 
 ## Timeline
 

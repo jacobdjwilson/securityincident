@@ -268,12 +268,16 @@ async function runCli() {
     }
     if (targetFiles.length === 0) {
       console.log('🌐 No changed incident dossiers detected. Running sanity check on sample...');
-      targetFiles = [path.join(INCIDENTS_DIR, '2026-09-citrix.md')];
+      const allMd = fs.readdirSync(INCIDENTS_DIR).filter(f => f.endsWith('.md')).sort().reverse();
+      const sample = allMd.includes('2026-12-allstate.md') ? '2026-12-allstate.md' : allMd[0];
+      targetFiles = sample ? [path.join(INCIDENTS_DIR, sample)] : [];
     }
   } else if (args.includes('--all')) {
     targetFiles = fs.readdirSync(INCIDENTS_DIR).filter(f => f.endsWith('.md')).map(f => path.join(INCIDENTS_DIR, f));
-  } else if (args.length === 0 || args.includes('2026-09-citrix.md') || args.some(a => a.includes('citrix'))) {
-    targetFiles = [path.join(INCIDENTS_DIR, '2026-09-citrix.md')];
+  } else if (args.length === 0) {
+    const allMd = fs.readdirSync(INCIDENTS_DIR).filter(f => f.endsWith('.md')).sort().reverse();
+    const sample = allMd.includes('2026-12-allstate.md') ? '2026-12-allstate.md' : allMd[0];
+    targetFiles = sample ? [path.join(INCIDENTS_DIR, sample)] : [];
   } else {
     targetFiles = args.map(a => path.isAbsolute(a) ? a : path.join(ROOT_DIR, a));
   }

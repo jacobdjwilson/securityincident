@@ -121,8 +121,8 @@ export async function fetchIcoDisclosures({ minDate = null } = {}) {
         const targetCandidate = cleanTargetName(rawTitle);
         if (!targetCandidate || targetCandidate.length < 3) continue;
 
-        // Skip generic navigational and policy pages
-        if (/^(?:Enforcement action|Report a breach|Data Protection|Information and cyber|Cookies|Using marketing|Previous reports|Consultation|Guidance|Resources|Personal data|Glossary|Contact us|Pay|Investigations|Enforcement notice|Untitled|What are|What transfer|Statement on)\b/i.test(targetCandidate)) {
+        // Skip generic navigational, guide, and policy pages
+        if (/^(?:Enforcement action|Report a breach|Data Protection|Information and cyber|Cookies|Using marketing|Previous reports|Consultation|Guidance|Resources|Personal data|Glossary|Contact us|Pay|Investigations|Enforcement notice|Untitled|What are|What transfer|Statement on|UK GDPR)/i.test(targetCandidate) || /\b(?:a guide|examples|reporting|self assessment)\b/i.test(targetCandidate)) {
           continue;
         }
 

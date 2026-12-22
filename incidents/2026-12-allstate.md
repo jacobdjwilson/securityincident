@@ -82,38 +82,15 @@ compromised_data:
   - Authentication Credentials
 ---
 
-## Incident Overview
-
-Allstate, within its operating sector, has been subject to a cybersecurity incident. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+## Summary
 
 Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by Allstate acknowledging an ongoing investigation or operational disruption.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-The specific volume of affected customer or organizational records remains under active forensic investigation. Primary affected online infrastructure and perimeter domains include `allstate.com`.
-
-Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
-
-## Statutory Disclosures & Compliance
-
-- **SEC Filing:** Form 8-K Item 8.01 (0000899051-26-000166) - [Filing Link](https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/0000899051-26-000166-index.htm)
+- **SEC:** [Form 8-K Item 8.01](https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/0000899051-26-000166-index.htm) (2026-12-15)
 
 ## Timeline
-
-### 2026-12-15 16:00 UTC
-- **Event:** SEC Form 8-K Item 8.01 Disclosure
-- **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [SEC EDGAR 8-K Item 8.01 Filing (0000899051-26-000166)](https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/0000899051-26-000166-index.htm)
-
-### 2026-12-16 00:33 UTC
-- **Event:** Mainstream Media Pickup: Allstate investigates AI-driven cyberattacks, sees no material financial impact
-- **Verification:** INDEPENDENT VERIFICATION
-- **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMiywFBVV95cUxOaG1IOFpQTmhZS25Nb28zMGJfY24yQ0lFWklZN1A0ZXBxOHVhc05Yem5sSm9iTWhwczlrdFM5MGw0Z2p4cTV0T0ZvNFBYNHJHNTBvb2hhRHlmVjdGa3pIYmdKcHFuR25kOGtvWGlZVjJBSk9PT0F5ZE03cGw3Z1ZtNnpsSmtTeXhFS3J3aFg5bFo4Z3h5QTZjOGF0WG53Um9nVFg0aXp5cWpNV21XT2w4cjhPLTZIM1dEZDFkeDhNd09vUGFGd0lIdHgxbw?oc=5)
-
-### 2026-12-16 09:34 UTC
-- **Event:** Press Coverage: Allstate blames service disruptions on AI-driven cyberattacks
-- **Verification:** INDEPENDENT VERIFICATION
-- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/)
 
 ### 2026-12-16 11:31 UTC
 - **Event:** Press Coverage: Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents
@@ -124,3 +101,18 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Press Coverage: Allstate blames AI-driven cyberattacks for widespread system outages
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Help Net Security Report](https://www.helpnetsecurity.com/2026/12/16/allstate-ai-driven-cyberattacks-outage/)
+
+### 2026-12-16 09:34 UTC
+- **Event:** Press Coverage: Allstate blames service disruptions on AI-driven cyberattacks
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/)
+
+### 2026-12-16 00:33 UTC
+- **Event:** Mainstream Media Pickup: Allstate investigates AI-driven cyberattacks, sees no material financial impact
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMiywFBVV95cUxOaG1IOFpQTmhZS25Nb28zMGJfY24yQ0lFWklZN1A0ZXBxOHVhc05Yem5sSm9iTWhwczlrdFM5MGw0Z2p4cTV0T0ZvNFBYNHJHNTBvb2hhRHlmVjdGa3pIYmdKcHFuR25kOGtvWGlZVjJBSk9PT0F5ZE03cGw3Z1ZtNnpsSmtTeXhFS3J3aFg5bFo4Z3h5QTZjOGF0WG53Um9nVFg0aXp5cWpNV21XT2w4cjhPLTZIM1dEZDFkeDhNd09vUGFGd0lIdHgxbw?oc=5)
+
+### 2026-12-15 16:00 UTC
+- **Event:** SEC Form 8-K Item 8.01 Disclosure
+- **Verification:** CONFIRMED BY REGULATOR
+- **Source:** [SEC EDGAR 8-K Item 8.01 Filing (0000899051-26-000166)](https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/0000899051-26-000166-index.htm)

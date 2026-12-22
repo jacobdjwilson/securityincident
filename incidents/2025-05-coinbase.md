@@ -144,40 +144,34 @@ incident_type: Material Cybersecurity Incident
 affected_records: 3337
 ---
 
-## Incident Overview
-
-Coinbase, within its operating sector, has been subject to a cybersecurity incident disclosed to federal securities regulators. Ground-truth telemetry indicates the event prompted statutory disclosure under SEC cybersecurity reporting mandates.
+## Summary
 
 Official SEC Form 8-K Item 1.05 disclosure filed by Coinbase regarding a material cybersecurity incident.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-The specific volume of affected customer, employee, or organizational records remains under active technical audit or disclosed in primary filings. Primary online perimeter and corporate domains include `coinbase.com`.
-
-Specific classes of compromised records, infrastructure, or operational systems are detailed in the official statutory filings below.
-
-## Statutory Disclosures & Compliance
-
-- **SEC Filing:** Form 8-K Item 1.05 (0001679788-25-000094) - [Filing Link](https://www.sec.gov/Archives/edgar/data/1679788/000167978825000094/0001679788-25-000094-index.htm)
+- **SEC:** [Form 8-K Item 1.05](https://www.sec.gov/Archives/edgar/data/1679788/000167978825000094/0001679788-25-000094-index.htm) (2025-05-15)
+- **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA33375)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA33375.pdf) (2025-05-20)
+- **California Department of Justice:** [SB-24 Data Breach Notice (sb24-634701)](https://oag.ca.gov/ecrime/databreach/reports/sb24-634701) (2026-12-18)
 
 ## Timeline
 
-### 2025-05-15 16:00 UTC
-- **Event:** SEC Form 8-K Item 1.05 Disclosure
-- **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [SEC EDGAR 8-K Filing (0001679788-25-000094)](https://www.sec.gov/Archives/edgar/data/1679788/000167978825000094/0001679788-25-000094-index.htm)
-
-### 2025-05-20 16:30 UTC
-- **Event:** Washington State Attorney General Breach Notice (RCW 19.255)
-- **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [Washington State Attorney General Breach Notice (RCW 19.255)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA33375.pdf)
+### 2026-12-21 15:26 UTC
+- **Event:** Press Coverage: Coinbase discloses vendor data breach exposing KYC verification info
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/)
 
 ### 2026-12-18 17:00 UTC
 - **Event:** California Attorney General Data Breach Notice (SB-24)
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [California Attorney General Data Breach Notice (SB-24)](https://oag.ca.gov/ecrime/databreach/reports/sb24-634701)
 
-### 2026-12-21 15:26 UTC
-- **Event:** Press Coverage: Coinbase discloses vendor data breach exposing KYC verification info
-- **Verification:** INDEPENDENT VERIFICATION
-- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/)
+### 2025-05-20 16:30 UTC
+- **Event:** Washington State Attorney General Breach Notice (RCW 19.255)
+- **Verification:** CONFIRMED BY REGULATOR
+- **Source:** [Washington State Attorney General Breach Notice (RCW 19.255)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA33375.pdf)
+
+### 2025-05-15 16:00 UTC
+- **Event:** SEC Form 8-K Item 1.05 Disclosure
+- **Verification:** CONFIRMED BY REGULATOR
+- **Source:** [SEC EDGAR 8-K Filing (0001679788-25-000094)](https://www.sec.gov/Archives/edgar/data/1679788/000167978825000094/0001679788-25-000094-index.htm)

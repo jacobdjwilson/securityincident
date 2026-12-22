@@ -124,40 +124,32 @@ compromised_data:
   - Authentication Credentials
 ---
 
-## Incident Overview
-
-Nrg Energy, within its operating sector, has been subject to a cybersecurity incident. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+## Summary
 
 Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by Nrg Energy acknowledging an ongoing investigation or operational disruption.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-The specific volume of affected customer or organizational records remains under active forensic investigation. Primary affected online infrastructure and perimeter domains include `nrgenergy.com`.
-
-Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
-
-## Statutory Disclosures & Compliance
-
-- **SEC Filing:** Form 8-K Item 8.01 (0001104659-26-134787) - [Filing Link](https://www.sec.gov/Archives/edgar/data/1013871/000110465926134787/0001104659-26-134787-index.htm)
+- **SEC:** [Form 8-K Item 8.01](https://www.sec.gov/Archives/edgar/data/1013871/000110465926134787/0001104659-26-134787-index.htm) (2026-12-04)
 
 ## Timeline
 
-### 2026-12-04 16:00 UTC
-- **Event:** SEC Form 8-K Item 8.01 Disclosure
-- **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [SEC EDGAR 8-K Item 8.01 Filing (0001104659-26-134787)](https://www.sec.gov/Archives/edgar/data/1013871/000110465926134787/0001104659-26-134787-index.htm)
-
-### 2026-12-04 21:41 UTC
-- **Event:** Mainstream Media Pickup: NRG Energy discloses data breach affecting customers
+### 2026-12-08 09:53 UTC
+- **Event:** Press Coverage: NRG Energy investigates data theft as LockBit threatens to leak Direct Energy data
 - **Verification:** INDEPENDENT VERIFICATION
-- **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeG1sMmxBQjNDNmxJWUV1TXp4Vm92cU16TlVfckh4MWJsRThEemJrTXpFOGRMOUZFbVJvdzNzTG5VUEtaUVhFNjh2QXdDbkJIRS03bGFOX1JZaVFuRkpDUUgyTVE1TkNheTNrSXpIdzd6VVBKNDQ2alU0akJ5Q3JQUTdBZ1dVTDE2cE5oM1BJWDlxVGJsRElsUzA3aVhQaHd1aW9lcHp2dDQ?oc=5)
+- **Source:** [Security Affairs Report](https://securityaffairs.com/204919/data-breach/nrg-energy-investigates-data-theft-as-lockbit-threatens-to-leak-direct-energy-data.html)
 
 ### 2026-12-07 11:18 UTC
 - **Event:** Press Coverage: NRG Energy discloses data breach exposing customer information
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/)
 
-### 2026-12-08 09:53 UTC
-- **Event:** Press Coverage: NRG Energy investigates data theft as LockBit threatens to leak Direct Energy data
+### 2026-12-04 21:41 UTC
+- **Event:** Mainstream Media Pickup: NRG Energy discloses data breach affecting customers
 - **Verification:** INDEPENDENT VERIFICATION
-- **Source:** [Security Affairs Report](https://securityaffairs.com/204919/data-breach/nrg-energy-investigates-data-theft-as-lockbit-threatens-to-leak-direct-energy-data.html)
+- **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeG1sMmxBQjNDNmxJWUV1TXp4Vm92cU16TlVfckh4MWJsRThEemJrTXpFOGRMOUZFbVJvdzNzTG5VUEtaUVhFNjh2QXdDbkJIRS03bGFOX1JZaVFuRkpDUUgyTVE1TkNheTNrSXpIdzd6VVBKNDQ2alU0akJ5Q3JQUTdBZ1dVTDE2cE5oM1BJWDlxVGJsRElsUzA3aVhQaHd1aW9lcHp2dDQ?oc=5)
+
+### 2026-12-04 16:00 UTC
+- **Event:** SEC Form 8-K Item 8.01 Disclosure
+- **Verification:** CONFIRMED BY REGULATOR
+- **Source:** [SEC EDGAR 8-K Item 8.01 Filing (0001104659-26-134787)](https://www.sec.gov/Archives/edgar/data/1013871/000110465926134787/0001104659-26-134787-index.htm)

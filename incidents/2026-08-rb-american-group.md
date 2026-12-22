@@ -32,22 +32,13 @@ regulatory_filings:
     form: RCW 19.255 Data Breach Notice (BreachA42591)
 ---
 
-## Incident Overview
+## Summary
 
-The **RB American Group** cybersecurity event represents a confirmed **Ransomware Extortion** within the **Retail & Food Services** sector, attributed to the **RansomHub** cyber threat collective. Discovered through technical indicators and regulatory breach filings, the event resulted in unauthorized access to sensitive internal IT environments, impacting approximately **98,000 individuals and records**.
+Washington State Attorney General formal data breach disclosure notice filed by RB American Group affecting 974 residents.
 
-Initial forensics indicate that threat actors successfully circumvented boundary defenses, leading to anomalous data staging and unauthorized exfiltration of sensitive assets. Following discovery, incident response teams initiated containment procedures, isolated affected nodes, and engaged external digital forensics specialists.
+## Regulatory Filings
 
-## Compromised Assets & Data Scope
-
-Forensic telemetry and statutory disclosure filings confirm exposure of the following sensitive asset categories:
-- **Primary Data Classes:** Franchise Employee Social Security Numbers (SSNs), Driver’s License Numbers, Direct Deposit Details.
-- **Infrastructure Impact:** Core operational servers and cloud databases subjected to unauthorized query and exfiltration.
-- **Risk Assessment:** Compromised credentials and identity data carry heightened risk of secondary spearphishing, fraudulent identity claims, and unauthorized account access.
-
-## Statutory Disclosures & Compliance
-
-In adherence to statutory breach notification mandates, official filings have been registered with federal and state regulatory authorities to inform affected stakeholders and oversight bodies. Regulatory authorities continue to monitor post-incident technical remediation and audit controls.
+- **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA42591)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA42591.pdf)
 
 ## Timeline
 

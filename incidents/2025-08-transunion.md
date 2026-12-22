@@ -41,23 +41,21 @@ compromised_data:
 affected_records: 88689
 ---
 
-## Incident Overview
-
-TransUnion, within its operating sector, has been subject to a cybersecurity incident. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+## Summary
 
 State of California Department of Justice data breach disclosure notice filed by TransUnion.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-The specific volume of affected customer or organizational records remains under active forensic investigation. Primary affected online infrastructure and perimeter domains include `transunion.com`.
-
-Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
-
-## Statutory Disclosures & Compliance
-
-- **California Department of Justice Filing:** SB-24 Data Breach Notice (2025-08-27) - [Filing Link](https://oag.ca.gov/ecrime/databreach/reports/sb24-607772)
+- **California Department of Justice:** [SB-24 Data Breach Notice (sb24-607772)](https://oag.ca.gov/ecrime/databreach/reports/sb24-607772) (2025-08-27)
+- **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA34488)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA34488.pdf) (2025-08-27)
 
 ## Timeline
+
+### 2026-11-05 16:48 UTC
+- **Event:** Press Coverage: Ninth Circuit: Breach Of Confidence Confers Standing In Health Data Security Case
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [DataBreaches.net Report](https://databreaches.net/2026/11/05/ninth-circuit-breach-of-confidence-confers-standing-in-health-data-security-case/)
 
 ### 2025-08-27 17:00 UTC
 - **Event:** California Attorney General Data Breach Notice (SB-24)
@@ -68,8 +66,3 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Washington State Attorney General Breach Notice (RCW 19.255)
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [Washington State Attorney General Breach Notice (RCW 19.255)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA34488.pdf)
-
-### 2026-11-05 16:48 UTC
-- **Event:** Press Coverage: Ninth Circuit: Breach Of Confidence Confers Standing In Health Data Security Case
-- **Verification:** INDEPENDENT VERIFICATION
-- **Source:** [DataBreaches.net Report](https://databreaches.net/2026/11/05/ninth-circuit-breach-of-confidence-confers-standing-in-health-data-security-case/)

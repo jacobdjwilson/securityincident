@@ -38,21 +38,14 @@ compromised_data:
 affected_records: 49444
 ---
 
-## Incident Overview
-
-Premise Health Holding, within its operating sector, has been subject to a cybersecurity incident. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+## Summary
 
 State of California Department of Justice data breach disclosure notice filed by Premise Health Holding.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-The specific volume of affected customer or organizational records remains under active forensic investigation. Primary affected online infrastructure and perimeter domains include `premisehealthholding.com`.
-
-Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
-
-## Statutory Disclosures & Compliance
-
-- **California Department of Justice Filing:** SB-24 Data Breach Notice (sb24-632548) (sb24-632548) - [Filing Link](https://oag.ca.gov/ecrime/databreach/reports/sb24-632548)
+- **California Department of Justice:** [SB-24 Data Breach Notice (sb24-632548)](https://oag.ca.gov/ecrime/databreach/reports/sb24-632548) (2026-11-06)
+- **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA43681)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43681.pdf) (2026-11-06)
 
 ## Timeline
 

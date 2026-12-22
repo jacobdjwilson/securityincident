@@ -38,30 +38,23 @@ compromised_data:
   - Authentication Credentials
 ---
 
-## Incident Overview
-
-Southeast Series of Lockton Companies, within its operating sector, has been subject to a cybersecurity incident. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+## Summary
 
 Washington State Attorney General formal data breach disclosure notice filed by Southeast Series of Lockton Companies affecting 11,794 residents.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-Current disclosures quantify the affected population at approximately 11,794 records/individuals. Primary affected online infrastructure and perimeter domains include `southeastseriesoflocktonco.com`.
-
-Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
-
-## Statutory Disclosures & Compliance
-
-- **Washington Attorney General Filing:** RCW 19.255 Data Breach Notice (2025-03-20) - [Filing Link](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA32758.pdf)
+- **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA32758)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA32758.pdf) (2025-03-20)
+- **California Department of Justice:** [SB-24 Data Breach Notice (sb24-604687)](https://oag.ca.gov/ecrime/databreach/reports/sb24-604687) (2025-06-27)
 
 ## Timeline
-
-### 2025-03-20 16:30 UTC
-- **Event:** Washington State Attorney General Breach Notice (RCW 19.255)
-- **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [Washington State Attorney General Breach Notice (RCW 19.255)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA32758.pdf)
 
 ### 2025-06-27 17:00 UTC
 - **Event:** California Attorney General Data Breach Notice (SB-24)
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [California Attorney General Data Breach Notice (SB-24)](https://oag.ca.gov/ecrime/databreach/reports/sb24-604687)
+
+### 2025-03-20 16:30 UTC
+- **Event:** Washington State Attorney General Breach Notice (RCW 19.255)
+- **Verification:** CONFIRMED BY REGULATOR
+- **Source:** [Washington State Attorney General Breach Notice (RCW 19.255)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA32758.pdf)

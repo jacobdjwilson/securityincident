@@ -29,21 +29,13 @@ compromised_data:
   - Authentication Credentials
 ---
 
-## Incident Overview
-
-Lakeside Pediatrics & Adolescent Medicine, PLLC, within its operating sector, has been subject to a cybersecurity incident. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+## Summary
 
 Washington State Attorney General formal data breach disclosure notice filed by Lakeside Pediatrics & Adolescent Medicine, PLLC affecting 1,314 residents.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-Current disclosures quantify the affected population at approximately 1,314 records/individuals. Primary affected online infrastructure and perimeter domains include `lakesidepediatricsadolescent.com`.
-
-Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
-
-## Statutory Disclosures & Compliance
-
-- **Washington Attorney General Filing:** RCW 19.255 Data Breach Notice (2026-02-27) - [Filing Link](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA36848.pdf)
+- **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA36848)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA36848.pdf) (2026-02-27)
 
 ## Timeline
 

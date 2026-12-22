@@ -28,21 +28,13 @@ compromised_data:
   - Authentication Credentials
 ---
 
-## Incident Overview
-
-Betterment, within its operating sector, has been subject to a cybersecurity incident. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+## Summary
 
 Washington State Attorney General formal data breach disclosure notice filed by Betterment affecting 2,750 residents.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-Current disclosures quantify the affected population at approximately 2,750 records/individuals. Primary affected online infrastructure and perimeter domains include `betterment.com`.
-
-Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
-
-## Statutory Disclosures & Compliance
-
-- **Washington Attorney General Filing:** RCW 19.255 Data Breach Notice (2026-03-27) - [Filing Link](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA37496.pdf)
+- **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA37496)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA37496.pdf) (2026-03-27)
 
 ## Timeline
 

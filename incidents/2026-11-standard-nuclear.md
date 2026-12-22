@@ -26,21 +26,13 @@ compromised_data:
   - Authentication Credentials
 ---
 
-## Incident Overview
-
-Standard Nuclear, within its operating sector, has been subject to a cybersecurity incident. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+## Summary
 
 Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by Standard Nuclear acknowledging an ongoing investigation or operational disruption.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-The specific volume of affected customer or organizational records remains under active forensic investigation. Primary affected online infrastructure and perimeter domains include `standardnuclear.com`.
-
-Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
-
-## Statutory Disclosures & Compliance
-
-- **SEC Filing:** Form 8-K Item 8.01 (0001628280-26-075381) - [Filing Link](https://www.sec.gov/Archives/edgar/data/2086716/000162828026075381/0001628280-26-075381-index.htm)
+- **SEC:** [Form 8-K Item 8.01](https://www.sec.gov/Archives/edgar/data/2086716/000162828026075381/0001628280-26-075381-index.htm) (2026-11-23)
 
 ## Timeline
 

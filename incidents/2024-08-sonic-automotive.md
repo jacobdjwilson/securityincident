@@ -88,21 +88,14 @@ regulatory_filings:
 incident_type: Material Cybersecurity Incident
 ---
 
-## Incident Overview
-
-Sonic Automotive, within its operating sector, has been subject to a cybersecurity incident disclosed to federal securities regulators. Ground-truth telemetry indicates the event prompted statutory disclosure under SEC cybersecurity reporting mandates.
+## Summary
 
 Official SEC Form 8-K Item 1.05 disclosure filed by Sonic Automotive regarding a material cybersecurity incident.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-The specific volume of affected customer, employee, or organizational records remains under active technical audit or disclosed in primary filings. Primary online perimeter and corporate domains include `sonicautomotive.com`.
-
-Specific classes of compromised records, infrastructure, or operational systems are detailed in the official statutory filings below.
-
-## Statutory Disclosures & Compliance
-
-- **SEC Filing:** Form 8-K Item 1.05 (0001043509-24-000063) - [Filing Link](https://www.sec.gov/Archives/edgar/data/1043509/000104350924000063/0001043509-24-000063-index.htm)
+- **SEC:** [Form 8-K Item 1.05](https://www.sec.gov/Archives/edgar/data/1043509/000104350924000063/0001043509-24-000063-index.htm) (2024-08-05)
+- **SEC:** [Form 8-K Item 1.05](https://www.sec.gov/Archives/edgar/data/1043509/000104350924000060/0001043509-24-000060-index.htm) (2024-07-05)
 
 ## Timeline
 
@@ -110,8 +103,3 @@ Specific classes of compromised records, infrastructure, or operational systems 
 - **Event:** SEC Form 8-K Item 1.05 Disclosure
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [SEC EDGAR 8-K Filing (0001043509-24-000063)](https://www.sec.gov/Archives/edgar/data/1043509/000104350924000063/0001043509-24-000063-index.htm)
-
-### 2024-07-05 16:00 UTC
-- **Event:** SEC Form 8-K Item 1.05 Disclosure
-- **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [SEC EDGAR 8-K Filing (0001043509-24-000060)](https://www.sec.gov/Archives/edgar/data/1043509/000104350924000060/0001043509-24-000060-index.htm)

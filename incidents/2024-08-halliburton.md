@@ -96,31 +96,27 @@ tags:
   - confirmed
 ---
 
-## Incident Overview
+## Summary
 
 Oilfield services corporation Halliburton filed Form 8-K Item 1.05 disclosing an unauthorized intrusion by RansomHub that forced the company to take global systems offline.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-- **Primary Data Classes:** Internal Business Applications, Corporate Telemetry Data, Operational Logistics Records.
-
-## Statutory Disclosures & Compliance
-
-- Statutory filing submitted to SEC (Form 8-K (Item 1.05)) under accession 0000045012-24-000052.
+- **SEC:** [Form 8-K Item 1.05](https://www.sec.gov/Archives/edgar/data/45012/000004501224000052/0000045012-24-000052-index.htm) (2024-09-03)
 
 ## Timeline
 
-### 2024-08-21 16:00 UTC
-- **Event:** Energy giant Halliburton detects unauthorized third-party access to corporate systems and activates incident response protocols.
-- **Verification:** CONFIRMED BY TARGET
-- **Source:** [Halliburton Incident Advisory](https://www.halliburton.com/en/about-us/corporate-governance)
+### 2024-09-03 16:00 UTC
+- **Event:** SEC Form 8-K Item 1.05 Disclosure
+- **Verification:** CONFIRMED BY REGULATOR
+- **Source:** [SEC EDGAR 8-K Filing (0000045012-24-000052)](https://www.sec.gov/Archives/edgar/data/45012/000004501224000052/0000045012-24-000052-index.htm)
 
 ### 2024-08-23 17:15 UTC
 - **Event:** Halliburton files Form 8-K Item 8.01 disclosing unauthorized third-party access to certain systems and activation of incident response protocols.
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [SEC EDGAR 8-K Item 8.01 (Adsh 0000045012-24-000049)](https://www.sec.gov/Archives/edgar/data/45012/000004501224000049/0000045012-24-000049-index.htm)
 
-### 2024-09-03 16:00 UTC
-- **Event:** SEC Form 8-K Item 1.05 Disclosure
-- **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [SEC EDGAR 8-K Filing (0000045012-24-000052)](https://www.sec.gov/Archives/edgar/data/45012/000004501224000052/0000045012-24-000052-index.htm)
+### 2024-08-21 16:00 UTC
+- **Event:** Energy giant Halliburton detects unauthorized third-party access to corporate systems and activates incident response protocols.
+- **Verification:** CONFIRMED BY TARGET
+- **Source:** [Halliburton Incident Advisory](https://www.halliburton.com/en/about-us/corporate-governance)

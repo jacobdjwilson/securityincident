@@ -7,8 +7,8 @@ first_seen: 2024-02-26
 last_updated: 2024-02-26
 threat_actor: null
 summary: Washington State Attorney General formal data breach disclosure notice
-  filed by Kirkland & Ellis  on behalf of the Fed. Way Sch. Dist affecting
-  35,274 residents.
+  filed by Kirkland & Ellis on behalf of the Fed. Way Sch. Dist affecting 35,274
+  residents.
 tags:
   - regulatory
   - state-ag
@@ -29,21 +29,13 @@ compromised_data:
   - Authentication Credentials
 ---
 
-## Incident Overview
+## Summary
 
-Kirkland & Ellis  on behalf of the Fed. Way Sch. Dist, within its operating sector, has been subject to a cybersecurity incident. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+Washington State Attorney General formal data breach disclosure notice filed by Kirkland & Ellis on behalf of the Fed. Way Sch. Dist affecting 35,274 residents.
 
-Washington State Attorney General formal data breach disclosure notice filed by Kirkland & Ellis  on behalf of the Fed. Way Sch. Dist affecting 35,274 residents.
+## Regulatory Filings
 
-## Compromised Assets & Data Scope
-
-Current disclosures quantify the affected population at approximately 35,274 records/individuals. Primary affected online infrastructure and perimeter domains include `kirklandellisonbehalfofth.com`.
-
-Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
-
-## Statutory Disclosures & Compliance
-
-- **Washington Attorney General Filing:** RCW 19.255 Data Breach Notice (2024-02-26) - [Filing Link](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA28066.pdf)
+- **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA28066)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA28066.pdf) (2024-02-26)
 
 ## Timeline
 

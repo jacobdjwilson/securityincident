@@ -80,28 +80,41 @@ compromised_data:
   - Diagnostic Test Orders & Results (Quanum LSM)
 ---
 
-## Incident Overview
-
-Quest Diagnostics, within its operating sector, has been subject to a cybersecurity incident. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+## Summary
 
 Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by Quest Diagnostics.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-The specific volume of affected customer or organizational records remains under active forensic investigation. Primary affected online infrastructure and perimeter domains include `questdiagnostics.com`.
-
-Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
-
-## Statutory Disclosures & Compliance
-
-- **SEC Filing:** Form 8-K Item 8.01 (0000947871-26-000941) - [Filing Link](https://www.sec.gov/Archives/edgar/data/1022079/000094787126000941/0000947871-26-000941-index.htm)
+- **SEC:** [Form 8-K Item 8.01](https://www.sec.gov/Archives/edgar/data/1022079/000094787126000941/0000947871-26-000941-index.htm) (2026-10-22)
+- **California Department of Justice:** [SB-24 Data Breach Notice (sb24-634693)](https://oag.ca.gov/ecrime/databreach/reports/sb24-634693) (2026-12-18)
 
 ## Timeline
 
-### 2026-10-22 16:00 UTC
-- **Event:** SEC Form 8-K Item 8.01 Disclosure
+### 2026-12-21 16:15 UTC
+- **Event:** Press Coverage: Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Record by Recorded Future Report](https://therecord.media/quest-cyberattack-data-sec)
+
+### 2026-12-21 13:45 UTC
+- **Event:** Press Coverage: Quest Diagnostics Data Breach Impacts 2.45 Million People
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [SecurityWeek Report](https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/)
+
+### 2026-12-18 22:41 UTC
+- **Event:** Press Coverage: Quest Diagnostics breach exposes health data of 2.45 million patients
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/)
+
+### 2026-12-18 21:56 UTC
+- **Event:** Mainstream Media Pickup: Quest Diagnostics says over 2 million people hit by October data breach
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTk9Sd2drOGFBY3BYWWxCdkR0V0Z4d2lNeUJkRDZrNGQyNHhVTkkzR1Z0YXdMR1NSdEE1d1NEVExyMzUyc19mNlFfNnNqTC1zUXZTYVA4aUdyN05oRnNLODVTRHZCLUVORWFfMWprb2U2eVNHX2hCTXpzMjFLcXlRNzFfZTFTc2RFcGQzeE9TRF9QbGZfMndmaldRV2dDaGdPaHc5ckJLb19NNWdNdmJPOFYxTERXazVHWDI4TnRfYl9TUQ?oc=5)
+
+### 2026-12-18 17:00 UTC
+- **Event:** California Attorney General Data Breach Notice (SB-24)
 - **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [SEC EDGAR 8-K Item 8.01 Filing (0000947871-26-000941)](https://www.sec.gov/Archives/edgar/data/1022079/000094787126000941/0000947871-26-000941-index.htm)
+- **Source:** [California Attorney General Data Breach Notice (SB-24)](https://oag.ca.gov/ecrime/databreach/reports/sb24-634693)
 
 ### 2026-10-23 16:40 UTC
 - **Event:** Press Coverage: Quest Diagnostics confirms data breach exposed patient records
@@ -118,27 +131,7 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [SecurityWeek Report](https://www.securityweek.com/quest-diagnostics-reports-cyber-breach-affecting-certain-patient-records/)
 
-### 2026-12-18 17:00 UTC
-- **Event:** California Attorney General Data Breach Notice (SB-24)
+### 2026-10-22 16:00 UTC
+- **Event:** SEC Form 8-K Item 8.01 Disclosure
 - **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [California Attorney General Data Breach Notice (SB-24)](https://oag.ca.gov/ecrime/databreach/reports/sb24-634693)
-
-### 2026-12-18 22:41 UTC
-- **Event:** Press Coverage: Quest Diagnostics breach exposes health data of 2.45 million patients
-- **Verification:** INDEPENDENT VERIFICATION
-- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/)
-
-### 2026-12-18 21:56 UTC
-- **Event:** Mainstream Media Pickup: Quest Diagnostics says over 2 million people hit by October data breach
-- **Verification:** INDEPENDENT VERIFICATION
-- **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTk9Sd2drOGFBY3BYWWxCdkR0V0Z4d2lNeUJkRDZrNGQyNHhVTkkzR1Z0YXdMR1NSdEE1d1NEVExyMzUyc19mNlFfNnNqTC1zUXZTYVA4aUdyN05oRnNLODVTRHZCLUVORWFfMWprb2U2eVNHX2hCTXpzMjFLcXlRNzFfZTFTc2RFcGQzeE9TRF9QbGZfMndmaldRV2dDaGdPaHc5ckJLb19NNWdNdmJPOFYxTERXazVHWDI4TnRfYl9TUQ?oc=5)
-
-### 2026-12-21 16:15 UTC
-- **Event:** Press Coverage: Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people
-- **Verification:** INDEPENDENT VERIFICATION
-- **Source:** [The Record by Recorded Future Report](https://therecord.media/quest-cyberattack-data-sec)
-
-### 2026-12-21 13:45 UTC
-- **Event:** Press Coverage: Quest Diagnostics Data Breach Impacts 2.45 Million People
-- **Verification:** INDEPENDENT VERIFICATION
-- **Source:** [SecurityWeek Report](https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/)
+- **Source:** [SEC EDGAR 8-K Item 8.01 Filing (0000947871-26-000941)](https://www.sec.gov/Archives/edgar/data/1022079/000094787126000941/0000947871-26-000941-index.htm)

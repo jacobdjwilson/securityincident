@@ -29,21 +29,13 @@ regulatory_filings:
     accession_number: BreachA43076
 ---
 
-## Incident Overview
-
-Poppins Payroll Company, within its operating sector, has been subject to a cybersecurity incident initially observed on 2026-09-29. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+## Summary
 
 State of California Department of Justice data breach disclosure notice filed by Poppins Payroll Company.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-The specific volume of affected customer or organizational records remains under active forensic investigation. Primary affected online infrastructure and perimeter domains include `poppinspayrollcompany.com`.
-
-Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
-
-## Authoritative Directives & Vendor Disclosures
-
-- **Continuous Telemetry Monitoring:** Formal statutory regulatory filings (SEC Form 8-K, State AG portals) and sovereign agency advisories (CISA, NCSC) are continuously monitored via automated ingestion pipeline.
+- **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA43076)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43076.pdf) (2026-09-29)
 
 ## Timeline
 

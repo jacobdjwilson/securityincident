@@ -107,23 +107,22 @@ compromised_data:
 affected_records: 24859
 ---
 
-## Incident Overview
-
-Revolve Group, within its operating sector, has been subject to a cybersecurity incident. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+## Summary
 
 State of California Department of Justice data breach disclosure notice filed by Revolve Group.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-The specific volume of affected customer or organizational records remains under active forensic investigation. Primary affected online infrastructure and perimeter domains include `revolvegroup.com`.
-
-Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
-
-## Statutory Disclosures & Compliance
-
-- **California Department of Justice Filing:** SB-24 Data Breach Notice (2026-10-29) - [Filing Link](https://oag.ca.gov/ecrime/databreach/reports/sb24-632070)
+- **California Department of Justice:** [SB-24 Data Breach Notice (sb24-632070)](https://oag.ca.gov/ecrime/databreach/reports/sb24-632070) (2026-10-29)
+- **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA43565)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43565.pdf) (2026-10-29)
+- **SEC:** [Form 8-K Item 8.01](https://www.sec.gov/Archives/edgar/data/1746618/000119312526439022/0001193125-26-439022-index.htm) (2026-10-30)
 
 ## Timeline
+
+### 2026-10-30 16:00 UTC
+- **Event:** SEC Form 8-K Item 8.01 Disclosure
+- **Verification:** CONFIRMED BY REGULATOR
+- **Source:** [SEC EDGAR 8-K Item 8.01 Filing (0001193125-26-439022)](https://www.sec.gov/Archives/edgar/data/1746618/000119312526439022/0001193125-26-439022-index.htm)
 
 ### 2026-10-29 17:00 UTC
 - **Event:** California Attorney General Data Breach Notice (SB-24)
@@ -134,8 +133,3 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Washington State Attorney General Breach Notice (RCW 19.255)
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [Washington State Attorney General Breach Notice (RCW 19.255)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43565.pdf)
-
-### 2026-10-30 16:00 UTC
-- **Event:** SEC Form 8-K Item 8.01 Disclosure
-- **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [SEC EDGAR 8-K Item 8.01 Filing (0001193125-26-439022)](https://www.sec.gov/Archives/edgar/data/1746618/000119312526439022/0001193125-26-439022-index.htm)

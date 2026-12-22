@@ -28,21 +28,13 @@ compromised_data:
   - Authentication Credentials
 ---
 
-## Incident Overview
-
-Mt. Spokane Pediatrics, within its operating sector, has been subject to a cybersecurity incident. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+## Summary
 
 Washington State Attorney General formal data breach disclosure notice filed by Mt. Spokane Pediatrics affecting 29,410 residents.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-Current disclosures quantify the affected population at approximately 29,410 records/individuals. Primary affected online infrastructure and perimeter domains include `mtspokanepediatrics.com`.
-
-Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
-
-## Statutory Disclosures & Compliance
-
-- **Washington Attorney General Filing:** RCW 19.255 Data Breach Notice (2026-04-30) - [Filing Link](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA40273.pdf)
+- **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA40273)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA40273.pdf) (2026-04-30)
 
 ## Timeline
 

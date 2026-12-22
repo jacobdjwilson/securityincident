@@ -40,30 +40,23 @@ compromised_data:
   - Authentication Credentials
 ---
 
-## Incident Overview
-
-American Association of Critical-Care Nurses, within its operating sector, has been subject to a cybersecurity incident. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+## Summary
 
 Washington State Attorney General formal data breach disclosure notice filed by American Association of Critical-Care Nurses affecting 1,371 residents.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-Current disclosures quantify the affected population at approximately 1,371 records/individuals. Primary affected online infrastructure and perimeter domains include `americanassociationofcritic.com`.
-
-Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
-
-## Statutory Disclosures & Compliance
-
-- **Washington Attorney General Filing:** RCW 19.255 Data Breach Notice (2025-08-29) - [Filing Link](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA34509.pdf)
+- **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA34509)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA34509.pdf) (2025-08-29)
+- **California Department of Justice:** [SB-24 Data Breach Notice (sb24-607895)](https://oag.ca.gov/ecrime/databreach/reports/sb24-607895) (2025-08-29)
 
 ## Timeline
-
-### 2025-08-29 16:30 UTC
-- **Event:** Washington State Attorney General Breach Notice (RCW 19.255)
-- **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [Washington State Attorney General Breach Notice (RCW 19.255)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA34509.pdf)
 
 ### 2025-08-29 17:00 UTC
 - **Event:** California Attorney General Data Breach Notice (SB-24)
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [California Attorney General Data Breach Notice (SB-24)](https://oag.ca.gov/ecrime/databreach/reports/sb24-607895)
+
+### 2025-08-29 16:30 UTC
+- **Event:** Washington State Attorney General Breach Notice (RCW 19.255)
+- **Verification:** CONFIRMED BY REGULATOR
+- **Source:** [Washington State Attorney General Breach Notice (RCW 19.255)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA34509.pdf)

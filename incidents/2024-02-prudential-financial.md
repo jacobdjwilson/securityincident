@@ -4,7 +4,7 @@ target: Prudential Financial
 domain: prudential.com
 status: CONFIRMED
 first_seen: 2024-02-05
-last_updated: 2024-03-29
+last_updated: 2024-02-13
 threat_actor: ALPHV / BlackCat
 industry: Financial Services
 incident_type: Administrative Cloud Intrusion
@@ -138,32 +138,23 @@ tags:
   - confirmed
 ---
 
-## Incident Overview
+## Summary
 
 Prudential Financial filed Form 8-K Item 1.05 following an administrative system intrusion by the ALPHV / BlackCat ransomware group compromising employee and user data.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-- **Primary Data Classes:** Employee & Contractor Records, Administrative Credentials, Limited Customer Identification Data.
-- **Disclosed Affected Population:** Approximately 32,183 individuals or records.
-
-## Statutory Disclosures & Compliance
-
-- Statutory filing submitted to SEC (Form 8-K (Item 1.05)) under accession 0001193125-24-033753.
+- **SEC:** [Form 8-K Item 1.05](https://www.sec.gov/Archives/edgar/data/1137774/000119312524033753/0001193125-24-033753-index.htm) (2024-02-13)
+- **SEC:** [Form 8-K Item 1.05](https://www.sec.gov/Archives/edgar/data/1137774/000119312524040749/0001193125-24-040749-index.htm) (2024-02-21)
 
 ## Timeline
-
-### 2024-02-05 16:00 UTC
-- **Event:** Threat actor breaches internal administrative network environments and exfiltrates corporate data files.
-- **Verification:** CONFIRMED BY TARGET
-- **Source:** [Prudential Information Security Bulletin](https://www.prudential.com/links/security)
 
 ### 2024-02-13 16:00 UTC
 - **Event:** SEC Form 8-K Item 1.05 Disclosure
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [SEC EDGAR 8-K Filing (0001193125-24-033753)](https://www.sec.gov/Archives/edgar/data/1137774/000119312524033753/0001193125-24-033753-index.htm)
 
-### 2024-02-21 16:00 UTC
-- **Event:** SEC Form 8-K Item 1.05 Disclosure
-- **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [SEC EDGAR 8-K Filing (0001193125-24-040749)](https://www.sec.gov/Archives/edgar/data/1137774/000119312524040749/0001193125-24-040749-index.htm)
+### 2024-02-05 16:00 UTC
+- **Event:** Threat actor breaches internal administrative network environments and exfiltrates corporate data files.
+- **Verification:** CONFIRMED BY TARGET
+- **Source:** [Prudential Information Security Bulletin](https://www.prudential.com/links/security)

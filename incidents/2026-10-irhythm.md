@@ -3,13 +3,11 @@ id: 2026-10-irhythm
 target: iRhythm
 domain: irhythm.com
 status: CONFIRMED
-first_seen: 2026-10-09
+first_seen: 2026-06-15
 last_updated: 2026-10-29
 threat_actor: null
 summary: Hackers stole patients’ personal information, including names,
-  addresses, email addresses, dates of birth, and phone numbers. The post
-  iRhythm Data Breach Impacts at Least 360,000 People appeared first on
-  SecurityWeek .
+  addresses, email addresses, dates of birth, and phone numbers.
 tags:
   - threat-intel
   - developing
@@ -102,23 +100,22 @@ regulatory_filings:
 affected_records: 220745
 ---
 
-## Incident Overview
+## Summary
 
-iRhythm, within its operating sector, has been subject to a cybersecurity incident. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+Hackers stole patients’ personal information, including names, addresses, email addresses, dates of birth, and phone numbers.
 
-Hackers stole patients’ personal information, including names, addresses, email addresses, dates of birth, and phone numbers. The post iRhythm Data Breach Impacts at Least 360,000 People appeared first on SecurityWeek .
+## Regulatory Filings
 
-## Compromised Assets & Data Scope
-
-The specific volume of affected customer or organizational records remains under active forensic investigation. Primary affected online infrastructure and perimeter domains include `irhythm.com`.
-
-Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
-
-## Authoritative Directives & Vendor Disclosures
-
-- **Continuous Telemetry Monitoring:** Formal statutory regulatory filings (SEC Form 8-K, State AG portals) and sovereign agency advisories (CISA, NCSC) are continuously monitored via automated ingestion pipeline.
+- **SEC:** [Form 8-K Item 1.05](https://www.sec.gov/Archives/edgar/data/1388658/000138865826000055/0001388658-26-000055-index.htm) (2026-06-15)
+- **California Department of Justice:** [SB-24 Data Breach Notice (sb24-630879)](https://oag.ca.gov/ecrime/databreach/reports/sb24-630879) (2026-10-06)
+- **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA43155)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43155.pdf) (2026-10-06)
 
 ## Timeline
+
+### 2026-10-29 08:27 UTC
+- **Event:** Press Coverage: HHS Filing Puts iRhythm Data Breach Toll at 8.2 Million
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [SecurityWeek Report](https://www.securityweek.com/hhs-filing-puts-irhythm-data-breach-toll-at-8-2-million/)
 
 ### 2026-10-12 11:05 UTC
 - **Event:** iRhythm Data Breach Impacts at Least 360,000 People
@@ -130,11 +127,6 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [The Record by Recorded Future Report](https://therecord.media/irhythm-data-breach-reports)
 
-### 2026-06-15 16:00 UTC
-- **Event:** SEC Form 8-K Item 1.05 Disclosure
-- **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [SEC EDGAR 8-K Filing (0001388658-26-000055)](https://www.sec.gov/Archives/edgar/data/1388658/000138865826000055/0001388658-26-000055-index.htm)
-
 ### 2026-10-06 17:00 UTC
 - **Event:** California Attorney General Data Breach Notice (SB-24)
 - **Verification:** CONFIRMED BY REGULATOR
@@ -145,7 +137,7 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [Washington State Attorney General Breach Notice (RCW 19.255)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43155.pdf)
 
-### 2026-10-29 08:27 UTC
-- **Event:** Press Coverage: HHS Filing Puts iRhythm Data Breach Toll at 8.2 Million
-- **Verification:** INDEPENDENT VERIFICATION
-- **Source:** [SecurityWeek Report](https://www.securityweek.com/hhs-filing-puts-irhythm-data-breach-toll-at-8-2-million/)
+### 2026-06-15 16:00 UTC
+- **Event:** SEC Form 8-K Item 1.05 Disclosure
+- **Verification:** CONFIRMED BY REGULATOR
+- **Source:** [SEC EDGAR 8-K Filing (0001388658-26-000055)](https://www.sec.gov/Archives/edgar/data/1388658/000138865826000055/0001388658-26-000055-index.htm)

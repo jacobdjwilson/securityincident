@@ -32,22 +32,13 @@ regulatory_filings:
     form: SB-24 Data Breach Notice (sb24-629145)
 ---
 
-## Incident Overview
+## Summary
 
-The **Kaniksu Community Health** cybersecurity event represents a confirmed **Network Intrusion & Data Exfiltration** within the **Healthcare** sector, carried out by an unidentified cyber threat actor. Discovered through technical indicators and regulatory breach filings, the event resulted in unauthorized access to sensitive internal IT environments, impacting approximately **19,200 individuals and records**.
+State of California Department of Justice data breach disclosure notice filed by Kaniksu Community Health.
 
-Initial forensics indicate that threat actors successfully circumvented boundary defenses, leading to anomalous data staging and unauthorized exfiltration of sensitive assets. Following discovery, incident response teams initiated containment procedures, isolated affected nodes, and engaged external digital forensics specialists.
+## Regulatory Filings
 
-## Compromised Assets & Data Scope
-
-Forensic telemetry and statutory disclosure filings confirm exposure of the following sensitive asset categories:
-- **Primary Data Classes:** Community Health Patient Demographics, Social Security Numbers (SSNs), Clinical Provider Progress Notes.
-- **Infrastructure Impact:** Core operational servers and cloud databases subjected to unauthorized query and exfiltration.
-- **Risk Assessment:** Compromised credentials and identity data carry heightened risk of secondary spearphishing, fraudulent identity claims, and unauthorized account access.
-
-## Statutory Disclosures & Compliance
-
-In adherence to statutory breach notification mandates, official filings have been registered with federal and state regulatory authorities to inform affected stakeholders and oversight bodies. Regulatory authorities continue to monitor post-incident technical remediation and audit controls.
+- **California Attorney General:** [SB-24 Data Breach Notice (sb24-629145)](https://oag.ca.gov/ecrime/databreach/reports/sb24-629145)
 
 ## Timeline
 

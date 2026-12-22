@@ -38,30 +38,23 @@ compromised_data:
   - Authentication Credentials
 ---
 
-## Incident Overview
-
-Mercer Advisors, within its operating sector, has been subject to a cybersecurity incident. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+## Summary
 
 Washington State Attorney General formal data breach disclosure notice filed by Mercer Advisors affecting 7,470 residents.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-Current disclosures quantify the affected population at approximately 7,470 records/individuals. Primary affected online infrastructure and perimeter domains include `merceradvisors.com`.
-
-Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
-
-## Statutory Disclosures & Compliance
-
-- **Washington Attorney General Filing:** RCW 19.255 Data Breach Notice (2026-03-31) - [Filing Link](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA37544.pdf)
+- **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA37544)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA37544.pdf) (2026-03-31)
+- **California Department of Justice:** [SB-24 Data Breach Notice (sb24-621099)](https://oag.ca.gov/ecrime/databreach/reports/sb24-621099) (2026-03-31)
 
 ## Timeline
-
-### 2026-03-31 16:30 UTC
-- **Event:** Washington State Attorney General Breach Notice (RCW 19.255)
-- **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [Washington State Attorney General Breach Notice (RCW 19.255)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA37544.pdf)
 
 ### 2026-03-31 17:00 UTC
 - **Event:** California Attorney General Data Breach Notice (SB-24)
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [California Attorney General Data Breach Notice (SB-24)](https://oag.ca.gov/ecrime/databreach/reports/sb24-621099)
+
+### 2026-03-31 16:30 UTC
+- **Event:** Washington State Attorney General Breach Notice (RCW 19.255)
+- **Verification:** CONFIRMED BY REGULATOR
+- **Source:** [Washington State Attorney General Breach Notice (RCW 19.255)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA37544.pdf)

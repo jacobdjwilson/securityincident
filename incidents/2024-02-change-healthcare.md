@@ -171,58 +171,46 @@ tags:
   - washington
 ---
 
-## Incident Overview
+## Summary
 
 Change Healthcare (UnitedHealth Group) suffered a devastating ALPHV / BlackCat ransomware extortion attack halting healthcare clearinghouse networks nationwide and impacting 100M individuals.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-- **Primary Data Classes:** Protected Health Information (PHI), Social Security Numbers (SSNs), Medical Claims & Diagnostic Data, Banking & Direct Deposit Information.
-- **Disclosed Affected Population:** Approximately 100,000,000 individuals or records.
-
-## Statutory Disclosures & Compliance
-
-- Statutory filing submitted to SEC (Form 8-K (Item 1.05)) under accession 0000731766-24-000010.
-- Statutory filing submitted to HHS OCR (HIPAA Breach Portal Report) under accession HHS-OCR-2024-001.
+- **HHS OCR:** [HIPAA Breach Portal Report](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf)
+- **SEC:** [Form 8-K Item 1.05](https://www.sec.gov/Archives/edgar/data/731766/000073176624000045/0000731766-24-000045-index.htm) (2024-02-22)
+- **SEC:** [Form 8-K Item 1.05](https://www.sec.gov/Archives/edgar/data/731766/000073176624000085/0000731766-24-000085-index.htm) (2024-03-08)
+- **SEC:** [Form 8-K Item 1.05](https://www.sec.gov/Archives/edgar/data/731766/000073176624000150/0000731766-24-000150-index.htm) (2024-04-24)
+- **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA30075)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA30075.pdf) (2024-08-03)
 
 ## Timeline
-
-### 2024-02-21 14:00 UTC
-- **Event:** Change Healthcare confirms widespread network disruption to prescription routing, claims processing, and clinical operations.
-- **Verification:** CONFIRMED BY TARGET
-- **Source:** [UnitedHealth Group Official Disruption Bulletin](https://www.unitedhealthgroup.com/changehealthcarecyberresponse)
-
-### 2024-02-22 17:30 UTC
-- **Event:** UnitedHealth Group files SEC Form 8-K Item 1.05 disclosing suspected cybercrime intrusion into Change Healthcare IT environments.
-- **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [SEC EDGAR 8-K Item 1.05 (Adsh 0000731766-24-000045)](https://www.sec.gov/Archives/edgar/data/731766/000073176624000045/0000731766-24-000045-index.htm)
-
-### 2024-02-28 19:00 UTC
-- **Event:** CISA and the FBI issue joint emergency cybersecurity advisory detailing ALPHV / BlackCat indicators and tactics used against healthcare networks.
-- **Verification:** GOVERNMENT ADVISORY
-- **Source:** [CISA & FBI Joint Cybersecurity Advisory (AA24-060A)](https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-060a)
 
 ### 2024-10-24 18:00 UTC
 - **Event:** HHS OCR breach portal registers confirmed affected population of approximately 100,000,000 individuals.
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [HHS OCR Data Breach Portal Entry (Change Healthcare)](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf)
 
-### 2024-02-22 16:00 UTC
-- **Event:** SEC Form 8-K Item 1.05 Disclosure
+### 2024-08-03 16:30 UTC
+- **Event:** Washington State Attorney General Breach Notice (RCW 19.255)
 - **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [SEC EDGAR 8-K Filing (0000731766-24-000045)](https://www.sec.gov/Archives/edgar/data/731766/000073176624000045/0000731766-24-000045-index.htm)
+- **Source:** [Washington State Attorney General Breach Notice (RCW 19.255)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA30075.pdf)
 
 ### 2024-03-08 16:00 UTC
 - **Event:** SEC Form 8-K Item 1.05 Disclosure
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [SEC EDGAR 8-K Filing (0000731766-24-000085)](https://www.sec.gov/Archives/edgar/data/731766/000073176624000085/0000731766-24-000085-index.htm)
 
-### 2024-04-24 16:00 UTC
-- **Event:** SEC Form 8-K Item 1.05 Disclosure
-- **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [SEC EDGAR 8-K Filing (0000731766-24-000150)](https://www.sec.gov/Archives/edgar/data/731766/000073176624000150/0000731766-24-000150-index.htm)
+### 2024-02-28 19:00 UTC
+- **Event:** CISA and the FBI issue joint emergency cybersecurity advisory detailing ALPHV / BlackCat indicators and tactics used against healthcare networks.
+- **Verification:** GOVERNMENT ADVISORY
+- **Source:** [CISA & FBI Joint Cybersecurity Advisory (AA24-060A)](https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-060a)
 
-### 2024-08-03 16:30 UTC
-- **Event:** Washington State Attorney General Breach Notice (RCW 19.255)
+### 2024-02-22 17:30 UTC
+- **Event:** UnitedHealth Group files SEC Form 8-K Item 1.05 disclosing suspected cybercrime intrusion into Change Healthcare IT environments.
 - **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [Washington State Attorney General Breach Notice (RCW 19.255)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA30075.pdf)
+- **Source:** [SEC EDGAR 8-K Item 1.05 (Adsh 0000731766-24-000045)](https://www.sec.gov/Archives/edgar/data/731766/000073176624000045/0000731766-24-000045-index.htm)
+
+### 2024-02-21 14:00 UTC
+- **Event:** Change Healthcare confirms widespread network disruption to prescription routing, claims processing, and clinical operations.
+- **Verification:** CONFIRMED BY TARGET
+- **Source:** [UnitedHealth Group Official Disruption Bulletin](https://www.unitedhealthgroup.com/changehealthcarecyberresponse)

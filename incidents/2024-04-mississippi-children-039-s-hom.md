@@ -7,8 +7,8 @@ first_seen: 2024-04-11
 last_updated: 2024-04-11
 threat_actor: null
 summary: Washington State Attorney General formal data breach disclosure notice
-  filed by Mississippi Children&#039;s Home Services, , Mississippi Chil
-  affecting 2,477 residents.
+  filed by Mississippi Children's Home Services, , Mississippi Chil affecting
+  2,477 residents.
 tags:
   - regulatory
   - state-ag
@@ -30,21 +30,13 @@ compromised_data:
   - Authentication Credentials
 ---
 
-## Incident Overview
+## Summary
 
-Mississippi Children&#039;s Home Services, , Mississippi Chil, within its operating sector, has been subject to a cybersecurity incident. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+Washington State Attorney General formal data breach disclosure notice filed by Mississippi Children's Home Services, , Mississippi Chil affecting 2,477 residents.
 
-Washington State Attorney General formal data breach disclosure notice filed by Mississippi Children&#039;s Home Services, , Mississippi Chil affecting 2,477 residents.
+## Regulatory Filings
 
-## Compromised Assets & Data Scope
-
-Current disclosures quantify the affected population at approximately 2,477 records/individuals. Primary affected online infrastructure and perimeter domains include `mississippichildren039shom.com`.
-
-Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
-
-## Statutory Disclosures & Compliance
-
-- **Washington Attorney General Filing:** RCW 19.255 Data Breach Notice (2024-04-11) - [Filing Link](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA28631.pdf)
+- **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA28631)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA28631.pdf) (2024-04-11)
 
 ## Timeline
 

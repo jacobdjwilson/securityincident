@@ -38,30 +38,23 @@ compromised_data:
 affected_records: 358104
 ---
 
-## Incident Overview
-
-DriveWealth, within its operating sector, has been subject to a cybersecurity incident initially observed on 2026-09-30. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+## Summary
 
 State of California Department of Justice data breach disclosure notice filed by DriveWealth.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-The specific volume of affected customer or organizational records remains under active forensic investigation. Primary affected online infrastructure and perimeter domains include `drivewealth.com`.
-
-Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
-
-## Statutory Disclosures & Compliance
-
-- **California Department of Justice Filing:** SB-24 Data Breach Notice (2026-09-30) - [Filing Link](https://oag.ca.gov/ecrime/databreach/reports/sb24-630619)
+- **California Department of Justice:** [SB-24 Data Breach Notice (sb24-630619)](https://oag.ca.gov/ecrime/databreach/reports/sb24-630619) (2026-09-30)
+- **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachM25855)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachM25855.pdf) (2026-10-13)
 
 ## Timeline
-
-### 2026-09-30 17:00 UTC
-- **Event:** California Attorney General Data Breach Notice (SB-24)
-- **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [California Attorney General Data Breach Notice (SB-24)](https://oag.ca.gov/ecrime/databreach/reports/sb24-630619)
 
 ### 2026-10-13 16:30 UTC
 - **Event:** Washington State Attorney General Breach Notice (RCW 19.255)
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [Washington State Attorney General Breach Notice (RCW 19.255)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachM25855.pdf)
+
+### 2026-09-30 17:00 UTC
+- **Event:** California Attorney General Data Breach Notice (SB-24)
+- **Verification:** CONFIRMED BY REGULATOR
+- **Source:** [California Attorney General Data Breach Notice (SB-24)](https://oag.ca.gov/ecrime/databreach/reports/sb24-630619)

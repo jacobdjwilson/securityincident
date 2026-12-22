@@ -3,7 +3,7 @@ id: 2025-09-medicare-compareusa-filing-on
 target: Medicare CompareUSA filing on behalf of Aetna
 domain: medicarecompareusafilingon.com
 status: CONFIRMED
-first_seen: 2025-06-27
+first_seen: 2025-09-10
 last_updated: 2025-09-10
 threat_actor: null
 summary: Washington State Attorney General formal data breach disclosure notice
@@ -29,21 +29,13 @@ compromised_data:
   - Authentication Credentials
 ---
 
-## Incident Overview
-
-Medicare CompareUSA filing on behalf of Aetna, within its operating sector, has been subject to a cybersecurity incident. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+## Summary
 
 Washington State Attorney General formal data breach disclosure notice filed by Medicare CompareUSA filing on behalf of Aetna affecting 808 residents.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-Current disclosures quantify the affected population at approximately 808 records/individuals. Primary affected online infrastructure and perimeter domains include `medicarecompareusafilingon.com`.
-
-Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
-
-## Statutory Disclosures & Compliance
-
-- **Washington Attorney General Filing:** RCW 19.255 Data Breach Notice (2025-09-10) - [Filing Link](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA34630.pdf)
+- **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA34630)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA34630.pdf) (2025-09-10)
 
 ## Timeline
 
@@ -51,8 +43,3 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Event:** Washington State Attorney General Breach Notice (RCW 19.255)
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [Washington State Attorney General Breach Notice (RCW 19.255)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA34630.pdf)
-
-### 2025-06-27 16:30 UTC
-- **Event:** Washington State Attorney General Breach Notice (RCW 19.255)
-- **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [Washington State Attorney General Breach Notice (RCW 19.255)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA33736.pdf)

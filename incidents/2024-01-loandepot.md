@@ -36,32 +36,27 @@ tags:
   - acknowledged
 ---
 
-## Incident Overview
+## Summary
 
 LoanDepot filed Form 8-K Item 1.05 disclosing a major ransomware extortion attack encrypting mortgage servicing systems and compromising 16.6 million customers.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-- **Primary Data Classes:** Social Security Numbers (SSNs), Mortgage Applications & Financial Statements, Bank Account Numbers, Personal Identifiable Information (PII).
-- **Disclosed Affected Population:** Approximately 16,600,000 individuals or records.
-
-## Statutory Disclosures & Compliance
-
-- Statutory filing submitted to SEC (Form 8-K (Item 8.01)) under accession 0001831631-24-000004.
+- **U.S. Securities and Exchange Commission (SEC):** [Form 8-K Item 8.01 (Other Events - Cybersecurity Incident)](https://www.sec.gov/Archives/edgar/data/1831631/000183163124000004/0001831631-24-000004-index.htm) (2024-01-08)
 
 ## Timeline
 
-### 2024-01-08 15:00 UTC
-- **Event:** LoanDepot detects unauthorized cyber incident that encrypted company systems and took loan servicing portals offline.
-- **Verification:** CONFIRMED BY TARGET
-- **Source:** [LoanDepot Cybersecurity Response Bulletin](https://www.loandepot.com/)
+### 2024-01-22 18:00 UTC
+- **Event:** Form 8-K/A amendment confirms sensitive personal data of approximately 16.6 million individuals was exfiltrated.
+- **Verification:** CONFIRMED BY REGULATOR
+- **Source:** [SEC EDGAR 8-K/A Item 8.01 (Adsh 0001831631-24-000011)](https://www.sec.gov/Archives/edgar/data/1831631/000183163124000011/0001831631-24-000011-index.htm)
 
 ### 2024-01-08 17:15 UTC
 - **Event:** LoanDepot files Form 8-K Item 8.01 confirming unauthorized third-party access and ransomware encryption.
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [SEC EDGAR 8-K Item 8.01 (Adsh 0001831631-24-000004)](https://www.sec.gov/Archives/edgar/data/1831631/000183163124000004/0001831631-24-000004-index.htm)
 
-### 2024-01-22 18:00 UTC
-- **Event:** Form 8-K/A amendment confirms sensitive personal data of approximately 16.6 million individuals was exfiltrated.
-- **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [SEC EDGAR 8-K/A Item 8.01 (Adsh 0001831631-24-000011)](https://www.sec.gov/Archives/edgar/data/1831631/000183163124000011/0001831631-24-000011-index.htm)
+### 2024-01-08 15:00 UTC
+- **Event:** LoanDepot detects unauthorized cyber incident that encrypted company systems and took loan servicing portals offline.
+- **Verification:** CONFIRMED BY TARGET
+- **Source:** [LoanDepot Cybersecurity Response Bulletin](https://www.loandepot.com/)

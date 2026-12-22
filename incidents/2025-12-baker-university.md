@@ -29,30 +29,22 @@ compromised_data:
   - Authentication Credentials
 ---
 
-## Incident Overview
-
-Baker University, within its operating sector, has been subject to a cybersecurity incident. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+## Summary
 
 State of California Department of Justice data breach disclosure notice filed by Baker University.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-The specific volume of affected customer or organizational records remains under active forensic investigation. Primary affected online infrastructure and perimeter domains include `bakeruniversity.com`.
-
-Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
-
-## Statutory Disclosures & Compliance
-
-- **California Department of Justice Filing:** SB-24 Data Breach Notice (2025-12-19) - [Filing Link](https://oag.ca.gov/ecrime/databreach/reports/sb24-616031)
+- **California Department of Justice:** [SB-24 Data Breach Notice (sb24-616031)](https://oag.ca.gov/ecrime/databreach/reports/sb24-616031) (2025-12-19)
 
 ## Timeline
-
-### 2025-12-19 17:00 UTC
-- **Event:** California Attorney General Data Breach Notice (SB-24)
-- **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [California Attorney General Data Breach Notice (SB-24)](https://oag.ca.gov/ecrime/databreach/reports/sb24-616031)
 
 ### 2026-12-09 20:32 UTC
 - **Event:** Press Coverage: Kansas attorney general settles data breach lawsuit with Baker University for $50,000
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [DataBreaches.net Report](https://databreaches.net/2026/12/09/kansas-attorney-general-settles-data-breach-lawsuit-with-baker-university-for-50000/)
+
+### 2025-12-19 17:00 UTC
+- **Event:** California Attorney General Data Breach Notice (SB-24)
+- **Verification:** CONFIRMED BY REGULATOR
+- **Source:** [California Attorney General Data Breach Notice (SB-24)](https://oag.ca.gov/ecrime/databreach/reports/sb24-616031)

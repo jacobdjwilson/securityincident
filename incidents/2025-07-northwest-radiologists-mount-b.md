@@ -29,21 +29,13 @@ compromised_data:
   - Authentication Credentials
 ---
 
-## Incident Overview
-
-Northwest Radiologists, /Mount Baker Imaging, within its operating sector, has been subject to a cybersecurity incident. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+## Summary
 
 Washington State Attorney General formal data breach disclosure notice filed by Northwest Radiologists, /Mount Baker Imaging affecting 348,118 residents.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-Current disclosures quantify the affected population at approximately 348,118 records/individuals. Primary affected online infrastructure and perimeter domains include `northwestradiologistsmountb.com`.
-
-Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
-
-## Statutory Disclosures & Compliance
-
-- **Washington Attorney General Filing:** RCW 19.255 Data Breach Notice (2025-07-10) - [Filing Link](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA33959.pdf)
+- **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA33959)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA33959.pdf) (2025-07-10)
 
 ## Timeline
 

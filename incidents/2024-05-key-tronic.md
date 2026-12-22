@@ -37,21 +37,15 @@ regulatory_filings:
 incident_type: Material Cybersecurity Incident
 ---
 
-## Incident Overview
-
-Key Tronic, within its operating sector, has been subject to a cybersecurity incident disclosed to federal securities regulators. Ground-truth telemetry indicates the event prompted statutory disclosure under SEC cybersecurity reporting mandates.
+## Summary
 
 Official SEC Form 8-K Item 1.05 disclosure filed by Key Tronic regarding a material cybersecurity incident.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-The specific volume of affected customer, employee, or organizational records remains under active technical audit or disclosed in primary filings. Primary online perimeter and corporate domains include `keytronic.com`.
-
-Specific classes of compromised records, infrastructure, or operational systems are detailed in the official statutory filings below.
-
-## Statutory Disclosures & Compliance
-
-- **SEC Filing:** Form 8-K Item 1.05 (0000719733-24-000015) - [Filing Link](https://www.sec.gov/Archives/edgar/data/719733/000071973324000015/0000719733-24-000015-index.htm)
+- **SEC:** [Form 8-K Item 1.05](https://www.sec.gov/Archives/edgar/data/719733/000071973324000015/0000719733-24-000015-index.htm) (2024-05-10)
+- **SEC:** [Form 8-K Item 1.05](https://www.sec.gov/Archives/edgar/data/719733/000071973324000035/0000719733-24-000035-index.htm) (2024-06-14)
+- **SEC:** [Form 8-K Item 1.05](https://www.sec.gov/Archives/edgar/data/719733/000071973324000047/0000719733-24-000047-index.htm) (2024-08-06)
 
 ## Timeline
 
@@ -59,13 +53,3 @@ Specific classes of compromised records, infrastructure, or operational systems 
 - **Event:** SEC Form 8-K Item 1.05 Disclosure
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [SEC EDGAR 8-K Filing (0000719733-24-000015)](https://www.sec.gov/Archives/edgar/data/719733/000071973324000015/0000719733-24-000015-index.htm)
-
-### 2024-06-14 16:00 UTC
-- **Event:** SEC Form 8-K Item 1.05 Disclosure
-- **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [SEC EDGAR 8-K Filing (0000719733-24-000035)](https://www.sec.gov/Archives/edgar/data/719733/000071973324000035/0000719733-24-000035-index.htm)
-
-### 2024-08-06 16:00 UTC
-- **Event:** SEC Form 8-K Item 1.05 Disclosure
-- **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [SEC EDGAR 8-K Filing (0000719733-24-000047)](https://www.sec.gov/Archives/edgar/data/719733/000071973324000047/0000719733-24-000047-index.htm)

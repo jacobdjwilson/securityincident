@@ -38,21 +38,14 @@ compromised_data:
   - Authentication Credentials
 ---
 
-## Incident Overview
-
-Motility Software Solutions, within its operating sector, has been subject to a cybersecurity incident. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+## Summary
 
 Washington State Attorney General formal data breach disclosure notice filed by Motility Software Solutions affecting 8,349 residents.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-Current disclosures quantify the affected population at approximately 8,349 records/individuals. Primary affected online infrastructure and perimeter domains include `motilitysoftwaresolutions.com`.
-
-Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
-
-## Statutory Disclosures & Compliance
-
-- **Washington Attorney General Filing:** RCW 19.255 Data Breach Notice (2025-09-30) - [Filing Link](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA34789.pdf)
+- **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA34789)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA34789.pdf) (2025-09-30)
+- **California Department of Justice:** [SB-24 Data Breach Notice (sb24-610795)](https://oag.ca.gov/ecrime/databreach/reports/sb24-610795) (2025-09-29)
 
 ## Timeline
 

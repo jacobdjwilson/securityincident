@@ -25,21 +25,13 @@ compromised_data:
   - Authentication Credentials
 ---
 
-## Incident Overview
-
-Elmet Group, within its operating sector, has been subject to a cybersecurity incident. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+## Summary
 
 Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by Elmet Group acknowledging an ongoing investigation or operational disruption.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-The specific volume of affected customer or organizational records remains under active forensic investigation. Primary affected online infrastructure and perimeter domains include `elmetgroup.com`.
-
-Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
-
-## Statutory Disclosures & Compliance
-
-- **SEC Filing:** Form 8-K Item 8.01 (0001213900-26-123746) - [Filing Link](https://www.sec.gov/Archives/edgar/data/2101698/000121390026123746/0001213900-26-123746-index.htm)
+- **SEC:** [Form 8-K Item 8.01](https://www.sec.gov/Archives/edgar/data/2101698/000121390026123746/0001213900-26-123746-index.htm) (2026-11-24)
 
 ## Timeline
 

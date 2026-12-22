@@ -115,22 +115,13 @@ regulatory_filings:
 incident_type: Material Cybersecurity Incident
 ---
 
-
-## Incident Overview
-
-B. Riley Financial, within its operating sector, has been subject to a cybersecurity incident disclosed to federal securities regulators. Ground-truth telemetry indicates the event prompted statutory disclosure under SEC cybersecurity reporting mandates.
+## Summary
 
 Official SEC Form 8-K Item 1.05 disclosure filed by B. Riley Financial regarding a material cybersecurity incident.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-The specific volume of affected customer, employee, or organizational records remains under active technical audit or disclosed in primary filings. Primary online perimeter and corporate domains include `brileyfinancial.com`.
-
-Specific classes of compromised records, infrastructure, or operational systems are detailed in the official statutory filings below.
-
-## Statutory Disclosures & Compliance
-
-- **SEC Filing:** Form 8-K Item 1.05 (0001213900-24-031252) - [Filing Link](https://www.sec.gov/Archives/edgar/data/1464790/000121390024031252/0001213900-24-031252-index.htm)
+- **SEC:** [Form 8-K Item 1.05](https://www.sec.gov/Archives/edgar/data/1464790/000121390024031252/0001213900-24-031252-index.htm) (2024-04-08)
 
 ## Timeline
 
@@ -138,4 +129,3 @@ Specific classes of compromised records, infrastructure, or operational systems 
 - **Event:** SEC Form 8-K Item 1.05 Disclosure
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [SEC EDGAR 8-K Filing (0001213900-24-031252)](https://www.sec.gov/Archives/edgar/data/1464790/000121390024031252/0001213900-24-031252-index.htm)
-

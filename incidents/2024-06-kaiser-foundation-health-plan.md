@@ -28,21 +28,13 @@ compromised_data:
   - Authentication Credentials
 ---
 
-## Incident Overview
-
-Kaiser Foundation Health Plan, within its operating sector, has been subject to a cybersecurity incident. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+## Summary
 
 Washington State Attorney General formal data breach disclosure notice filed by Kaiser Foundation Health Plan affecting 17,530 residents.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-Current disclosures quantify the affected population at approximately 17,530 records/individuals. Primary affected online infrastructure and perimeter domains include `kaiserfoundationhealthplan.com`.
-
-Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
-
-## Statutory Disclosures & Compliance
-
-- **Washington Attorney General Filing:** RCW 19.255 Data Breach Notice (2024-06-03) - [Filing Link](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA29371.pdf)
+- **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA29371)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA29371.pdf) (2024-06-03)
 
 ## Timeline
 

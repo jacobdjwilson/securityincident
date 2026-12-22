@@ -3,7 +3,7 @@ id: 2026-02-new-american-funding
 target: New American Funding
 domain: newamericanfunding.com
 status: CONFIRMED
-first_seen: 2025-07-11
+first_seen: 2026-02-27
 last_updated: 2026-02-27
 threat_actor: null
 summary: Washington State Attorney General formal data breach disclosure notice
@@ -38,40 +38,23 @@ compromised_data:
   - Authentication Credentials
 ---
 
-## Incident Overview
-
-New American Funding, within its operating sector, has been subject to a cybersecurity incident. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+## Summary
 
 Washington State Attorney General formal data breach disclosure notice filed by New American Funding affecting 699 residents.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-Current disclosures quantify the affected population at approximately 699 records/individuals. Primary affected online infrastructure and perimeter domains include `newamericanfunding.com`.
-
-Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
-
-## Statutory Disclosures & Compliance
-
-- **Washington Attorney General Filing:** RCW 19.255 Data Breach Notice (2026-02-27) - [Filing Link](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA36850.pdf)
+- **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA36850)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA36850.pdf) (2026-02-27)
+- **California Department of Justice:** [SB-24 Data Breach Notice (sb24-619492)](https://oag.ca.gov/ecrime/databreach/reports/sb24-619492) (2026-02-27)
 
 ## Timeline
-
-### 2026-02-27 16:30 UTC
-- **Event:** Washington State Attorney General Breach Notice (RCW 19.255)
-- **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [Washington State Attorney General Breach Notice (RCW 19.255)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA36850.pdf)
-
-### 2025-07-11 16:30 UTC
-- **Event:** Washington State Attorney General Breach Notice (RCW 19.255)
-- **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [Washington State Attorney General Breach Notice (RCW 19.255)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA33970.pdf)
 
 ### 2026-02-27 17:00 UTC
 - **Event:** California Attorney General Data Breach Notice (SB-24)
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [California Attorney General Data Breach Notice (SB-24)](https://oag.ca.gov/ecrime/databreach/reports/sb24-619492)
 
-### 2025-07-11 17:00 UTC
-- **Event:** California Attorney General Data Breach Notice (SB-24)
+### 2026-02-27 16:30 UTC
+- **Event:** Washington State Attorney General Breach Notice (RCW 19.255)
 - **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [California Attorney General Data Breach Notice (SB-24)](https://oag.ca.gov/ecrime/databreach/reports/sb24-605294)
+- **Source:** [Washington State Attorney General Breach Notice (RCW 19.255)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA36850.pdf)

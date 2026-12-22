@@ -4,7 +4,7 @@ target: Boston Scientific
 domain: bostonscientific.com
 status: CONFIRMED
 first_seen: 2026-08-27
-last_updated: 2026-12-07
+last_updated: 2026-12-01
 threat_actor: Unknown / Unattributed
 summary: Medical manufacturer Boston Scientific Corporation filed Form 8-K Item
   1.05 formalizing disclosure of an unauthorized intrusion into corporate IT
@@ -279,49 +279,27 @@ regulatory_filings:
       statements contained in this press release.
 ---
 
-## Incident Overview
+## Summary
 
-The **Boston Scientific** cybersecurity event represents a confirmed **Unauthorized Network Intrusion** within the **Healthcare** sector, attributed to the **Unknown / Unattributed** cyber threat collective. Discovered through technical indicators and regulatory breach filings, the event resulted in unauthorized access to sensitive internal IT environments, impacting approximately **48,000 individuals and records**.
+Medical manufacturer Boston Scientific Corporation filed Form 8-K Item 1.05 formalizing disclosure of an unauthorized intrusion into corporate IT environments.
 
-Initial forensics indicate that threat actors successfully circumvented boundary defenses, leading to anomalous data staging and unauthorized exfiltration of sensitive assets. Following discovery, incident response teams initiated containment procedures, isolated affected nodes, and engaged external digital forensics specialists.
+## Regulatory Filings
 
-## Compromised Assets & Data Scope
-
-Forensic telemetry and statutory disclosure filings confirm exposure of the following sensitive asset categories:
-- **Primary Data Classes:** Protected Health Information (PHI), Medical Device Diagnostic Logs, Employee Personnel Records.
-- **Infrastructure Impact:** Core operational servers and cloud databases subjected to unauthorized query and exfiltration.
-- **Risk Assessment:** Compromised credentials and identity data carry heightened risk of secondary spearphishing, fraudulent identity claims, and unauthorized account access.
-
-## Statutory Disclosures & Compliance
-
-In adherence to statutory breach notification mandates, official filings have been registered with federal and state regulatory authorities to inform affected stakeholders and oversight bodies. Regulatory authorities continue to monitor post-incident technical remediation and audit controls.
+- **U.S. Securities and Exchange Commission (SEC):** [Form 8-K Item 1.05 (Material Cybersecurity Incidents)](https://www.sec.gov/Archives/edgar/data/885725/000088572526000059/0000885725-26-000059-index.htm) (2026-09-18)
+- **California Department of Justice:** [SB-24 Data Breach Notice (sb24-633449)](https://oag.ca.gov/ecrime/databreach/reports/sb24-633449) (2026-11-25)
+- **SEC:** [Form 8-K Item 8.01](https://www.sec.gov/Archives/edgar/data/885725/000088572526000079/0000885725-26-000079-index.htm) (2026-12-01)
 
 ## Timeline
 
-### 2026-09-08 17:00 UTC
-- **Event:** SEC Form 8-K Item 1.05 Filing: Boston Scientific formalizes disclosure of unauthorized access detected in August 2026.
+### 2026-12-01 16:00 UTC
+- **Event:** SEC Form 8-K Item 8.01 Disclosure
 - **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [SEC EDGAR 8-K Item 1.05 (Adsh 0000885725-26-000059)](https://www.sec.gov/Archives/edgar/data/885725/000088572526000059/0000885725-26-000059-index.htm)
+- **Source:** [SEC EDGAR 8-K Item 8.01 Filing (0000885725-26-000079)](https://www.sec.gov/Archives/edgar/data/885725/000088572526000079/0000885725-26-000079-index.htm)
 
-### 2026-08-27 10:00 UTC
-- **Event:** Press Coverage: Boston Scientific Reveals Global Disruption After Cyber Incident
+### 2026-11-30 12:00 UTC
+- **Event:** Press Coverage: Boston Scientific hit by vishing attack impacting 177,789 people
 - **Verification:** INDEPENDENT VERIFICATION
-- **Source:** [Infosecurity Magazine Report](https://www.infosecurity-magazine.com/news/boston-scientific-global/)
-
-### 2026-11-25 17:00 UTC
-- **Event:** California Attorney General Data Breach Notice (SB-24)
-- **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [California Attorney General Data Breach Notice (SB-24)](https://oag.ca.gov/ecrime/databreach/reports/sb24-633449)
-
-### 2026-11-27 18:57 UTC
-- **Event:** Press Coverage: New Boston Scientific data breach exposes personal, medical info
-- **Verification:** INDEPENDENT VERIFICATION
-- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/)
-
-### 2026-11-28 13:17 UTC
-- **Event:** Press Coverage: Boston Scientific Data Breach – Hackers Steal Personal Information via Voice Phishing Attack
-- **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [DataBreaches.net Report](https://databreaches.net/2026/11/28/boston-scientific-data-breach-hackers-steal-personal-information-via-voice-phishing-attack/)
+- **Source:** [Help Net Security Report](https://www.helpnetsecurity.com/2026/11/30/boston-scientific-data-breach-vishing/)
 
 ### 2026-11-30 10:02 UTC
 - **Event:** Press Coverage: Boston Scientific Data Breach Exposes 177,000 People
@@ -333,17 +311,27 @@ In adherence to statutory breach notification mandates, official filings have be
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Infosecurity Magazine Report](https://www.infosecurity-magazine.com/news/boston-scientific-customers/)
 
-### 2026-11-30 12:00 UTC
-- **Event:** Press Coverage: Boston Scientific hit by vishing attack impacting 177,789 people
+### 2026-11-28 13:17 UTC
+- **Event:** Press Coverage: Boston Scientific Data Breach – Hackers Steal Personal Information via Voice Phishing Attack
+- **Verification:** CONFIRMED BY REGULATOR
+- **Source:** [DataBreaches.net Report](https://databreaches.net/2026/11/28/boston-scientific-data-breach-hackers-steal-personal-information-via-voice-phishing-attack/)
+
+### 2026-11-27 18:57 UTC
+- **Event:** Press Coverage: New Boston Scientific data breach exposes personal, medical info
 - **Verification:** INDEPENDENT VERIFICATION
-- **Source:** [Help Net Security Report](https://www.helpnetsecurity.com/2026/11/30/boston-scientific-data-breach-vishing/)
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/)
 
-### 2026-12-01 16:00 UTC
-- **Event:** SEC Form 8-K Item 8.01 Disclosure
+### 2026-11-25 17:00 UTC
+- **Event:** California Attorney General Data Breach Notice (SB-24)
 - **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [SEC EDGAR 8-K Item 8.01 Filing (0000885725-26-000079)](https://www.sec.gov/Archives/edgar/data/885725/000088572526000079/0000885725-26-000079-index.htm)
+- **Source:** [California Attorney General Data Breach Notice (SB-24)](https://oag.ca.gov/ecrime/databreach/reports/sb24-633449)
 
-### 2026-12-07 16:00 UTC
-- **Event:** SEC Form 8-K Item 8.01 Disclosure
+### 2026-09-08 17:00 UTC
+- **Event:** SEC Form 8-K Item 1.05 Filing: Boston Scientific formalizes disclosure of unauthorized access detected in August 2026.
 - **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [SEC EDGAR 8-K Item 8.01 Filing (0000885725-26-000081)](https://www.sec.gov/Archives/edgar/data/885725/000088572526000081/0000885725-26-000081-index.htm)
+- **Source:** [SEC EDGAR 8-K Item 1.05 (Adsh 0000885725-26-000059)](https://www.sec.gov/Archives/edgar/data/885725/000088572526000059/0000885725-26-000059-index.htm)
+
+### 2026-08-27 10:00 UTC
+- **Event:** Press Coverage: Boston Scientific Reveals Global Disruption After Cyber Incident
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Infosecurity Magazine Report](https://www.infosecurity-magazine.com/news/boston-scientific-global/)

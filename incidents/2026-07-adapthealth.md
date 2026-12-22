@@ -105,47 +105,31 @@ regulatory_filings:
       pursuant to RCW 19.255.010, disclosing unauthorized system access
       impacting residents.
     accession_number: BreachA42340
-  - regulator: California Department of Justice
-    form: SB-24 Data Breach Notice (sb24-628241)
-    url: https://oag.ca.gov/ecrime/databreach/reports/sb24-628241
-    filing_date: 2026-08-14
-    description: Official statutory data breach notification submitted by
-      AdaptHealth to the California Department of Justice under California Civil
-      Code § 1798.82 (SB-24), disclosing unauthorized access to personal
-      identifiable information of California residents.
-    accession_number: sb24-628241
 ---
 
-## Incident Overview
+## Summary
 
-The **AdaptHealth** cybersecurity event represents a confirmed **Network Intrusion & Data Exfiltration** within the **Healthcare** sector, attributed to the **Unknown / Unattributed** cyber threat collective. Discovered through technical indicators and regulatory breach filings, the event resulted in unauthorized access to sensitive internal IT environments, with the exact population scope undergoing regulatory audit.
+Healthcare solutions provider AdaptHealth Corp disclosed an external threat actor gained unauthorized access to internal systems and exfiltrated company data.
 
-Initial forensics indicate that threat actors successfully circumvented boundary defenses, leading to anomalous data staging and unauthorized exfiltration of sensitive assets. Following discovery, incident response teams initiated containment procedures, isolated affected nodes, and engaged external digital forensics specialists.
+## Regulatory Filings
 
-## Compromised Assets & Data Scope
-
-Forensic telemetry and statutory disclosure filings confirm exposure of the following sensitive asset categories:
-- **Primary Data Classes:** Social Security Numbers (SSNs), Protected Health Information (PHI), Clinical & Diagnostic Records.
-- **Infrastructure Impact:** Core operational servers and cloud databases subjected to unauthorized query and exfiltration.
-- **Risk Assessment:** Compromised credentials and identity data carry heightened risk of secondary spearphishing, fraudulent identity claims, and unauthorized account access.
-
-## Statutory Disclosures & Compliance
-
-In adherence to statutory breach notification mandates, official filings have been registered with federal and state regulatory authorities to inform affected stakeholders and oversight bodies. Regulatory authorities continue to monitor post-incident technical remediation and audit controls.
+- **U.S. Securities and Exchange Commission (SEC):** [Form 8-K Item 1.05 (Material Cybersecurity Incidents)](https://www.sec.gov/Archives/edgar/data/1725255/000110465926080297/0001104659-26-080297-index.htm) (2026-07-28)
+- **State of California Department of Justice:** [SB-24 Data Breach Notice (sb24-628241)](https://oag.ca.gov/ecrime/databreach/reports/sb24-628241)
+- **Washington State Office of the Attorney General:** [RCW 19.255 Data Breach Notice (BreachA42340)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA42340.pdf)
 
 ## Timeline
 
-### 2026-07-02 18:00 UTC
-- **Event:** SEC Form 8-K Item 1.05 Filing: AdaptHealth confirms threat actor breached company systems and exfiltrated files.
+### 2026-08-14 17:00 UTC
+- **Event:** California Attorney General Data Breach Notice (SB-24)
 - **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [SEC EDGAR 8-K Item 1.05 (Adsh 0001104659-26-080297)](https://www.sec.gov/Archives/edgar/data/1725255/000110465926080297/0001104659-26-080297-index.htm)
+- **Source:** [California Attorney General Data Breach Notice (SB-24)](https://oag.ca.gov/ecrime/databreach/reports/sb24-628241)
 
 ### 2026-08-14 16:30 UTC
 - **Event:** Washington State Attorney General Breach Notice (RCW 19.255)
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [Washington State Attorney General Breach Notice (RCW 19.255)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA42340.pdf)
 
-### 2026-08-14 17:00 UTC
-- **Event:** California Attorney General Data Breach Notice (SB-24)
+### 2026-07-02 18:00 UTC
+- **Event:** SEC Form 8-K Item 1.05 Filing: AdaptHealth confirms threat actor breached company systems and exfiltrated files.
 - **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [California Attorney General Data Breach Notice (SB-24)](https://oag.ca.gov/ecrime/databreach/reports/sb24-628241)
+- **Source:** [SEC EDGAR 8-K Item 1.05 (Adsh 0001104659-26-080297)](https://www.sec.gov/Archives/edgar/data/1725255/000110465926080297/0001104659-26-080297-index.htm)

@@ -204,30 +204,23 @@ tags:
   - washington
 ---
 
-## Incident Overview
+## Summary
 
 First American Financial filed the very first SEC Form 8-K Item 1.05 disclosure under the SEC mandate following an unauthorized network intrusion that disabled title portals.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-- **Primary Data Classes:** Title Insurance Records, Escrow Documents, Customer Identifiers.
-- **Disclosed Affected Population:** Approximately 44,000 individuals or records.
-
-## Statutory Disclosures & Compliance
-
-- Statutory filing submitted to SEC (Form 8-K (Item 1.05)) under accession 0000950170-23-072513.
+- **SEC:** [Form 8-K Item 1.05](https://www.sec.gov/Archives/edgar/data/1472787/000095017023073848/0000950170-23-073848-index.htm) (2023-12-29)
+- **SEC:** [Form 8-K Item 1.05](https://www.sec.gov/Archives/edgar/data/1472787/000095017023072513/0000950170-23-072513-index.htm) (2023-12-22)
+- **SEC:** [Form 8-K Item 1.05](https://www.sec.gov/Archives/edgar/data/1472787/000095017024004247/0000950170-24-004247-index.htm) (2024-01-12)
+- **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA29465)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA29465.pdf) (2024-06-10)
 
 ## Timeline
 
-### 2023-12-20 18:00 UTC
-- **Event:** First American detects unauthorized cybersecurity activity and isolates systems, taking email, title production, and web portals offline.
-- **Verification:** CONFIRMED BY TARGET
-- **Source:** [First American Cybersecurity Advisory](https://www.firstam.com/update)
-
-### 2023-12-22 17:15 UTC
-- **Event:** First American files SEC Form 8-K Item 1.05—marking the landmark first-ever disclosure under the SEC's material cybersecurity disclosure mandate.
+### 2024-06-10 16:30 UTC
+- **Event:** Washington State Attorney General Breach Notice (RCW 19.255)
 - **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [SEC EDGAR 8-K Item 1.05 (Adsh 0000950170-23-072513)](https://www.sec.gov/Archives/edgar/data/1472787/000095017023072513/0000950170-23-072513-index.htm)
+- **Source:** [Washington State Attorney General Breach Notice (RCW 19.255)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA29465.pdf)
 
 ### 2024-01-12 16:45 UTC
 - **Event:** Form 8-K Item 1.05 amendment confirms core title and escrow transaction systems are restored and operational.
@@ -239,17 +232,12 @@ First American Financial filed the very first SEC Form 8-K Item 1.05 disclosure 
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [SEC EDGAR 8-K Filing (0000950170-23-073848)](https://www.sec.gov/Archives/edgar/data/1472787/000095017023073848/0000950170-23-073848-index.htm)
 
-### 2023-12-22 16:00 UTC
-- **Event:** SEC Form 8-K Item 1.05 Disclosure
+### 2023-12-22 17:15 UTC
+- **Event:** First American files SEC Form 8-K Item 1.05—marking the landmark first-ever disclosure under the SEC's material cybersecurity disclosure mandate.
 - **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [SEC EDGAR 8-K Filing (0000950170-23-072513)](https://www.sec.gov/Archives/edgar/data/1472787/000095017023072513/0000950170-23-072513-index.htm)
+- **Source:** [SEC EDGAR 8-K Item 1.05 (Adsh 0000950170-23-072513)](https://www.sec.gov/Archives/edgar/data/1472787/000095017023072513/0000950170-23-072513-index.htm)
 
-### 2024-01-12 16:00 UTC
-- **Event:** SEC Form 8-K Item 1.05 Disclosure
-- **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [SEC EDGAR 8-K Filing (0000950170-24-004247)](https://www.sec.gov/Archives/edgar/data/1472787/000095017024004247/0000950170-24-004247-index.htm)
-
-### 2024-06-10 16:30 UTC
-- **Event:** Washington State Attorney General Breach Notice (RCW 19.255)
-- **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [Washington State Attorney General Breach Notice (RCW 19.255)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA29465.pdf)
+### 2023-12-20 18:00 UTC
+- **Event:** First American detects unauthorized cybersecurity activity and isolates systems, taking email, title production, and web portals offline.
+- **Verification:** CONFIRMED BY TARGET
+- **Source:** [First American Cybersecurity Advisory](https://www.firstam.com/update)

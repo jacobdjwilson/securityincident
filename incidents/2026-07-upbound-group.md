@@ -75,29 +75,17 @@ regulatory_filings:
       residents.
 ---
 
-## Incident Overview
+## Summary
 
-The **Upbound Group** cybersecurity event represents a confirmed **Network Intrusion & Data Exfiltration** within the **Retail & Consumer Goods** sector, attributed to the **Unknown / Unattributed** cyber threat collective. Discovered through technical indicators and regulatory breach filings, the event resulted in unauthorized access to sensitive internal IT environments, with the exact population scope undergoing regulatory audit.
+Upbound Group disclosed unauthorized acquisition of customer records and internal documents subsequently leveraged in fraudulent attempts.
 
-Initial forensics indicate that threat actors successfully circumvented boundary defenses, leading to anomalous data staging and unauthorized exfiltration of sensitive assets. Following discovery, incident response teams initiated containment procedures, isolated affected nodes, and engaged external digital forensics specialists.
+## Regulatory Filings
 
-## Compromised Assets & Data Scope
-
-Forensic telemetry and statutory disclosure filings confirm exposure of the following sensitive asset categories:
-- **Primary Data Classes:** Payment Card Details, Billing & Shipping Addresses.
-- **Infrastructure Impact:** Core operational servers and cloud databases subjected to unauthorized query and exfiltration.
-- **Risk Assessment:** Compromised credentials and identity data carry heightened risk of secondary spearphishing, fraudulent identity claims, and unauthorized account access.
-
-## Statutory Disclosures & Compliance
-
-In adherence to statutory breach notification mandates, official filings have been registered with federal and state regulatory authorities to inform affected stakeholders and oversight bodies. Regulatory authorities continue to monitor post-incident technical remediation and audit controls.
+- **U.S. Securities and Exchange Commission (SEC):** [Form 8-K Item 1.05 (Material Cybersecurity Incidents)](https://www.sec.gov/Archives/edgar/data/933036/000119312526310605/0001193125-26-310605-index.htm) (2026-07-21)
+- **State of California Department of Justice:** [SB-24 Data Breach Notice (sb24-630390)](https://oag.ca.gov/ecrime/databreach/reports/sb24-630390)
+- **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA43022)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43022.pdf) (2026-09-26)
 
 ## Timeline
-
-### 2026-07-22 17:00 UTC
-- **Event:** SEC Form 8-K Item 8.01 Disclosure: Upbound Group reveals unauthorized acquisition of non-sensitive customer records and corporate documents.
-- **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [SEC EDGAR 8-K Item 8.01 (Adsh 0001193125-26-310605)](https://www.sec.gov/Archives/edgar/data/933036/000119312526310605/0001193125-26-310605-index.htm)
 
 ### 2026-09-27 17:00 UTC
 - **Event:** California Attorney General Data Breach Disclosure Notice
@@ -108,3 +96,8 @@ In adherence to statutory breach notification mandates, official filings have be
 - **Event:** Washington State Attorney General Breach Notice (RCW 19.255)
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [Washington State Attorney General Breach Notice (RCW 19.255)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43022.pdf)
+
+### 2026-07-22 17:00 UTC
+- **Event:** SEC Form 8-K Item 8.01 Disclosure: Upbound Group reveals unauthorized acquisition of non-sensitive customer records and corporate documents.
+- **Verification:** CONFIRMED BY REGULATOR
+- **Source:** [SEC EDGAR 8-K Item 8.01 (Adsh 0001193125-26-310605)](https://www.sec.gov/Archives/edgar/data/933036/000119312526310605/0001193125-26-310605-index.htm)

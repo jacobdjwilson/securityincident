@@ -239,7 +239,7 @@ def process_unsummarized_incidents() -> int:
         # Check if incident needs deep extraction, summarization, or impact scope
         needs_summary = "summary: ''" in frontmatter_raw or 'summary: ""' in frontmatter_raw or ("summary: >-" in frontmatter_raw and "..." in frontmatter_raw)
         needs_records = "affected_records: null" in frontmatter_raw
-        needs_deep = ("## Incident Overview" not in body) or ("CVE-" in f"{frontmatter_raw} {body}" and "cve_ids:" not in frontmatter_raw)
+        needs_deep = ("## Summary" not in body)
 
         if not (needs_summary or needs_records or needs_deep):
             continue
@@ -329,13 +329,11 @@ def process_unsummarized_incidents() -> int:
                     )
                     file_modified = True
 
-                if overview and "## Incident Overview" not in body:
+                if overview and "## Summary" not in body:
                     timeline_idx = body.find("## Timeline")
                     timeline_part = body[timeline_idx:] if timeline_idx != -1 else f"## Timeline\n\n{body.strip()}"
                     body = (
-                        f"\n\n## Incident Overview\n\n{overview.strip()}\n\n"
-                        f"## Compromised Assets & Data Scope\n\n{assets_scope.strip() if assets_scope else 'Scope under active forensic review.'}\n\n"
-                        f"## Authoritative Directives & Vendor Disclosures\n\n- {directives.strip()}\n\n"
+                        f"\n\n## Summary\n\n{overview.strip()}\n\n"
                         f"{timeline_part.strip()}\n"
                     )
                     file_modified = True

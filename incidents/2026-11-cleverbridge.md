@@ -32,28 +32,25 @@ regulatory_filings:
       identifiable information of California residents.
 ---
 
-## Incident Overview
-
-Cleverbridge, within its operating sector, has been subject to a cybersecurity incident. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+## Summary
 
 E-commerce platform Cleverbridge is warning that hackers breached its systems and stole customers' payment card information, including credit card numbers and CVV security codes. [...]
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-The specific volume of affected customer or organizational records remains under active forensic investigation. Primary affected online infrastructure and perimeter domains include `cleverbridge.com`.
-
-Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
-
-## Authoritative Directives & Vendor Disclosures
-
-- **Continuous Telemetry Monitoring:** Formal statutory regulatory filings (SEC Form 8-K, State AG portals) and sovereign agency advisories (CISA, NCSC) are continuously monitored via automated ingestion pipeline.
+- **California Department of Justice:** [SB-24 Data Breach Notice (sb24-634150)](https://oag.ca.gov/ecrime/databreach/reports/sb24-634150) (2026-12-10)
 
 ## Timeline
 
-### 2026-11-22 15:43 UTC
-- **Event:** Cleverbridge warns hackers stole credit card numbers, CVVs in data breach
+### 2026-12-10 17:00 UTC
+- **Event:** California Attorney General Data Breach Notice (SB-24)
+- **Verification:** CONFIRMED BY REGULATOR
+- **Source:** [California Attorney General Data Breach Notice (SB-24)](https://oag.ca.gov/ecrime/databreach/reports/sb24-634150)
+
+### 2026-11-23 13:00 UTC
+- **Event:** Press Coverage: Cleverbridge alerts customers that hackers stole their credit card and CVV numbers
 - **Verification:** INDEPENDENT VERIFICATION
-- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach/)
+- **Source:** [Help Net Security Report](https://www.helpnetsecurity.com/2026/11/23/cleverbridge-data-breach-card-numbers-cvv/)
 
 ### 2026-11-23 11:48 UTC
 - **Event:** Press Coverage: Cleverbridge admits attackers stole customers' credit card and CVV numbers. Yep, you read that right
@@ -65,12 +62,7 @@ Specific classes of compromised records, credentials, or proprietary information
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Infosecurity Magazine Report](https://www.infosecurity-magazine.com/news/cleverbridge-payment-card-breached/)
 
-### 2026-11-23 13:00 UTC
-- **Event:** Press Coverage: Cleverbridge alerts customers that hackers stole their credit card and CVV numbers
+### 2026-11-22 15:43 UTC
+- **Event:** Cleverbridge warns hackers stole credit card numbers, CVVs in data breach
 - **Verification:** INDEPENDENT VERIFICATION
-- **Source:** [Help Net Security Report](https://www.helpnetsecurity.com/2026/11/23/cleverbridge-data-breach-card-numbers-cvv/)
-
-### 2026-12-10 17:00 UTC
-- **Event:** California Attorney General Data Breach Notice (SB-24)
-- **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [California Attorney General Data Breach Notice (SB-24)](https://oag.ca.gov/ecrime/databreach/reports/sb24-634150)
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach/)

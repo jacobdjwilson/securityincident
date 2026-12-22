@@ -7,7 +7,7 @@ first_seen: 2024-03-22
 last_updated: 2024-03-22
 threat_actor: null
 summary: Washington State Attorney General formal data breach disclosure notice
-  filed by Fox Specialties  Trading As Encompass Elements affecting 1,601
+  filed by Fox Specialties Trading As Encompass Elements affecting 1,601
   residents.
 tags:
   - regulatory
@@ -29,21 +29,13 @@ compromised_data:
   - Authentication Credentials
 ---
 
-## Incident Overview
+## Summary
 
-Fox Specialties  Trading As Encompass Elements, within its operating sector, has been subject to a cybersecurity incident. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+Washington State Attorney General formal data breach disclosure notice filed by Fox Specialties Trading As Encompass Elements affecting 1,601 residents.
 
-Washington State Attorney General formal data breach disclosure notice filed by Fox Specialties  Trading As Encompass Elements affecting 1,601 residents.
+## Regulatory Filings
 
-## Compromised Assets & Data Scope
-
-Current disclosures quantify the affected population at approximately 1,601 records/individuals. Primary affected online infrastructure and perimeter domains include `foxspecialtiestradingasenc.com`.
-
-Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
-
-## Statutory Disclosures & Compliance
-
-- **Washington Attorney General Filing:** RCW 19.255 Data Breach Notice (2024-03-22) - [Filing Link](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA28359.pdf)
+- **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA28359)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA28359.pdf) (2024-03-22)
 
 ## Timeline
 

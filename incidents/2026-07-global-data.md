@@ -28,23 +28,13 @@ regulatory_filings:
       Rises 12% to Almost $5 Million appeared first on The HIPAA Journal .
 ---
 
-## Incident Overview
-
-Global Data, operating within the Healthcare sector, has been subject to a cybersecurity incident classified as Protected Health Information (PHI) Breach. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+## Summary
 
 Healthcare data breach disclosure submitted to federal regulators by Global Data.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-The specific volume of affected customer or organizational records remains under active forensic investigation. Primary affected online infrastructure and perimeter domains include `globaldata.com`.
-
-Identified categories of compromised data and impacted assets include:
-- Protected Health Information (PHI)
-- Patient Medical Records
-
-## Statutory Disclosures & Compliance
-
-- **HHS OCR Filing:** HIPAA Breach Portal Disclosure (2026-07-29) - [Filing Link](https://www.hipaajournal.com/2026-cost-data-breach-study-ibm/)
+- **HHS OCR:** [HIPAA Breach Portal Disclosure](https://www.hipaajournal.com/2026-cost-data-breach-study-ibm/) (2026-07-29)
 
 ## Timeline
 

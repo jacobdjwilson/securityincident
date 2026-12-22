@@ -240,9 +240,21 @@ export function validateIncidentFile(filename) {
     errors.push("'tags' must be a list/array of string tags if present.");
   }
 
-  // 9. Body Timeline Validation
+  // 9. Body Timeline & v2 Quality Gate Validation
   if (!body.includes('## Timeline')) {
     errors.push("Markdown body must contain a '## Timeline' section.");
+  }
+
+  const BANNED_BOILERPLATE = [
+    'within its operating sector, has been subject to a cybersecurity incident',
+    'Ground-truth telemetry indicates the threat activity is',
+    'Specific classes of compromised records, credentials, or proprietary information continue to be audited',
+    'Continuous Telemetry Monitoring: Formal statutory regulatory filings'
+  ];
+  for (const phrase of BANNED_BOILERPLATE) {
+    if (body.includes(phrase)) {
+      errors.push(`Contains banned v1 boilerplate phrase: "${phrase}"`);
+    }
   }
 
   const sections = body.split(/###\s+/);

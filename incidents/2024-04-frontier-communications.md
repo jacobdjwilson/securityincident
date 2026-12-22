@@ -76,30 +76,22 @@ regulatory_filings:
 incident_type: Material Cybersecurity Incident
 ---
 
-## Incident Overview
-
-Frontier Communications, within its operating sector, has been subject to a cybersecurity incident disclosed to federal securities regulators. Ground-truth telemetry indicates the event prompted statutory disclosure under SEC cybersecurity reporting mandates.
+## Summary
 
 Official SEC Form 8-K Item 1.05 disclosure filed by Frontier Communications regarding a material cybersecurity incident.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-The specific volume of affected customer, employee, or organizational records remains under active technical audit or disclosed in primary filings. Primary online perimeter and corporate domains include `frontier.com`.
-
-Specific classes of compromised records, infrastructure, or operational systems are detailed in the official statutory filings below.
-
-## Statutory Disclosures & Compliance
-
-- **SEC Filing:** Form 8-K Item 1.05 (0001193125-24-100764) - [Filing Link](https://www.sec.gov/Archives/edgar/data/20520/000119312524100764/0001193125-24-100764-index.htm)
+- **SEC:** [Form 8-K Item 1.05](https://www.sec.gov/Archives/edgar/data/20520/000119312524100764/0001193125-24-100764-index.htm) (2024-04-18)
 
 ## Timeline
-
-### 2024-04-18 16:00 UTC
-- **Event:** SEC Form 8-K Item 1.05 Disclosure
-- **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [SEC EDGAR 8-K Filing (0001193125-24-100764)](https://www.sec.gov/Archives/edgar/data/20520/000119312524100764/0001193125-24-100764-index.htm)
 
 ### 2026-10-20 13:17 UTC
 - **Event:** Press Coverage: Attorney General Tong Announces $625,000 Settlement with Frontier Over Data Breach
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [DataBreaches.net Report](https://databreaches.net/2026/10/20/attorney-general-tong-announces-625000-settlement-with-frontier-over-data-breach/)
+
+### 2024-04-18 16:00 UTC
+- **Event:** SEC Form 8-K Item 1.05 Disclosure
+- **Verification:** CONFIRMED BY REGULATOR
+- **Source:** [SEC EDGAR 8-K Filing (0001193125-24-100764)](https://www.sec.gov/Archives/edgar/data/20520/000119312524100764/0001193125-24-100764-index.htm)

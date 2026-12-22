@@ -151,21 +151,14 @@ regulatory_filings:
 incident_type: Material Cybersecurity Incident
 ---
 
-## Incident Overview
-
-West Pharmaceutical Services, within its operating sector, has been subject to a cybersecurity incident disclosed to federal securities regulators. Ground-truth telemetry indicates the event prompted statutory disclosure under SEC cybersecurity reporting mandates.
+## Summary
 
 Official SEC Form 8-K Item 1.05 disclosure filed by West Pharmaceutical Services regarding a material cybersecurity incident.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-The specific volume of affected customer, employee, or organizational records remains under active technical audit or disclosed in primary filings. Primary online perimeter and corporate domains include `westpharmaceuticalservices.com`.
-
-Specific classes of compromised records, infrastructure, or operational systems are detailed in the official statutory filings below.
-
-## Statutory Disclosures & Compliance
-
-- **SEC Filing:** Form 8-K Item 1.05 (0000105770-26-000077) - [Filing Link](https://www.sec.gov/Archives/edgar/data/105770/000010577026000077/0000105770-26-000077-index.htm)
+- **SEC:** [Form 8-K Item 1.05](https://www.sec.gov/Archives/edgar/data/105770/000010577026000077/0000105770-26-000077-index.htm) (2026-05-20)
+- **SEC:** [Form 8-K Item 1.05](https://www.sec.gov/Archives/edgar/data/105770/000010577026000068/0000105770-26-000068-index.htm) (2026-05-11)
 
 ## Timeline
 
@@ -173,8 +166,3 @@ Specific classes of compromised records, infrastructure, or operational systems 
 - **Event:** SEC Form 8-K Item 1.05 Disclosure
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [SEC EDGAR 8-K Filing (0000105770-26-000077)](https://www.sec.gov/Archives/edgar/data/105770/000010577026000077/0000105770-26-000077-index.htm)
-
-### 2026-05-11 16:00 UTC
-- **Event:** SEC Form 8-K Item 1.05 Disclosure
-- **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [SEC EDGAR 8-K Filing (0000105770-26-000068)](https://www.sec.gov/Archives/edgar/data/105770/000010577026000068/0000105770-26-000068-index.htm)

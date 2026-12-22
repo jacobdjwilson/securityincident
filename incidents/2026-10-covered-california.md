@@ -29,30 +29,22 @@ compromised_data:
   - Authentication Credentials
 ---
 
-## Incident Overview
-
-Covered California, within its operating sector, has been subject to a cybersecurity incident. Ground-truth telemetry indicates the threat activity is currently unconfirmed or under forensic attribution.
+## Summary
 
 State of California Department of Justice data breach disclosure notice filed by Covered California.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-The specific volume of affected customer or organizational records remains under active forensic investigation. Primary affected online infrastructure and perimeter domains include `coveredcalifornia.com`.
-
-Specific classes of compromised records, credentials, or proprietary information continue to be audited through ongoing forensic investigation.
-
-## Statutory Disclosures & Compliance
-
-- **California Department of Justice Filing:** SB-24 Data Breach Notice (2026-10-16) - [Filing Link](https://oag.ca.gov/ecrime/databreach/reports/sb24-631490)
+- **California Department of Justice:** [SB-24 Data Breach Notice (sb24-631490)](https://oag.ca.gov/ecrime/databreach/reports/sb24-631490) (2026-10-16)
 
 ## Timeline
-
-### 2026-10-16 17:00 UTC
-- **Event:** California Attorney General Data Breach Notice (SB-24)
-- **Verification:** CONFIRMED BY REGULATOR
-- **Source:** [California Attorney General Data Breach Notice (SB-24)](https://oag.ca.gov/ecrime/databreach/reports/sb24-631490)
 
 ### 2026-10-27 18:41 UTC
 - **Event:** Press Coverage: Covered California Agent Data Exposed In Phishing Attack
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [DataBreaches.net Report](https://databreaches.net/2026/10/27/covered-california-agent-data-exposed-in-phishing-attack/)
+
+### 2026-10-16 17:00 UTC
+- **Event:** California Attorney General Data Breach Notice (SB-24)
+- **Verification:** CONFIRMED BY REGULATOR
+- **Source:** [California Attorney General Data Breach Notice (SB-24)](https://oag.ca.gov/ecrime/databreach/reports/sb24-631490)
