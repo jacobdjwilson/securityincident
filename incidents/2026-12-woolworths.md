@@ -3,7 +3,7 @@ id: 2026-12-woolworths
 target: Woolworths
 domain: woolworths.com.au
 status: DEVELOPING
-first_seen: 2026-12-08
+first_seen: 2026-12-04
 last_updated: 2026-12-23
 threat_actor: null
 summary: Australian retail giant Woolworths reported $180 million in sales
@@ -64,3 +64,8 @@ Australian retail giant Woolworths reported $180 million in sales losses after a
 - **Event:** Mainstream Media Pickup: Coles lifts earnings forecast as Woolworths cyberattack sends shoppers its way
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMirwFBVV95cUxORkZ0QUZRa1AySFJaekxCVF92d0ZzTU9PLVV3Q2dXWUx4YjhCZlltU1RCTks3WWYwaUVsc2FwOUtMa1ExcWFYTlFyVGtJZE1ZNmYxOVdhNkRSSk9Za3hsajQ3TExEVHV2VGxFdlo4Q2I0dDlIaVhGc1RSVnJWd3FDWUNpT3I4QVR3bXBRdWJhWFFNWDQ4MFlIM1VhLUVBdmtiMVRVcng4RjV6dnBESW1B?oc=5)
+
+### 2026-12-04 11:00 UTC
+- **Event:** Press Coverage: Woolworths Cyber-Attack Exposes Personal Information of 14 Million Australians
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Infosecurity Magazine Report](https://www.infosecurity-magazine.com/news/woolworths-attack-personal/)

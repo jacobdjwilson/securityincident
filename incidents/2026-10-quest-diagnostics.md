@@ -150,3 +150,8 @@ Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by Quest Di
 - **Event:** Mainstream Media Pickup: News - Quest Diagnostics data breach affects 2.45 million people - teiss
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [teiss Report](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSFJuY2t0UHRGWDQwME5SMV9vMzNBbXc1dXI2cDVkRXQwbEJ3YkcyZ2dScTI0eDhqMl9DT2VwQ2MxLUV6aUlTdks0U1lvaHNaMVBGSTlhSWxHTWpSMGdNajJ0dDJBcFg4RExWSmVnMVBVNDVEVlZ4VFdwTFc1VkxxMUVhTGxQaXlTVVFNdm1XckhXem5xdjRZ?oc=5)
+
+### 2026-12-23 18:40 UTC
+- **Event:** Mainstream Media Pickup: More than 212,000 Texans affected by Quest Diagnostics data breach: What we know - KHOU
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [KHOU Report](https://news.google.com/rss/articles/CBMivwFBVV95cUxQQm1sVmhXRzl1VHp1aGVWUlR1d2JmaVd5alNaSHJlc2NaODBKWWhjcXd2Zkp6cGEzZ0x4TnZTUV8zOFNHMEhrR0U4TzJ3ZGtpU2hyV0pMbTRscU5DRjloNDI3S283VEFrSVBxTHQ4Y05pUFlhYmdEVzJ2OUNMaUdLdTBTRjBoX1pUMFJEeURRb2NGNzY5MFVtSUk5dUhWem5tRFh6QzBmNjFDM0tDQmEtZS1hOGJPbUZCem94V2ZoYw?oc=5)

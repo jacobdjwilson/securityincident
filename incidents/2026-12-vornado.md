@@ -11,6 +11,8 @@ tags:
   - general-media
   - developing
   - media-pickup
+compromised_data:
+  - Social Security Numbers (SSNs)
 ---
 
 ## Summary

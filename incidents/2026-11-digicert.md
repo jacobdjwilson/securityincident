@@ -4,7 +4,7 @@ target: DigiCert
 domain: digicert.com
 status: DEVELOPING
 first_seen: 2026-11-05
-last_updated: 2026-11-06
+last_updated: 2026-12-23
 threat_actor: null
 summary: DigiCert warns it suffered a data breach after a server migration
   mistakenly exposed an internal business system to the internet, allowing
@@ -43,3 +43,8 @@ DigiCert warns it suffered a data breach after a server migration mistakenly exp
 - **Event:** DigiCert data breach exposes customer information, identity documents
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/digicert-data-breach-exposes-customer-information-identity-documents/)
+
+### 2026-12-23 17:40 UTC
+- **Event:** DigiCert, Barnes & Noble sites compromised to steal credit cards
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/)

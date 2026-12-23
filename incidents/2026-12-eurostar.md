@@ -7,7 +7,8 @@ industry: Travel & Transportation
 first_seen: 2026-12-22
 last_updated: 2026-12-23
 threat_actor: null
-summary: Eurostar confirmed that traveler personal data was stolen following a security incident at a third-party operator.
+summary: Eurostar confirmed that traveler personal data was stolen following a
+  security incident at a third-party operator.
 tags:
   - confirmed
   - official
@@ -41,3 +42,8 @@ Eurostar confirmed that traveler personal data was stolen following a security i
 - **Event:** Mainstream Media Pickup: Eurostar data breach: Everything we know so far as rail operator confirms customer data exposed in cyber attack - IT Pro
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [IT Pro Report](https://news.google.com/rss/articles/CBMi9gFBVV95cUxONDFubmQtcl9faUtUS2h2MVY0SnRRTmQ4VHpiRzJYU2tZb3FBSUd1ZURPcGQ4OHdhSFVDR3lrd040S1dvTUE0U2ZvM1Z5VnlzUWZoUmxsRHk2UFNRQTZNUlF4TWtfWUdBYy03Y1dubFducnRMZzFTckNkcFZqRnd0OVkwWG9jRjA5WlJxcUQtaVFQNFQ1T0kxRTFBUHhfWUpRNURNeGV1ZjB1a213aUVpTEFncUgzRS16bWN0WFZVUW1tNEJJNmVUN3VZRjhpMW03RFREZXRaajBTdC1Ca0R6Vm8ydmlNeDJwcTF1bHpGZWtzOWc5Umc?oc=5)
+
+### 2026-12-22 16:36 UTC
+- **Event:** Mainstream Media Pickup: Eurostar discloses data breach following supplier app hack - SC Media UK
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [SC Media UK Report](https://news.google.com/rss/articles/CBMilgFBVV95cUxQSlBWVXhRakxaemVnd21PNlRIb2hzNURBc0dXRzNqMWtkcjZNc1dCREpOSVJYcG9QN1FXeTI4ZXVhWTZhSi1neXltNUZyWC01emxaVHRiQ3V1NlY2VlJMY1NQZFlqTk1oWjE0bUpsbmVXZG5ScHRDZTJ4U0I1Yk40R2IxdnRuR3BHS2lrelUzOGVKVkplV3c?oc=5)

@@ -4,7 +4,7 @@ target: Justice Department
 domain: justicedepartment.com
 status: ACKNOWLEDGED
 first_seen: 2026-12-17
-last_updated: 2026-12-17
+last_updated: 2026-12-18
 threat_actor: null
 summary: The U.S. Department of Justice (DOJ) is investigating a data breach
   after hackers compromised its emergency communications system in an AI-powered
@@ -14,6 +14,7 @@ tags:
   - acknowledged
   - developing
   - media-pickup
+  - investigative
 compromised_data:
   - Authentication Credentials
 ---
@@ -38,3 +39,13 @@ The U.S. Department of Justice (DOJ) is investigating a data breach after hacker
 - **Event:** US Justice Department confirms cyberattack amid AI hacking wave
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/)
+
+### 2026-12-18 04:11 UTC
+- **Event:** DOJ targeted by AI attacks
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Forbes (Report)](https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/)
+
+### 2026-12-18 04:11 UTC
+- **Event:** DOJ targeted by AI attacks
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Politico (Report)](https://www.politico.com/news/2026/12/16/doj-cyberattack-legacy-system-ai-microsoft-01216051)

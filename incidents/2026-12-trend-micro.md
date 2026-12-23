@@ -13,6 +13,8 @@ tags:
   - developing
   - confirmed
   - media-pickup
+  - official
+  - acknowledged
 compromised_data:
   - Authentication Credentials
 ---
@@ -32,3 +34,8 @@ Attackers exploited NemesIIS on one of Trend Micro’s IIS servers to steal part
 - **Event:** Press Coverage: Trend Micro Confirms Hack Via NemesIIS Exploit, Customer Data Leaked
 - **Verification:** CONFIRMED BY TARGET
 - **Source:** [Infosecurity Magazine Report](https://www.infosecurity-magazine.com/news/trend-micro-hack-nemesiis/)
+
+### 2026-12-16 05:27 UTC
+- **Event:** Trend Micro discloses data breach
+- **Verification:** ACKNOWLEDGED
+- **Source:** [Trend Micro (Official Disclosure)](https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html)

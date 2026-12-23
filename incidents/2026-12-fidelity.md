@@ -11,6 +11,7 @@ tags:
   - general-media
   - developing
   - media-pickup
+  - investigative
 ---
 
 ## Summary
@@ -28,3 +29,28 @@ Fidelity data breach exposes UK customer details Computing UK
 - **Event:** Mainstream Media Pickup: Fidelity data breach exposes personal details of UK Personal Investment clients - Investment Week
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Investment Week Report](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOC1TUHBwZUpLUVZVZ1d2bmhBYV8zVXUxNGJxdXBHcGVNZ01ud0RCYl9OX2JsN1ZNcHY2d0x3cVZIeFhZRW1UT3BQRjc4YkRDRlN1dmdDZVBOdjc5RjU4NDFZaWhPQkJJWWN2QTVfM1dXOUVVYkhGQzdSUG5wZ1VYaE9paEJIYm4yenlQX19qZnJXcHR0ZWVUS1RfX01vSnhmdzU2VGJjSVlJaWFrWllsaVRSTHZldnJP?oc=5)
+
+### 2026-12-23 16:30 UTC
+- **Event:** Press Coverage: Fidelity becomes latest UK investment platform to report data breach
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Record by Recorded Future Report](https://therecord.media/fidelity-uk-investment-platform-data-breach)
+
+### 2026-12-23 16:51 UTC
+- **Event:** Mainstream Media Pickup: Fidelity becomes latest UK investment platform to report data breach - The Record from Recorded Future News
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Record from Recorded Future News Report](https://news.google.com/rss/articles/CBMidkFVX3lxTE1iWFRPSzMtc2NHNnJvTF9HY2loMm1GZGp0V0hQTWVCaktsMFAwWTREMDhBdzlWUVhQYVlwRE5pcG1PLW9LZ1lWX2RGVzFsdF82cC1XemZWOXN5V3pwcFpUTnNEV2p4THlTZlVTZmRWZGxFOXpkN0E?oc=5)
+
+### 2026-12-23 15:23 UTC
+- **Event:** Mainstream Media Pickup: Fidelity becomes latest UK firm hit by data breach as customer information accessed - Yahoo Finance Australia
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Yahoo Finance Australia Report](https://news.google.com/rss/articles/CBMihwFBVV95cUxPTUZXWkVSQ2RoUTlqeWNiYTByYlVEM3NlbWRlVUJuS182Y2hIVjU0TEp6WkozSmdoNGlrc1dFanNTRFE2SmJQeEpOZjZWWXJMR2RWVjFzbk44aUNmcGRqdmlHcHBKV1FpVnZMcUtiSHZMU180T0o5dWFKUklGRzFfeXJ1bWJfcWs?oc=5)
+
+### 2026-12-23 16:22 UTC
+- **Event:** Mainstream Media Pickup: Fidelity becomes latest UK firm hit by data breach as customer warned of scam risk - The Independent
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Independent Report](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUHlta1AtMHduZHN4UlFtTVk5SnJWYlV3OG90MVJSeFptZGFxMkVTU2ZWOVJVY0duQzltdmhRa2dkaWNzMVhoRVNVTjc0N1ZuanFIUTdXWDNqQWpzR04tRWdqVk9OUXZQaGRIQ2toZTNVeXFjWmVGY0dpc3cyVFZtM2NxWTdTTzhVeGtnU191QjZ4RjliRkI0ODNnMkdENnktVnc?oc=5)
+
+### 2026-12-23 09:33 UTC
+- **Event:** Mainstream Media Pickup: Fidelity customers targeted in latest investment platform data breach - Scottish Financial News
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Scottish Financial News Report](https://news.google.com/rss/articles/CBMitwFBVV95cUxPZVI0S2ZSb0phRXE2aFpxTmhZSlBmZkdLQ05EQU9JcG9yM1I0NWxvaldacE9ITVJldzA2Znk0alZEcGRZeXI5RUY3OW15d013T2g0cUY3TG01Y1dhVHJyZHpaYWdneldQV1JwYXFKZDAxZVd1ZFJsRWtnUVExMVhPbDQ0c3RwekI1R3BzNmhhdXREdzFWd01PSV9pOUVpbkJ1MkxVTDJZX1lDUWNfQ3BpRURYUGJ1cG8?oc=5)

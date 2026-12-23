@@ -4,7 +4,7 @@ target: Cloudflare
 domain: cloudflare.com
 status: DEVELOPING
 first_seen: 2026-09-26
-last_updated: 2026-11-06
+last_updated: 2026-12-23
 threat_actor: null
 summary: The Psychedelic Stealer malware distributed via compromised Ukrainian
   websites using ClickFix-style Cloudflare verification checks is part of a
@@ -14,6 +14,7 @@ tags:
   - threat-intel
   - developing
   - media-pickup
+  - investigative
 compromised_data:
   - Authentication Credentials
 ---
@@ -48,3 +49,8 @@ The Psychedelic Stealer malware distributed via compromised Ukrainian websites u
 - **Event:** Lunex Stealer Abuses AMD Driver to Disable Security Monitoring and Steal Browser Credentials
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [The Hacker News Report](https://thehackernews.com/2026/09/lunex-stealer-abuses-amd-driver-to.html)
+
+### 2026-12-23 16:43 UTC
+- **Event:** Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [TechCrunch Security Report](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/)
