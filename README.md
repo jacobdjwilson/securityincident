@@ -49,7 +49,8 @@ Unlike opaque proprietary risk ratings, **securityincident.net** computes confid
 * **4. Temporal Dynamics & Milestone Depth (-10% to +5%):**
   * Timeline depth: &ge;3 milestones (**+3%**), &ge;5 milestones (**+5%**).
   * Uncorroborated staleness decay: Unverified dark web claims decay over time (**-3%** at 14 days, **-5%** at 30 days) to prevent unconfirmed adversary bluffs from retaining confidence.
-* **Machine-Readable Syndication:** Real-time verifiable feeds available in standard [RSS 2.0 (`dist/feed.xml`)](feed.xml) and [JSON Feed v1.1 (`dist/feed.json`)](feed.json) with full milestone timelines and Open Weights confidence metrics.
+* **Machine-Readable Syndication:** Real-time verifiable feeds available in standard [RSS 2.0 (`dist/feed.xml`)](feed.xml) and [JSON Feed v1.1 (`dist/feed.json`)](feed.json) (latest 50 incidents by `last_updated`) with full milestone timelines and Open Weights confidence metrics.
+* **Time-Decayed Trending Priority Score:** Homepage **Trending** ranking (`calculatePriorityScore()` in [`scripts/weights.js`](scripts/weights.js)) combines status weight, logarithmic impact (`affected_records`), logarithmic source corroboration, regulatory filing bonus, and a capped milestone bonus with a **14-day exponential half-life** on `last_updated`. Older incidents naturally decay so active, high-impact breaches stay on top.
 
 ---
 
@@ -70,14 +71,14 @@ Rather than merely linking to external third-party articles or serving superfici
   * **Sovereign Government Directives (`agency_advisories`):** Authoritative alerts and binding operational directives issued by sovereign cybersecurity agencies (CISA KEV Catalog & BODs, UK NCSC, FBI PIN/Flash).
   * **Official Target Vendor Bulletins (`vendor_advisories`):** Primary vendor security advisories and CVE patch disclosures (e.g. Citrix Support Bulletins, Microsoft MSRC, Cisco PSIRT).
   * **Industry Consortium Intelligence (`consortium_bulletins`):** Collaborative alerts and sector indicators from ISACs and working groups (Health-ISAC, FS-ISAC, FIRST).
-* **📑 Structured Technical Dossiers:**
-  * `## Incident Overview`: Narrative forensic briefing of the event, vector, and operational disruption.
-  * `## Compromised Assets & Data Scope`: Concrete breakdown of exposed assets, systems impacted, and threat risk.
-  * `## Statutory Disclosures & Compliance`: Itemized record of statutory filings and regulatory monitoring.
+* **📑 Clean, Fact-Only Dossiers (Zero Boilerplate):**
+  * `## Summary`: Concise, factual event summary grounded in primary sources (no template filler).
+  * `## Regulatory Filings`: Present only when statutory filings (SEC Form 8-K, State AGs, HHS OCR, UK ICO) exist, with direct filing links.
   * `## Timeline`: Chronological milestones with verification tiers and direct primary source links.
 * **📊 Production Data-Driven Telemetry Dashboard & Forensic UI:**
   * **Zero Hardcoded Metrics:** All operational counters, feed monitors, status distributions, and velocity timelines are dynamically computed at build/runtime from underlying Git dossiers and live configs.
-  * **25 Monitored Ingestion Endpoints:** Automated continuous ingestion across federal regulatory EFTS APIs, State AG portals, UK ICO, dark web monitors, technical advisories, and mainstream news wires.
+  * **Signal-First Ingestion Endpoints:** Automated continuous ingestion across SEC EDGAR, State AG portals (`>= 1,000` records for new incidents), HHS OCR, UK ICO, BankInfoSecurity, TechCrunch Security, 404 Media, breaking Google News breach queries, investigative infosec outlets, and mainstream news wires. Uncorroborated `ransomware.live` claims and pure CVE/Patch Tuesday/KEV advisories are excluded.
+  * **Event-Scoped Matching:** Headline-only entity matching with a strict blocklist and **45-day event window** prevents unrelated future news from inflating legacy dossiers.
   * **5-Tier Observable Status Streams:** Dedicated stream tabs (Trending, Emerging Claims, Developing, Confirmed Disclosures, All Incidents) with bidirectional filter synchronization.
   * **Disclosed Impact Metric:** Aggregate real-time counter of total cumulative impacted records and confirmed disclosure scopes.
   * **Forensic Filtering Controls:** Instant filtering by Sector dropdown, Compromised Data Class dropdown, and quick High-Impact toggle (>100K records).
@@ -97,25 +98,27 @@ securityincident/
 │   └── workflows/
 │       ├── deploy.yml                 # Deploys dist/ to GitHub Pages on push to main
 │       ├── validate-pr.yml            # Validates incident schemas, feeds & build on PRs
-│       └── ingest.yml                 # Continuous raw ingestion, deep technical extraction & steady-state direct publish
+│       ├── ingest.yml                 # Scheduled signal-first ingestion & steady-state direct publish
+│       └── codeql.yml                 # CodeQL SAST security analysis
 ├── incidents/                         # Dynamic flat-file database (YYYY-MM-<target-slug>.md)
-│   └── [Dynamically synchronized incident dossiers via automated steady-state ingestion & PRs]
+│   └── [Curated high-signal incident dossiers maintained via ingestion & PRs]
 ├── sources/
-│   ├── feeds.json                     # Active regulatory & investigative feed sources
+│   ├── feeds.json                     # Active regulatory, breach & investigative feed sources
+│   ├── pipeline-status.json           # Live pipeline sync timestamps and feed telemetry
 │   └── weights.json                   # Open Weights confidence model configuration
 ├── scripts/
-│   ├── build.js                       # SSG: outputs dist/ (HTML, search index, RSS 2.0 feed)
-│   ├── weights.js                     # Deterministic Open Weights correlation scoring engine
-│   ├── validate.js                    # Comprehensive schema, milestone & RSS validator (npm test)
-│   ├── ingest.js                      # 6-stage raw feed aggregator & regulatory poller
+│   ├── build.js                       # SSG: outputs dist/ (HTML, compact search index, RSS 2.0, JSON Feed v1.1)
+│   ├── weights.js                     # Confidence & time-decayed Trending Priority scoring engine
+│   ├── validate.js                    # Schema, milestone, feed & anti-boilerplate validator (npm test)
+│   ├── test-urls.js                   # Link reachability verifier (tolerates transient 0/5xx errors)
+│   ├── ingest.js                      # Signal-first feed aggregator & regulatory poller
 │   ├── ingest-history.js              # Historical data populator with rate-limiting & reconciliation
 │   ├── reconcile-enrichment.js        # Downstream cross-checking & forensic reconciliation engine
 │   ├── regulatory/
-│   │   ├── sec-edgar.js               # SEC EDGAR Form 8-K Item 1.05 EFTS client
+│   │   ├── sec-edgar.js               # SEC EDGAR Form 8-K Item 1.05 / 8.01 EFTS client
 │   │   ├── state-ag.js                # Multi-state breach notification scrapers (CA, WA, OR)
 │   │   ├── hhs-ocr.js                 # HHS OCR federal healthcare breach syndication
-│   │   ├── ico.js                     # UK ICO statutory casework & enforcement scraper
-│   │   └── darkweb.js                 # Real-time dark web extortion & ransomware disclosures
+│   │   └── ico.js                     # UK ICO statutory casework & enforcement scraper
 │   └── serve.js                       # Local lightweight HTTP preview server
 ├── src/
 │   └── public/
@@ -172,17 +175,13 @@ tags:
   - "healthcare"
 ---
 
-## Incident Overview
+## Summary
 
-Detailed technical briefing describing the target profile, discovery vector, operational disruption, and response actions.
+1-2 sentence factual summary grounded directly in primary sources.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-- Breakdown of exposed systems, databases, and sensitive PII/PHI categories.
-
-## Statutory Disclosures & Compliance
-
-- Statutory filings submitted to federal/state regulators and status of notifications.
+- **SEC:** [Form 8-K (Item 1.05)](https://www.sec.gov/Archives/edgar/data/1193125/000119312526049812/0001193125-26-049812-index.htm) (2026-09-12)
 
 ## Timeline
 

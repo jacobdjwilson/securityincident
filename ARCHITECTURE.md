@@ -85,6 +85,19 @@ Where:
   * Milestone depth: $\ge 3$ milestones ($+0.03$), $\ge 5$ milestones ($+0.05$)
   * Dormant uncorroborated claim decay: $-0.03$ after 14 days, $-0.05$ after 30 days without independent corroboration.
 
+### Time-Decayed Trending Priority Score (`calculatePriorityScore`)
+
+Homepage **Trending** ordering is decoupled from confidence scoring and computed deterministically in `scripts/weights.js` to prevent old mega-dossiers from dominating recent breaches:
+
+$$P = \left(W_{\text{status}} + B_{\text{impact}} + B_{\text{corrob}} + B_{\text{filing}} + B_{\text{depth}}\right) \times 0.5^{\,\text{ageDays} / 14}$$
+
+* **$W_{\text{status}}$:** `CONFIRMED` ($2.0$), `ACKNOWLEDGED` ($1.65$), `DEVELOPING` ($1.45$), `EMERGING` ($0.7$), `REFUTED` ($0.0$).
+* **$B_{\text{impact}}$:** $\min(\log_{10}(\text{affected\_records}) / 7, 1.0) \times 1.5$.
+* **$B_{\text{corrob}}$:** $\min(\log_2(1 + N_{\text{domains}}) / 4, 1.0) \times 1.2$.
+* **$B_{\text{filing}}$:** $0.8$ for SEC Form 8-K, $0.4$ for other statutory filings.
+* **$B_{\text{depth}}$:** $\min(\log_2(1 + N_{\text{milestones}}) / 3, 1.0) \times 0.6$ (capped so high milestone counts never run away).
+* **Exponential Decay:** 14-day half-life anchored to `last_updated`.
+
 ---
 
 ## 4. Flat File Specification (`incidents/<id>.md`)
@@ -127,18 +140,13 @@ tags:
   - "confirmed"
 ---
 
-## Incident Overview
+## Summary
 
-The **River Financial** cybersecurity event represents a confirmed **Network Intrusion & Data Exfiltration** within the **Financial Services** sector...
+Concise, factual summary grounded in the primary disclosure (no template filler).
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-- **Primary Data Classes:** Social Security Numbers (SSNs), Financial Account Numbers, Direct Deposit & Banking Details.
-- **Disclosed Affected Population:** Approximately 48,000 individuals or records.
-
-## Statutory Disclosures & Compliance
-
-- Statutory filing submitted to SEC (Form 8-K Item 1.05) under accession 0001193125-26-295704.
+- **SEC:** [Form 8-K (Item 1.05)](https://www.sec.gov/Archives/edgar/data/1641601/000119312526295704/0001193125-26-295704-index.htm) (2026-07-06)
 
 ## Timeline
 
@@ -156,26 +164,29 @@ The **River Financial** cybersecurity event represents a confirmed **Network Int
 securityincident/
 ├── .github/
 │   └── workflows/
-│       ├── deploy.yml                 # Builds static site & deploys to GitHub Pages on push to main
-│       ├── validate-pr.yml            # Validates schemas, milestones & build on PRs
-│       └── ingest.yml                 # Scheduled cron polling for direct raw feeds & PR proposing
+│       ├── deploy.yml                 # Builds static site, validates & deploys to GitHub Pages
+│       ├── validate-pr.yml            # Builds static site & validates schemas/feeds on PRs
+│       ├── ingest.yml                 # Scheduled signal-first ingestion & direct publish
+│       └── codeql.yml                 # CodeQL SAST security analysis
 ├── incidents/                         # Dynamic flat-file database (YYYY-MM-<target-slug>.md)
-│   └── [Dynamically synchronized incident dossiers via automated ingestion & PRs]
+│   └── [Curated high-signal incident dossiers maintained via ingestion & PRs]
 ├── sources/
-│   ├── feeds.json                     # Curated regulatory & threat intelligence feed sources
+│   ├── feeds.json                     # Active regulatory, breach & investigative feed sources
+│   ├── pipeline-status.json           # Live pipeline sync timestamps and feed telemetry
 │   └── weights.json                   # Open Weights deterministic confidence scoring weights
 ├── scripts/
-│   ├── build.js                       # Static generator: outputs dist/ (HTML, search index, RSS 2.0)
-│   ├── weights.js                     # Deterministic Open Weights correlation calculation engine
-│   ├── validate.js                    # Automated incident schema, milestone & RSS compliance validator
-│   ├── ingest.js                      # 6-stage real-time raw feed & regulatory aggregator
+│   ├── build.js                       # Static generator: outputs dist/ (HTML, compact search index, RSS 2.0, JSON Feed v1.1)
+│   ├── weights.js                     # Confidence & time-decayed Trending Priority scoring engine
+│   ├── validate.js                    # Schema, milestone, feed & anti-boilerplate validator
+│   ├── test-urls.js                   # Link reachability verifier (tolerates transient 0/5xx errors)
+│   ├── ingest.js                      # Signal-first feed & regulatory aggregator
 │   ├── ingest-history.js              # Historical data populator with rate-limiting & reconciliation
 │   ├── reconcile-enrichment.js        # Downstream cross-checking & forensic reconciliation engine
 │   ├── regulatory/
-│   │   ├── sec-edgar.js               # SEC EDGAR Form 8-K Item 1.05 EFTS client
+│   │   ├── sec-edgar.js               # SEC EDGAR Form 8-K Item 1.05 / 8.01 EFTS client
 │   │   ├── state-ag.js                # Multi-state breach notification scrapers (CA, WA, OR)
 │   │   ├── hhs-ocr.js                 # HHS OCR federal healthcare data breach syndication
-│   │   └── darkweb.js                 # Real-time dark web extortion & ransomware disclosures
+│   │   └── ico.js                     # UK ICO statutory casework & enforcement scraper
 │   └── serve.js                       # Local lightweight HTTP preview server
 ├── src/
 │   └── public/                        # CSS, client-side JS, favicon, web assets
@@ -187,13 +198,13 @@ securityincident/
 └── README.md
 ```
 
-### The 6-Stage Telemetry Ingestion Pipeline
-1. **SEC EDGAR EFTS:** Real-time polling for Form 8-K Item 1.05 material cybersecurity incident filings and amendments.
-2. **Multi-State AG Portals:** Automated extraction of statutory breach notices across California DOJ (SB-24), Washington State AG (RCW 19.255), and Oregon DOJ consumer protection portals.
-3. **HHS OCR Healthcare Disclosures:** Federal healthcare data breach syndication tracking HIPAA covered entities, affected individual tallies, and business associate disclosures.
-4. **Dark Web Extortion Telemetry:** Live monitoring of ransomware gang extortion sites (LockBit, RansomHub, Akira, Qilin, etc.) with group attribution and victim domain mapping.
-5. **Syndicated Threat Telemetry:** Syndicated technical telemetry from independent researchers and investigative reporters.
-6. **Downstream Intelligence Reconciliation:** Forensic audit cross-checking affected records counts, compromised data classes, and elevating status tiers based on corroboration.
+### The Signal-First Ingestion Pipeline (v2)
+1. **SEC EDGAR EFTS:** Real-time polling for Form 8-K Item 1.05 and Item 8.01 material cybersecurity incident filings and amendments.
+2. **Multi-State AG Portals:** Automated extraction across California DOJ (SB-24), Washington State AG (RCW 19.255), and Oregon DOJ portals. New incidents require `affected_records >= 1,000` (smaller filings still enrich existing verified incidents).
+3. **HHS OCR Healthcare Disclosures:** Federal healthcare data breach syndication tracking HIPAA covered entities and affected individual tallies.
+4. **UK ICO Regulatory Disclosures:** Statutory breach/enforcement monitoring with guide/policy/navigation filtering.
+5. **High-Signal Breach & Investigative RSS:** BankInfoSecurity, TechCrunch Security, 404 Media, broad Google News breaking breach discovery (`when:2d`, `-patch -vulnerability`), investigative infosec press, and mainstream news wires. Uncorroborated `ransomware.live` claims and pure CVE/Patch Tuesday/KEV advisories (`cisa-advisories`, `ncsc-uk`) are excluded.
+6. **Event-Scoped Matching & Reconciliation:** Headline-only entity matching with an expanded blocklist and **45-day event window** prevents unrelated stories from inflating legacy dossiers. Zero boilerplate is stamped.
 
 ### Rate Considerations & Network Politeness
 All automated ingest scripts adhere to strict network politeness rules:
@@ -215,11 +226,10 @@ Rather than merely linking to external third-party articles or serving superfici
 * **Compromised Asset Categories:** Specific exposed data categories (e.g. `Social Security Numbers (SSNs)`, `Protected Health Information (PHI)`, `Banking Details`, `Call Detail Records (CDRs)`).
 * **Statutory Regulatory Filings:** Direct references to formal SEC Form 8-K Item 1.05 accession numbers, State Attorney General breach notices, and HHS OCR records with direct links.
 
-### 2. Forensic Markdown Dossiers
-Each flat file in `incidents/` includes structured technical narrative sections:
-* `## Incident Overview`: Objective briefing detailing organizational footprint, root cause, and disruption.
-* `## Compromised Assets & Data Scope`: Itemized breakdown of exposed systems, affected counts, and threat risk.
-* `## Statutory Disclosures & Compliance`: Chronological log of regulatory filings and notifications.
+### 2. Clean, Fact-Only Markdown Dossiers (v2)
+Each flat file in `incidents/` contains only verifiable, non-boilerplate sections:
+* `## Summary`: Concise factual summary grounded directly in primary sources.
+* `## Regulatory Filings`: Present only when statutory filings exist, with direct document links.
 * `## Timeline`: Verifiable milestones with timestamps, verification badges, and primary source links.
 
 ### 3. High-Density Telemetry & Client-Side Interactivity
@@ -291,6 +301,15 @@ Each flat file in `incidents/` includes structured technical narrative sections:
 - [x] **Steady-State Autonomous Publishing:** Automated continuous ingestion publishes verified changes directly to `main` without PR approval bottlenecks, instantly triggering GitHub Pages deployment via `deploy.yml`.
 - [x] **Actionable Traceability & Step Summaries:** Workflows automatically write full markdown telemetry run summaries, audit metrics, and modified dossier tables directly to `$GITHUB_STEP_SUMMARY`.
 - [x] **Link Reachability & Automated Error Diagnostics:** Added automated URL integrity verification (`npm run test:urls -- --changed`) and diagnostic failure reporting with remediation guidance.
+
+### Phase 7: v2 Signal-First Redesign & Noise Elimination (COMPLETED)
+- [x] **Removed Low-Signal & Non-Incident Noise:** Pruned corpus from 3,409 → 710 verified incidents by removing uncorroborated `ransomware.live` claims (`scripts/regulatory/darkweb.js` deleted), low-impact uncorroborated State AG notices (`< 1,000` records), junk/country slugs, and pure CVE/Patch Tuesday/KEV advisories.
+- [x] **Zero-Boilerplate Dossiers & CI Gate:** Stripped all template filler prose across existing dossiers, disabled boilerplate re-injection in `ingest.js`, `reconcile-enrichment.js`, and `ai_incident_processor.py`, and enforced banned-phrase rejection in `scripts/validate.js`.
+- [x] **Time-Decayed Trending Priority Score:** Replaced unbounded `log10(affected) + milestones * 2` ranking with `calculatePriorityScore()` (14-day exponential half-life on `last_updated`).
+- [x] **Event-Scoped Matching:** Enforced headline-only entity matching, expanded `INVALID_TARGETS`, and a **45-day event window** in `findExistingIncidentFilePath()`.
+- [x] **Payload & Feed Optimization:** Capped `feed.xml` and `feed.json` to the latest 50 incidents (~128–146 KB, down from 5.6–6.7 MB) and stripped `narrativeHtml` from `search-index.json` (~1.7 MB, down from 10.2 MB).
+- [x] **Simplified Workflows & Resilient URL Checks:** Unified `npm run build` + single `npm test` pass across `ingest.yml`, `deploy.yml`, and `validate-pr.yml`; updated `test-urls.js` to treat transient `0`/`5xx` external errors as warnings while still failing on `404`/`410`.
+- [x] **Expanded High-Signal Breach Feeds:** Added BankInfoSecurity, TechCrunch Security, 404 Media, and a 48-hour broad Google News breach discovery query; disabled pure advisory feeds (`cisa-advisories`, `ncsc-uk`).
 
 ---
 

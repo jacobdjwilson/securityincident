@@ -97,28 +97,29 @@ securityincident/
 │   │   ├── git_ingest_publisher.py    # Zero-inline branch sync, change check & PR publishing engine
 │   │   └── verify_code_integrity.py   # CI release gate validating docstrings, prompts & JSON artifacts
 │   └── workflows/
-│       ├── deploy.yml                 # GitHub Actions: build & deploy dist/ to GitHub Pages
-│       ├── validate-pr.yml            # GitHub Actions: PR validation & build checks
-│       └── ingest.yml                 # Automated 6-stage raw ingestion & PR proposing
+│       ├── deploy.yml                 # GitHub Actions: build, validate & deploy dist/ to GitHub Pages
+│       ├── validate-pr.yml            # GitHub Actions: PR build & schema/feed validation
+│       ├── ingest.yml                 # Automated signal-first ingestion & direct publish
+│       └── codeql.yml                 # CodeQL SAST security analysis
 ├── incidents/                         # Dynamic flat-file database (YYYY-MM-<target-slug>.md)
-│   └── [Dynamically synchronized incident dossiers via automated ingestion & PRs]
+│   └── [Curated high-signal incident dossiers maintained via automated ingestion & PRs]
 ├── sources/
-│   ├── feeds.json                     # Curated regulatory & threat intelligence feed sources
-│   ├── pipeline-status.json           # Live pipeline sync timestamps and operational telemetry
+│   ├── feeds.json                     # Active regulatory, breach & investigative feed sources
+│   ├── pipeline-status.json           # Live pipeline sync timestamps and feed telemetry
 │   └── weights.json                   # Open Weights deterministic confidence scoring weights
 ├── scripts/
-│   ├── build.js                       # Static generator: outputs dist/ (HTML, search index, RSS 2.0, JSON Feed)
-│   ├── weights.js                     # Deterministic Open Weights correlation calculation engine
-│   ├── validate.js                    # Automated incident schema, milestone & RSS compliance validator
-│   ├── ingest.js                      # 6-stage real-time raw feed & regulatory aggregator
+│   ├── build.js                       # Static generator: outputs dist/ (HTML, compact search index, RSS 2.0, JSON Feed v1.1)
+│   ├── weights.js                     # Confidence & time-decayed Trending Priority scoring engine
+│   ├── validate.js                    # Schema, milestone, feed & anti-boilerplate validator
+│   ├── test-urls.js                   # Link reachability verifier (tolerates transient 0/5xx errors)
+│   ├── ingest.js                      # Signal-first feed & regulatory aggregator
 │   ├── ingest-history.js              # Historical data populator with rate-limiting & reconciliation
 │   ├── reconcile-enrichment.js        # Downstream cross-checking & forensic reconciliation engine
 │   ├── regulatory/
-│   │   ├── sec-edgar.js               # SEC EDGAR Form 8-K Item 1.05 EFTS client
+│   │   ├── sec-edgar.js               # SEC EDGAR Form 8-K Item 1.05 / 8.01 EFTS client
 │   │   ├── state-ag.js                # Multi-state breach notification scrapers (CA, WA, OR)
 │   │   ├── hhs-ocr.js                 # HHS OCR federal healthcare data breach syndication
-│   │   ├── ico.js                     # UK ICO statutory casework & enforcement scraper
-│   │   └── darkweb.js                 # Real-time dark web extortion & ransomware disclosures
+│   │   └── ico.js                     # UK ICO statutory casework & enforcement scraper
 │   └── serve.js                       # Local lightweight HTTP preview server
 ├── src/
 │   └── public/
@@ -166,17 +167,13 @@ tags:
   - "healthcare"
 ---
 
-## Incident Overview
+## Summary
 
-Technical briefing describing the target profile, discovery vector, operational disruption, and response actions.
+1-2 sentence factual summary grounded directly in primary sources.
 
-## Compromised Assets & Data Scope
+## Regulatory Filings
 
-- Breakdown of exposed systems, databases, and sensitive PII/PHI categories.
-
-## Statutory Disclosures & Compliance
-
-- Statutory filings submitted to federal/state regulators and status of notifications.
+- **SEC:** [Form 8-K (Item 1.05)](https://www.sec.gov/Archives/edgar/data/1193125/000119312526049812/0001193125-26-049812-index.htm) (YYYY-MM-DD)
 
 ## Timeline
 
@@ -231,10 +228,11 @@ To ensure operational resilience, CI/CD predictability, and security across auto
 * **Rolling Dynamic Timelines:** Historical velocity and trend timelines must never use hardcoded date arrays. They must be generated dynamically from active dataset timestamps across rolling multi-month windows.
 * **5-Tier Bidirectional Telemetry Support:** The entire 5-tier status progression (`CONFIRMED`, `ACKNOWLEDGED`, `DEVELOPING`, `EMERGING`, `REFUTED`) must have end-to-end support across HTML templates, Stream Tabs, Granular Filter Pills, Drawer Selectors, and semantic CSS tokens.
 
-### VII. Deep Information Extraction by Default
-* **Comprehensive Telemetry Extraction:** By default, automated ingestion workflows must extract deep forensic information across all qualifying incidents, including CVE identifiers (`cve_ids`), target vendor security bulletins (`vendor_advisories`), sovereign government directives (`agency_advisories`), quantified affected records, and structured data classes.
-* **Structured 3-Part Technical Narrative Dossiers:** Every incident dossier must synthesize structured narrative briefing sections (`## Incident Overview`, `## Compromised Assets & Data Scope`, `## Authoritative Directives & Vendor Disclosures` or `## Statutory Disclosures & Compliance`) prior to the `## Timeline`. Thin or single-paragraph dossiers are prohibited.
-* **Authoritative Disentanglement:** Non-statutory agencies and vendor advisories must never be conflated with statutory regulatory filings. Statutory `regulatory_filings` are strictly reserved for legal filings submitted to regulatory bodies (SEC, State AGs, HHS OCR).
+### VII. Signal-First & Zero-Boilerplate Dossiers (v2)
+* **Fact-Only Dossier Standard:** Every incident dossier must contain only verifiable facts: `## Summary`, optional `## Regulatory Filings` (when statutory filings exist), and `## Timeline`. Generic template filler prose is strictly prohibited and enforced by the anti-boilerplate gate in `scripts/validate.js`.
+* **Event-Scoped Identity:** Ingestion must use headline-only entity matching with a strict blocklist and a **45-day event window** (`findExistingIncidentFilePath()`) to prevent unrelated future news from accumulating inside legacy dossiers.
+* **No Low-Signal Firehoses:** Uncorroborated `ransomware.live` claims, pure CVE/Patch Tuesday/KEV advisories, and uncorroborated State AG notices under `1,000` records must not create new incidents.
+* **Authoritative Disentanglement:** Non-statutory agencies and vendor advisories must never be conflated with statutory regulatory filings. Statutory `regulatory_filings` are strictly reserved for legal filings submitted to regulatory bodies (SEC, State AGs, HHS OCR, UK ICO).
 
 ### VIII. Steady-State Autonomous Publishing & Traceability
 * **Direct Continuous Publishing:** In steady-state operation, automated ingestion workflows commit and push verified updates directly to `main` without PR approval bottlenecks (`git_automation.publish_mode: "direct"`), triggering immediate production deployment via `deploy.yml`.
