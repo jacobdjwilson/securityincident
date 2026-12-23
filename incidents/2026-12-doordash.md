@@ -23,6 +23,10 @@ compromised_data:
 
 Food delivery giant DoorDash said customer contact details and some delivery information was accessed after attackers use AI tools to gain initial access
 
+## Summary
+
+Food delivery giant DoorDash said customer contact details and some delivery information was accessed after attackers use AI tools to gain initial access
+
 ## Timeline
 
 ### 2026-12-10 02:21 UTC
@@ -59,3 +63,8 @@ Food delivery giant DoorDash said customer contact details and some delivery inf
 - **Event:** DoorDash Hit by AI Attack, Customer Data Breached
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Infosecurity Magazine Report](https://www.infosecurity-magazine.com/news/doordash-ai-attack-data-breached/)
+
+### 2026-12-07 14:33 UTC
+- **Event:** Press Coverage: DoorDash data breach leaks over 273M users’ addresses
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [TechCrunch Security Report](https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/)

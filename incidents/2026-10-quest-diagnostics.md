@@ -4,7 +4,7 @@ target: Quest Diagnostics
 domain: questdiagnostics.com
 status: CONFIRMED
 first_seen: 2026-10-22
-last_updated: 2026-12-21
+last_updated: 2026-12-22
 threat_actor: null
 summary: Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by
   Quest Diagnostics.
@@ -89,6 +89,24 @@ Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by Quest Di
 - **SEC:** [Form 8-K Item 8.01](https://www.sec.gov/Archives/edgar/data/1022079/000094787126000941/0000947871-26-000941-index.htm) (2026-10-22)
 - **California Department of Justice:** [SB-24 Data Breach Notice (sb24-634693)](https://oag.ca.gov/ecrime/databreach/reports/sb24-634693) (2026-12-18)
 
+## Summary
+
+Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by Quest Diagnostics.
+
+## Regulatory Filings
+
+- **SEC:** [Form 8-K Item 8.01](https://www.sec.gov/Archives/edgar/data/1022079/000094787126000941/0000947871-26-000941-index.htm) (2026-10-22)
+- **California Department of Justice:** [SB-24 Data Breach Notice (sb24-634693)](https://oag.ca.gov/ecrime/databreach/reports/sb24-634693) (2026-12-18)
+
+## Summary
+
+Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by Quest Diagnostics.
+
+## Regulatory Filings
+
+- **SEC:** [Form 8-K Item 8.01](https://www.sec.gov/Archives/edgar/data/1022079/000094787126000941/0000947871-26-000941-index.htm) (2026-10-22)
+- **California Department of Justice:** [SB-24 Data Breach Notice (sb24-634693)](https://oag.ca.gov/ecrime/databreach/reports/sb24-634693) (2026-12-18)
+
 ## Timeline
 
 ### 2026-12-21 16:15 UTC
@@ -135,3 +153,13 @@ Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by Quest Di
 - **Event:** SEC Form 8-K Item 8.01 Disclosure
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [SEC EDGAR 8-K Item 8.01 Filing (0000947871-26-000941)](https://www.sec.gov/Archives/edgar/data/1022079/000094787126000941/0000947871-26-000941-index.htm)
+
+### 2026-12-22 21:48 UTC
+- **Event:** Mainstream Media Pickup: Quest Diagnostics Data Breach Affects 246,000+ Individuals - Claim Depot
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Claim Depot Report](https://news.google.com/rss/articles/CBMickFVX3lxTE90NmpuREtWQklndEJJSEx5ZVJLbTZidlhlQkd3N2s1YmdaM3p6SDlhbTZfRm9XcWJIc0dCQ251dlFuZmhwWHpHeTFCSjZQZUdCTU1ieGpUNUdwcGJrVEhreGZTS1laYTVXd0lBQVQ2ZHR3dw?oc=5)
+
+### 2026-12-22 17:17 UTC
+- **Event:** Mainstream Media Pickup: Quest Diagnostics breach affected 2.45 million people, including 212,000 Texans - Houston Chronicle
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Houston Chronicle Report](https://news.google.com/rss/articles/CBMisAFBVV95cUxNX2VadFJaeHIyVEdDRjNoQVYxUVp2Qi1iYllrTVRLdkpCbmdCaWVWS1l2SkVaZWxtenV3MjQxdU9mTWFmV0lQZmt6bzVvcS1nNVl4clMxaVBTVnNYWXFWRzNIVThCNE5YcmRORDVPWHcyWXltbVFBMDFwRkw0ZGlZREo1dkJkczFJZmRsSklReHM5OUMwNlNnbXpIbWlQNFEtQUhXS25UcmxKdTFkbUhVRQ?oc=5)

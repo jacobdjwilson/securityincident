@@ -4,7 +4,7 @@ target: Global Data
 domain: globaldata.com
 status: CONFIRMED
 first_seen: 2026-07-29
-last_updated: 2026-07-29
+last_updated: 2026-12-22
 threat_actor: null
 summary: Healthcare data breach disclosure submitted to federal regulators by
   Global Data.
@@ -13,6 +13,8 @@ tags:
   - hhs-ocr
   - healthcare
   - confirmed
+  - general-media
+  - developing
 industry: Healthcare
 incident_type: Protected Health Information (PHI) Breach
 compromised_data:
@@ -36,9 +38,22 @@ Healthcare data breach disclosure submitted to federal regulators by Global Data
 
 - **HHS OCR:** [HIPAA Breach Portal Disclosure](https://www.hipaajournal.com/2026-cost-data-breach-study-ibm/) (2026-07-29)
 
+## Summary
+
+Healthcare data breach disclosure submitted to federal regulators by Global Data.
+
+## Regulatory Filings
+
+- **HHS OCR:** [HIPAA Breach Portal Disclosure](https://www.hipaajournal.com/2026-cost-data-breach-study-ibm/) (2026-07-29)
+
 ## Timeline
 
 ### 2026-07-29 15:00 UTC
 - **Event:** HHS OCR Healthcare Data Breach Disclosure: Global Data Breach Cost Rises 12% to Almost $5 Million
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [HHS OCR Regulatory Healthcare Breach Report](https://www.hipaajournal.com/2026-cost-data-breach-study-ibm/)
+
+### 2026-12-22 20:35 UTC
+- **Event:** What's Yotpo, the company at the centre of a wide-reaching global data breach? - CBC
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [CBC Report](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5aUJlb1NwV1RGV0hLMDdGRG9uWkFuZ252REduNUpQS3lsMEduN3o3MFM5VEozRzRYYlJwZTRoUDh4emxzMDEzT2FpOGJJZHZ5ZmNQSElsVHFmeXBvNTEtVU5kYlU4OWVo?oc=5)

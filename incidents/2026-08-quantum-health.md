@@ -40,7 +40,26 @@ regulatory_filings:
       Health to the Washington State Office of the Attorney General pursuant to
       RCW 19.255.010, disclosing unauthorized system access impacting residents.
     accession_number: BreachA42356
+  - regulator: Washington Attorney General
+    form: RCW 19.255 Data Breach Notice (BreachA42356)
+    accession_number: BreachA42356
+    url: https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA42356.pdf
+    filing_date: 2026-10-27
+    description: Official statutory data breach notification submitted by Quantum
+      Health to the Washington State Office of the Attorney General pursuant to
+      RCW 19.255.010, disclosing unauthorized system access impacting 15,321
+      residents.
 ---
+
+## Summary
+
+Washington State Attorney General formal data breach disclosure notice filed by Quantum Health affecting 5909 residents.
+
+## Regulatory Filings
+
+- **State of California Department of Justice:** [SB-24 Data Breach Notice (sb24-628342)](https://oag.ca.gov/ecrime/databreach/reports/sb24-628342)
+- **Washington State Office of the Attorney General:** [RCW 19.255 Data Breach Notice (BreachA42356)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA42356.pdf)
+- **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA43518)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43518.pdf) (2026-10-27)
 
 ## Summary
 
@@ -67,3 +86,8 @@ Washington State Attorney General formal data breach disclosure notice filed by 
 - **Event:** Washington State Attorney General Breach Notice (RCW 19.255)
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [Washington State Attorney General Breach Notice (RCW 19.255)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA42356.pdf)
+
+### 2026-10-27 16:30 UTC
+- **Event:** Washington State Attorney General Breach Notice (RCW 19.255)
+- **Verification:** CONFIRMED BY REGULATOR
+- **Source:** [Washington State Attorney General Breach Notice (RCW 19.255)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43518.pdf)

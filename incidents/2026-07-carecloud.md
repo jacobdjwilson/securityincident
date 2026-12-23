@@ -17,7 +17,7 @@ tags:
   - california
 industry: Legal
 incident_type: Unauthorized Cloud Access
-affected_records: null
+affected_records: 20706
 compromised_data:
   - Privileged Client Legal Files
   - Confidential Corporate Communications

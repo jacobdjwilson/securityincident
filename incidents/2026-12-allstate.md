@@ -3,7 +3,7 @@ id: 2026-12-allstate
 target: Allstate
 domain: allstate.com
 status: ACKNOWLEDGED
-first_seen: 2026-12-15
+first_seen: 2026-12-07
 last_updated: 2026-12-16
 threat_actor: null
 summary: Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by
@@ -16,6 +16,7 @@ tags:
   - developing
   - media-pickup
   - threat-intel
+  - investigative
 regulatory_filings:
   - regulator: SEC
     form: Form 8-K Item 8.01
@@ -90,6 +91,30 @@ Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by Allstate
 
 - **SEC:** [Form 8-K Item 8.01](https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/0000899051-26-000166-index.htm) (2026-12-15)
 
+## Summary
+
+Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by Allstate acknowledging an ongoing investigation or operational disruption.
+
+## Regulatory Filings
+
+- **SEC:** [Form 8-K Item 8.01](https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/0000899051-26-000166-index.htm) (2026-12-15)
+
+## Summary
+
+Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by Allstate acknowledging an ongoing investigation or operational disruption.
+
+## Regulatory Filings
+
+- **SEC:** [Form 8-K Item 8.01](https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/0000899051-26-000166-index.htm) (2026-12-15)
+
+## Summary
+
+Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by Allstate acknowledging an ongoing investigation or operational disruption.
+
+## Regulatory Filings
+
+- **SEC:** [Form 8-K Item 8.01](https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/0000899051-26-000166-index.htm) (2026-12-15)
+
 ## Timeline
 
 ### 2026-12-16 11:31 UTC
@@ -116,3 +141,18 @@ Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by Allstate
 - **Event:** SEC Form 8-K Item 8.01 Disclosure
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [SEC EDGAR 8-K Item 8.01 Filing (0000899051-26-000166)](https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/0000899051-26-000166-index.htm)
+
+### 2026-12-15 23:48 UTC
+- **Event:** Press Coverage: Allstate finally admits massive tech outage was caused by AI-driven cyberattacks
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [TechCrunch Security Report](https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/)
+
+### 2026-12-10 19:18 UTC
+- **Event:** Press Coverage: Allstate’s website is down again, while agents complain of continued outages
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [TechCrunch Security Report](https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/)
+
+### 2026-12-07 21:52 UTC
+- **Event:** Press Coverage: Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [TechCrunch Security Report](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/)
