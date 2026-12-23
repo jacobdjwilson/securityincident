@@ -4,7 +4,7 @@ target: Allstate
 domain: allstate.com
 status: ACKNOWLEDGED
 first_seen: 2026-12-07
-last_updated: 2026-12-16
+last_updated: 2026-12-23
 threat_actor: null
 summary: Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by
   Allstate acknowledging an ongoing investigation or operational disruption.
@@ -115,6 +115,14 @@ Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by Allstate
 
 - **SEC:** [Form 8-K Item 8.01](https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/0000899051-26-000166-index.htm) (2026-12-15)
 
+## Summary
+
+Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by Allstate acknowledging an ongoing investigation or operational disruption.
+
+## Regulatory Filings
+
+- **SEC:** [Form 8-K Item 8.01](https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/0000899051-26-000166-index.htm) (2026-12-15)
+
 ## Timeline
 
 ### 2026-12-16 11:31 UTC
@@ -156,3 +164,8 @@ Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by Allstate
 - **Event:** Press Coverage: Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [TechCrunch Security Report](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/)
+
+### 2026-12-23 12:30 UTC
+- **Event:** Press Coverage: Allstate cut hundreds of tech jobs the week before its cyber nightmare began
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [DataBreaches.net Report](https://databreaches.net/2026/12/23/allstate-cut-hundreds-of-tech-jobs-the-week-before-its-cyber-nightmare-began/)

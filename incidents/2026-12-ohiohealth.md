@@ -10,7 +10,12 @@ summary: OhioHealth Data Breach Affects 3 Million Patients and Providers Claim D
 tags:
   - general-media
   - developing
+  - media-pickup
 ---
+
+## Summary
+
+OhioHealth Data Breach Affects 3 Million Patients and Providers Claim Depot
 
 ## Summary
 
@@ -22,3 +27,8 @@ OhioHealth Data Breach Affects 3 Million Patients and Providers Claim Depot
 - **Event:** OhioHealth Data Breach Affects 3 Million Patients and Providers - Claim Depot
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Claim Depot Report](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DS3N4YlJwV3pOdklVUF9KRzMwWUJFQUhqTjh4UEs3R2lqM0RhZjMzZEZBNXZpdVkxYUduRXlNclZPdXgxb0lHREhKOEdiU09GWmVQZ1hVczlxSFlDSllVSGlGZEk1VG8z?oc=5)
+
+### 2026-12-22 17:44 UTC
+- **Event:** Mainstream Media Pickup: OhioHealth Data Breach Lawsuit Investigation - Claim Depot
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Claim Depot Report](https://news.google.com/rss/articles/CBMieEFVX3lxTE9NbEN5aHlLSTgwRV8zLXlzTWhqWkFsUFRLczhZYktnOXJSNVRjZGtHczBBc1llMzRwQ0M1emNfR0FzSmowN2xqano5b2gyd0J3Mmhnb3E3Q0p2RzhWYjhnbjdmRUIwYXBwWlhNWjl6bFRkVHpmN3JtRw?oc=5)

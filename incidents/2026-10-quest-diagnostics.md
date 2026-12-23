@@ -4,7 +4,7 @@ target: Quest Diagnostics
 domain: questdiagnostics.com
 status: CONFIRMED
 first_seen: 2026-10-22
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 threat_actor: null
 summary: Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by
   Quest Diagnostics.
@@ -107,6 +107,15 @@ Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by Quest Di
 - **SEC:** [Form 8-K Item 8.01](https://www.sec.gov/Archives/edgar/data/1022079/000094787126000941/0000947871-26-000941-index.htm) (2026-10-22)
 - **California Department of Justice:** [SB-24 Data Breach Notice (sb24-634693)](https://oag.ca.gov/ecrime/databreach/reports/sb24-634693) (2026-12-18)
 
+## Summary
+
+Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by Quest Diagnostics.
+
+## Regulatory Filings
+
+- **SEC:** [Form 8-K Item 8.01](https://www.sec.gov/Archives/edgar/data/1022079/000094787126000941/0000947871-26-000941-index.htm) (2026-10-22)
+- **California Department of Justice:** [SB-24 Data Breach Notice (sb24-634693)](https://oag.ca.gov/ecrime/databreach/reports/sb24-634693) (2026-12-18)
+
 ## Timeline
 
 ### 2026-12-21 16:15 UTC
@@ -163,3 +172,8 @@ Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by Quest Di
 - **Event:** Mainstream Media Pickup: Quest Diagnostics breach affected 2.45 million people, including 212,000 Texans - Houston Chronicle
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Houston Chronicle Report](https://news.google.com/rss/articles/CBMisAFBVV95cUxNX2VadFJaeHIyVEdDRjNoQVYxUVp2Qi1iYllrTVRLdkpCbmdCaWVWS1l2SkVaZWxtenV3MjQxdU9mTWFmV0lQZmt6bzVvcS1nNVl4clMxaVBTVnNYWXFWRzNIVThCNE5YcmRORDVPWHcyWXltbVFBMDFwRkw0ZGlZREo1dkJkczFJZmRsSklReHM5OUMwNlNnbXpIbWlQNFEtQUhXS25UcmxKdTFkbUhVRQ?oc=5)
+
+### 2026-12-23 08:49 UTC
+- **Event:** Mainstream Media Pickup: News - Quest Diagnostics data breach affects 2.45 million people - teiss
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [teiss Report](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSFJuY2t0UHRGWDQwME5SMV9vMzNBbXc1dXI2cDVkRXQwbEJ3YkcyZ2dScTI0eDhqMl9DT2VwQ2MxLUV6aUlTdks0U1lvaHNaMVBGSTlhSWxHTWpSMGdNajJ0dDJBcFg4RExWSmVnMVBVNDVEVlZ4VFdwTFc1VkxxMUVhTGxQaXlTVVFNdm1XckhXem5xdjRZ?oc=5)

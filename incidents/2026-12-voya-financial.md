@@ -4,7 +4,7 @@ target: Voya Financial
 domain: voyafinancial.com
 status: ACKNOWLEDGED
 first_seen: 2026-12-21
-last_updated: 2026-12-21
+last_updated: 2026-12-23
 threat_actor: null
 summary: Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by
   Voya Financial acknowledging an ongoing investigation or operational
@@ -13,6 +13,9 @@ tags:
   - regulatory
   - sec-8k
   - acknowledged
+  - threat-intel
+  - developing
+  - media-pickup
 regulatory_filings:
   - regulator: SEC
     form: Form 8-K Item 8.01
@@ -72,9 +75,22 @@ Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by Voya Fin
 
 - **SEC:** [Form 8-K Item 8.01](https://www.sec.gov/Archives/edgar/data/1535929/000153592926000202/0001535929-26-000202-index.htm) (2026-12-21)
 
+## Summary
+
+Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by Voya Financial acknowledging an ongoing investigation or operational disruption.
+
+## Regulatory Filings
+
+- **SEC:** [Form 8-K Item 8.01](https://www.sec.gov/Archives/edgar/data/1535929/000153592926000202/0001535929-26-000202-index.htm) (2026-12-21)
+
 ## Timeline
 
 ### 2026-12-21 16:00 UTC
 - **Event:** SEC Form 8-K Item 8.01 Disclosure
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [SEC EDGAR 8-K Item 8.01 Filing (0001535929-26-000202)](https://www.sec.gov/Archives/edgar/data/1535929/000153592926000202/0001535929-26-000202-index.htm)
+
+### 2026-12-23 09:15 UTC
+- **Event:** Press Coverage: Voya Financial Discloses Data Breach Impacting Thousands
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [SecurityWeek Report](https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/)
