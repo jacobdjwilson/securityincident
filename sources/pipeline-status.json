@@ -2,8 +2,8 @@
   "status": "OPERATIONAL",
   "last_run": "2026-12-22T22:37:39.288Z",
   "cadence": "Every 6 hours (00:00, 06:00, 12:00, 18:00 UTC)",
-  "total_indexed": 3409,
-  "recent_90d_count": 2282,
+  "total_indexed": 710,
+  "recent_90d_count": 253,
   "last_discovered": 20,
   "last_updated": 31,
   "verification_pass_rate": "100%",
@@ -79,36 +79,6 @@
       "status": "Operational",
       "verification": "CONFIRMED BY REGULATOR",
       "method": "UK GDPR Article 33 Statutory Breach Disclosures & Enforcement"
-    },
-    {
-      "id": "cisa-advisories",
-      "name": "CISA Cybersecurity Advisories & KEV",
-      "type": "Sovereign Cybersecurity Directives",
-      "category": "government",
-      "endpoint": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
-      "status": "Operational",
-      "verification": "GOVERNMENT ADVISORY",
-      "method": "Advisory XML Syndication"
-    },
-    {
-      "id": "ncsc-uk",
-      "name": "NCSC UK Cyber Alerts",
-      "type": "Sovereign Cybersecurity Directives",
-      "category": "government",
-      "endpoint": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml",
-      "status": "Operational",
-      "verification": "GOVERNMENT ADVISORY",
-      "method": "Advisory XML Syndication"
-    },
-    {
-      "id": "darkweb-ransomware",
-      "name": "Dark Web Extortion & Ransomware Portals",
-      "type": "Threat Actor Extortion Telemetry",
-      "category": "extortion",
-      "endpoint": "https://api.ransomware.live/v2/recentvictims",
-      "status": "Operational",
-      "verification": "UNVERIFIED CLAIM",
-      "method": "Real-time Telemetry API v2"
     },
     {
       "id": "bleepingcomputer",
@@ -316,6 +286,46 @@
       "type": "Investigative Tech Journalism",
       "category": "media",
       "endpoint": "https://www.wired.com/feed/category/security/latest/rss",
+      "status": "Operational",
+      "verification": "INDEPENDENT VERIFICATION",
+      "method": "Syndicated RSS Feed"
+    },
+    {
+      "id": "bankinfosecurity",
+      "name": "BankInfoSecurity",
+      "type": "Financial & Breach Journalism",
+      "category": "investigative",
+      "endpoint": "https://www.bankinfosecurity.com/rssFeeds.php?type=main",
+      "status": "Operational",
+      "verification": "INDEPENDENT VERIFICATION",
+      "method": "Syndicated RSS Feed"
+    },
+    {
+      "id": "techcrunch-security",
+      "name": "TechCrunch Security",
+      "type": "Investigative Tech Journalism",
+      "category": "investigative",
+      "endpoint": "https://techcrunch.com/category/security/feed/",
+      "status": "Operational",
+      "verification": "INDEPENDENT VERIFICATION",
+      "method": "Syndicated RSS Feed"
+    },
+    {
+      "id": "404-media",
+      "name": "404 Media",
+      "type": "Investigative Tech Journalism",
+      "category": "investigative",
+      "endpoint": "https://www.404media.co/rss/",
+      "status": "Operational",
+      "verification": "INDEPENDENT VERIFICATION",
+      "method": "Syndicated RSS Feed"
+    },
+    {
+      "id": "google-news-breaches",
+      "name": "Google News Breaking Data Breaches",
+      "type": "Broad Breaking Breach Discovery",
+      "category": "media",
+      "endpoint": "https://news.google.com/rss/search?q=when:2d+(%22data+breach%22+OR+%22security+incident%22+OR+%22unauthorized+access%22)+-patch+-vulnerability&hl=en-US&gl=US&ceid=US:en",
       "status": "Operational",
       "verification": "INDEPENDENT VERIFICATION",
       "method": "Syndicated RSS Feed"

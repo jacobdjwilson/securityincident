@@ -198,5 +198,37 @@
     "type": "threat-intel",
     "defaultVerification": "INDEPENDENT VERIFICATION",
     "enabled": true
+  },
+  {
+    "id": "bankinfosecurity",
+    "name": "BankInfoSecurity",
+    "url": "https://www.bankinfosecurity.com/rssFeeds.php?type=main",
+    "type": "investigative",
+    "defaultVerification": "INDEPENDENT VERIFICATION",
+    "enabled": true
+  },
+  {
+    "id": "techcrunch-security",
+    "name": "TechCrunch Security",
+    "url": "https://techcrunch.com/category/security/feed/",
+    "type": "investigative",
+    "defaultVerification": "INDEPENDENT VERIFICATION",
+    "enabled": true
+  },
+  {
+    "id": "404-media",
+    "name": "404 Media",
+    "url": "https://www.404media.co/rss/",
+    "type": "investigative",
+    "defaultVerification": "INDEPENDENT VERIFICATION",
+    "enabled": true
+  },
+  {
+    "id": "google-news-breaches",
+    "name": "Google News Breaking Data Breaches",
+    "url": "https://news.google.com/rss/search?q=when:2d+(%22data+breach%22+OR+%22security+incident%22+OR+%22unauthorized+access%22)+-patch+-vulnerability&hl=en-US&gl=US&ceid=US:en",
+    "type": "general-media",
+    "defaultVerification": "INDEPENDENT VERIFICATION",
+    "enabled": true
   }
 ]

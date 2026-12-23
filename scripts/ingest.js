@@ -1210,8 +1210,8 @@ export async function ingestFeeds() {
         const verification = detectVerification(item.title, item.description, source.defaultVerification);
 
         let summary = cleanHtml(item.description || item.title);
-        if (summary.length < 30) {
-          summary = `${item.title}. Verified cybersecurity telemetry and event monitoring.`;
+        if (summary.length < 20) {
+          summary = cleanHtml(item.title);
         }
         if (summary.length > 250) {
           summary = summary.slice(0, 247).trim() + '...';
@@ -1354,19 +1354,21 @@ export async function ingestFeeds() {
     if (!Array.isArray(statusData.feeds)) {
       statusData.feeds = [];
     }
-    const existingFeedIds = new Set(statusData.feeds.map(f => f.id));
+    const existingFeedMap = new Map(statusData.feeds.map(f => [f.id, f]));
     for (const f of feedsConfig) {
-      if (!existingFeedIds.has(f.id)) {
+      const feedStatus = f.enabled === false ? 'Disabled' : 'Operational';
+      if (existingFeedMap.has(f.id)) {
+        existingFeedMap.get(f.id).status = feedStatus;
+      } else if (f.enabled !== false) {
         statusData.feeds.push({
           id: f.id,
           name: f.name,
           type: f.type === 'regulatory' ? 'Federal / Regulatory' : (f.type === 'general-media' ? 'Major News Wire' : 'Threat Intelligence'),
           endpoint: f.url,
-          status: 'Operational',
+          status: feedStatus,
           verification: f.defaultVerification || 'INDEPENDENT VERIFICATION',
           method: f.feedType === 'json-api' ? 'REST API Telemetry' : 'Syndicated RSS Feed'
         });
-        existingFeedIds.add(f.id);
       }
     }
 
