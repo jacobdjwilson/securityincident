@@ -1,7 +1,7 @@
 ---
 id: 2026-12-woolworths
 target: Woolworths
-domain: woolworths.com
+domain: woolworths.com.au
 status: DEVELOPING
 first_seen: 2026-12-08
 last_updated: 2026-12-23
@@ -18,10 +18,6 @@ tags:
 compromised_data:
   - Authentication Credentials
 ---
-
-## Summary
-
-Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]
 
 ## Summary
 

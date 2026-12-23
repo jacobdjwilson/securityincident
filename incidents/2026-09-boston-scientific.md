@@ -289,16 +289,6 @@ Medical manufacturer Boston Scientific Corporation filed Form 8-K Item 1.05 form
 - **California Department of Justice:** [SB-24 Data Breach Notice (sb24-633449)](https://oag.ca.gov/ecrime/databreach/reports/sb24-633449) (2026-11-25)
 - **SEC:** [Form 8-K Item 8.01](https://www.sec.gov/Archives/edgar/data/885725/000088572526000079/0000885725-26-000079-index.htm) (2026-12-01)
 
-## Summary
-
-Medical manufacturer Boston Scientific Corporation filed Form 8-K Item 1.05 formalizing disclosure of an unauthorized intrusion into corporate IT environments.
-
-## Regulatory Filings
-
-- **U.S. Securities and Exchange Commission (SEC):** [Form 8-K Item 1.05 (Material Cybersecurity Incidents)](https://www.sec.gov/Archives/edgar/data/885725/000088572526000059/0000885725-26-000059-index.htm) (2026-09-18)
-- **California Department of Justice:** [SB-24 Data Breach Notice (sb24-633449)](https://oag.ca.gov/ecrime/databreach/reports/sb24-633449) (2026-11-25)
-- **SEC:** [Form 8-K Item 8.01](https://www.sec.gov/Archives/edgar/data/885725/000088572526000079/0000885725-26-000079-index.htm) (2026-12-01)
-
 ## Timeline
 
 ### 2026-12-01 16:00 UTC

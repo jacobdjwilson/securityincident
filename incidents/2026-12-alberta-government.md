@@ -24,10 +24,6 @@ compromised_data:
 
 Jennifer Keiller reports: The Alberta government is investigating after a cyberattack hit its information technology systems, Technology and Innovation Minister Nate Glubish posted on X Wednesday. “We are working to assess the full scope and impac...
 
-## Summary
-
-Jennifer Keiller reports: The Alberta government is investigating after a cyberattack hit its information technology systems, Technology and Innovation Minister Nate Glubish posted on X Wednesday. “We are working to assess the full scope and impac...
-
 ## Timeline
 
 ### 2026-12-19 20:38 UTC

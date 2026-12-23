@@ -1,7 +1,7 @@
 ---
 id: 2026-12-sompo-japan
 target: Sompo Japan
-domain: sompojapan.com
+domain: sompo-japan.co.jp
 status: ACKNOWLEDGED
 first_seen: 2026-12-23
 last_updated: 2026-12-23
@@ -17,10 +17,6 @@ tags:
   - developing
   - media-pickup
 ---
-
-## Summary
-
-Intelligent CISO reports: Sompo Japan Insurance is investigating the potential exposure of millions of customer records following a cybersecurity incident involving third-party service provider Scala Communications. In an official statement issued...
 
 ## Summary
 

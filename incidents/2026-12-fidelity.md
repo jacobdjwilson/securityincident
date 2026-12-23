@@ -17,10 +17,6 @@ tags:
 
 Fidelity data breach exposes UK customer details Computing UK
 
-## Summary
-
-Fidelity data breach exposes UK customer details Computing UK
-
 ## Timeline
 
 ### 2026-12-23 11:48 UTC

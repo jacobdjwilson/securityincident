@@ -1,7 +1,7 @@
 ---
 id: 2026-12-retailers
-target: Retailers
-domain: retailers.com
+target: UK Retailers (The Range, Sainsbury's, New Look)
+domain: ""
 status: DEVELOPING
 first_seen: 2026-12-16
 last_updated: 2026-12-16

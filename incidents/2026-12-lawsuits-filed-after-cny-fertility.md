@@ -1,7 +1,7 @@
 ---
 id: 2026-12-lawsuits-filed-after-cny-fertility
-target: Lawsuits filed after CNY Fertility
-domain: lawsuitsfiledaftercnyfertility.com
+target: CNY Fertility
+domain: ""
 status: DEVELOPING
 first_seen: 2026-12-23
 last_updated: 2026-12-23

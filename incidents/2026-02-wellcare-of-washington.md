@@ -46,14 +46,6 @@ Washington State Attorney General formal data breach disclosure notice filed by 
 - **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA36741)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA36741.pdf) (2026-02-20)
 - **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA43093)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43093.pdf) (2026-10-01)
 
-## Summary
-
-Washington State Attorney General formal data breach disclosure notice filed by Wellcare of Washington affecting 2,485 residents.
-
-## Regulatory Filings
-
-- **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA36741)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA36741.pdf) (2026-02-20)
-
 ## Timeline
 
 ### 2026-02-20 16:30 UTC

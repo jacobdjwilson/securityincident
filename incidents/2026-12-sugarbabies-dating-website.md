@@ -1,7 +1,7 @@
 ---
 id: 2026-12-sugarbabies-dating-website
-target: SugarBabies dating website
-domain: sugarbabiesdatingwebsite.com
+target: SugarBabies
+domain: ""
 status: DEVELOPING
 first_seen: 2026-12-22
 last_updated: 2026-12-22

@@ -57,15 +57,6 @@ State of California Department of Justice data breach disclosure notice filed by
 - **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA43427)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43427.pdf) (2026-10-21)
 - **California Department of Justice:** [SB-24 Data Breach Notice (sb24-633772)](https://oag.ca.gov/ecrime/databreach/reports/sb24-633772) (2026-12-02)
 
-## Summary
-
-State of California Department of Justice data breach disclosure notice filed by Dorsata.
-
-## Regulatory Filings
-
-- **California Department of Justice:** [SB-24 Data Breach Notice (sb24-631691)](https://oag.ca.gov/ecrime/databreach/reports/sb24-631691) (2026-10-21)
-- **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA43427)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43427.pdf) (2026-10-21)
-
 ## Timeline
 
 ### 2026-10-21 17:00 UTC

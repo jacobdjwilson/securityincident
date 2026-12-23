@@ -75,14 +75,6 @@ Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by Voya Fin
 
 - **SEC:** [Form 8-K Item 8.01](https://www.sec.gov/Archives/edgar/data/1535929/000153592926000202/0001535929-26-000202-index.htm) (2026-12-21)
 
-## Summary
-
-Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by Voya Financial acknowledging an ongoing investigation or operational disruption.
-
-## Regulatory Filings
-
-- **SEC:** [Form 8-K Item 8.01](https://www.sec.gov/Archives/edgar/data/1535929/000153592926000202/0001535929-26-000202-index.htm) (2026-12-21)
-
 ## Timeline
 
 ### 2026-12-21 16:00 UTC
@@ -94,3 +86,8 @@ Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by Voya Fin
 - **Event:** Press Coverage: Voya Financial Discloses Data Breach Impacting Thousands
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [SecurityWeek Report](https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/)
+
+### 2026-12-23 10:40 UTC
+- **Event:** Financial services giant Voya discloses data breach affecting advisors
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/)

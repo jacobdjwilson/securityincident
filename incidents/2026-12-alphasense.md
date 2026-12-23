@@ -17,10 +17,6 @@ tags:
 
 AlphaSense Discloses Data Breach Impacts Employees Claim Depot
 
-## Summary
-
-AlphaSense Discloses Data Breach Impacts Employees Claim Depot
-
 ## Timeline
 
 ### 2026-12-22 21:22 UTC

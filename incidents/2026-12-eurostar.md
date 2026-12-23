@@ -2,13 +2,15 @@
 id: 2026-12-eurostar
 target: Eurostar
 domain: eurostar.com
-status: DEVELOPING
+status: CONFIRMED
+industry: Travel & Transportation
 first_seen: 2026-12-22
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 threat_actor: null
-summary: Eurostar confirms pre-Christmas data breach, admits some passenger data
-  stolen TechRadar
+summary: Eurostar confirmed that traveler personal data was stolen following a security incident at a third-party operator.
 tags:
+  - confirmed
+  - official
   - general-media
   - developing
   - media-pickup
@@ -16,17 +18,14 @@ tags:
 
 ## Summary
 
-Eurostar confirms pre-Christmas data breach, admits some passenger data stolen TechRadar
-
-## Summary
-
-Eurostar confirms pre-Christmas data breach, admits some passenger data stolen TechRadar
-
-## Summary
-
-Eurostar confirms pre-Christmas data breach, admits some passenger data stolen TechRadar
+Eurostar confirmed that traveler personal data was stolen following a security incident at a third-party operator.
 
 ## Timeline
+
+### 2026-12-22 00:00 UTC
+- **Event:** Eurostar publishes official statement confirming data security incident at a third-party operator affecting some passenger data.
+- **Verification:** CONFIRMED BY TARGET
+- **Source:** [Eurostar Official Statement](https://press.eurostar.com/information-on-data-security-incident/)
 
 ### 2026-12-22 11:25 UTC
 - **Event:** Eurostar confirms pre-Christmas data breach, admits some passenger data stolen - TechRadar

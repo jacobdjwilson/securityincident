@@ -17,10 +17,6 @@ tags:
 
 Benefitfocus Data Breach Exposes Personal and Medical Data Claim Depot
 
-## Summary
-
-Benefitfocus Data Breach Exposes Personal and Medical Data Claim Depot
-
 ## Timeline
 
 ### 2026-12-22 21:17 UTC

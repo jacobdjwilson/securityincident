@@ -1,7 +1,7 @@
 ---
 id: 2026-12-government-servers
-target: Government Servers
-domain: governmentservers.com
+target: U.S. Government Servers (NemesIIS)
+domain: ""
 status: DEVELOPING
 first_seen: 2026-12-14
 last_updated: 2026-12-14

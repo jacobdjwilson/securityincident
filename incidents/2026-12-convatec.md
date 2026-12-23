@@ -17,10 +17,6 @@ tags:
 
 Convatec Data Breach Exposes Health and Financial Information Claim Depot
 
-## Summary
-
-Convatec Data Breach Exposes Health and Financial Information Claim Depot
-
 ## Timeline
 
 ### 2026-12-22 18:11 UTC

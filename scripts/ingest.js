@@ -6,6 +6,7 @@ import { fetchSecItem105Filings } from './regulatory/sec-edgar.js';
 import { fetchAllStateAgNotices } from './regulatory/state-ag.js';
 import { fetchHhsOcrBreaches } from './regulatory/hhs-ocr.js';
 import { fetchIcoDisclosures } from './regulatory/ico.js';
+import { fetchRiskyBulletinIncidents } from './sources/risky-bulletin.js';
 import { reconcileIncidents } from './reconcile-enrichment.js';
 import { calculateConfidenceScore } from './weights.js';
 
@@ -148,11 +149,14 @@ const INVALID_TARGETS = new Set([
   'australia', 'ukraine', 'italy', 'switzerland', 'colorado', 'texas',
   'canada', 'china', 'russia', 'france', 'germany', 'india', 'uk', 'us', 'usa',
   'european commission', 'european-commission', 'google', 'microsoft',
-  'drupal', 'cisco', 'fortinet', 'ivanti', 'citrix', 'palo alto networks',
+  'drupal', 'cisco', 'fortinet', 'citrix', 'palo alto networks',
   'vmware vcenter', 'check point', 'barracuda', 'sonicwall', 'fortra', 'synology', 'qnap',
   'cisa', 'ftc', 'sec', 'fbi', 'ncsc', 'doj', 'europol', 'enisa', 'cert-in', 'us cert',
   'bleepingcomputer', 'the register', 'cyberscoop', 'reuters', 'krebs on security', 'securityweek',
-  'verification', 'probe', 'sample'
+  'verification', 'probe', 'sample',
+  'insurance giant', 'financial services giant', 'pension provider', 'government servers',
+  'retailers', 'british leader', 'mi6 boss', 'microsoft is', 'says ai-driven attack',
+  'wealthy households are being'
 ]);
 
 // Curated entity knowledge map for recognized organizations and verified domains
@@ -193,7 +197,16 @@ const KNOWN_TARGETS = {
   'divd': { name: 'DIVD', domain: 'divd.nl', slug: 'divd' },
   'medicare australia': { name: 'Medicare Australia', domain: 'servicesaustralia.gov.au', slug: 'medicare-australia' },
   'dodo pizza': { name: 'Dodo Brands (Dodo Pizza)', domain: 'dodopizza.com', slug: 'dodo-pizza' },
-  'atns': { name: 'Air Traffic and Navigation Services (ATNS)', domain: 'atns.com', slug: 'atns-south-africa' }
+  'atns': { name: 'Air Traffic and Navigation Services (ATNS)', domain: 'atns.com', slug: 'atns-south-africa' },
+  'woolworths': { name: 'Woolworths', domain: 'woolworths.com.au', slug: 'woolworths' },
+  'sompo japan': { name: 'Sompo Japan', domain: 'sompo-japan.co.jp', slug: 'sompo-japan' },
+  'konami': { name: 'Konami', domain: 'konami.com', slug: 'konami' },
+  'eurostar': { name: 'Eurostar', domain: 'eurostar.com', slug: 'eurostar' },
+  'w3c': { name: 'W3C', domain: 'w3.org', slug: 'w3c' },
+  'ivanti': { name: 'Ivanti', domain: 'ivanti.com', slug: 'ivanti' },
+  'freshbooks': { name: 'FreshBooks', domain: 'freshbooks.com', slug: 'freshbooks' },
+  'coinbase': { name: 'Coinbase', domain: 'coinbase.com', slug: 'coinbase' },
+  'trivago': { name: 'Trivago', domain: 'trivago.com', slug: 'trivago' }
 };
 
 function isSecurityIncident(title, description) {
@@ -220,6 +233,11 @@ function isVendorPatchAdvisory(title, description) {
   }
   if (/\b(?:-reported zero-day|reported by|credited with discovering|zero-day flaw in)\b/i.test(title)) {
     return true;
+  }
+  if (/\b(?:ivanti|fortinet|cisco|citrix)\b/i.test(title) && /\b(?:cve-\d{4}-\d+|flaw|vulnerability|zero-day|patch|epmm|connect secure|policy secure)\b/i.test(title)) {
+    if (!/\b(?:itsm cloud|internal network|corporate network|own cloud|shuts down cloud platform)\b/i.test(`${title} ${description}`)) {
+      return true;
+    }
   }
   return false;
 }
@@ -380,7 +398,7 @@ function loadTargetIndex() {
         const targetName = parsed.data.target.trim();
         const lowerName = targetName.toLowerCase();
         const slug = parsed.data.id ? parsed.data.id.replace(/^\d{4}-\d{2}-/, '') : slugify(targetName);
-        const domain = parsed.data.domain || `${slug.replace(/-/g, '')}.com`;
+        const domain = typeof parsed.data.domain === 'string' ? parsed.data.domain.trim() : '';
         if (
           lowerName.length >= 4 &&
           !INVALID_TARGETS.has(lowerName) &&
@@ -415,7 +433,9 @@ function extractTargetEntity(title, link = '', description = '', customTargets =
     .trim();
 
   cleaned = cleaned
+    .replace(/^(?:News\s*[-–—:]\s*)/i, '')
     .replace(/^(?:Japan(?:'s)?|UK(?:'s)?|U\.S\.|US|Australia(?:'s)?|Canada(?:'s)?|France(?:'s)?|Germany(?:'s)?|Belgium(?:'s)?|Russian)\s+/i, '')
+    .replace(/^(?:(?:financial services|farm equipment|insurance|gaming|telecom|retail|banking|software|energy)\s+(?:giant|firm|company|group|provider|operator)|(?:pension|cloud|identity|payment)\s+provider|(?:fintech|law|cybersecurity)\s+firm)\s+/i, '')
     .trim();
 
   const lowerTitle = cleaned.toLowerCase();
@@ -435,28 +455,28 @@ function extractTargetEntity(title, link = '', description = '', customTargets =
 
   const match1 = cleaned.match(/^([A-Z0-9][a-zA-Z0-9\s&.'-]{2,35}?)\s+(?:hacked|hit by|targeted by|confirms|investigating|suffers|reports|resumes|faces|discloses|breached|warns|says|admits|halts|shuts down)/i);
   if (match1) {
-    const candidate = match1[1].trim();
+    const candidate = match1[1].replace(/\s+(?:allegedly|reportedly)$/i, '').trim();
     if (isValidTargetCandidate(candidate)) {
       const slug = slugify(candidate);
-      return { target: candidate, domain: `${slug.replace(/-/g, '')}.com`, slug };
+      return { target: candidate, domain: '', slug };
     }
   }
 
   const match2 = cleaned.match(/^([A-Z0-9][a-zA-Z0-9\s&.'-]{2,35}?)\s+(?:data breach|cyberattack|security incident|ransomware attack)\s+(?:impacts|exposes|affects|leaves|leads|disrupts)/i);
   if (match2) {
-    const candidate = match2[1].trim();
+    const candidate = match2[1].replace(/\s+(?:allegedly|reportedly)$/i, '').trim();
     if (isValidTargetCandidate(candidate)) {
       const slug = slugify(candidate);
-      return { target: candidate, domain: `${slug.replace(/-/g, '')}.com`, slug };
+      return { target: candidate, domain: '', slug };
     }
   }
 
   const match3 = cleaned.match(/(?:cyberattack on|data breach at|ransomware attack hits|breach at|attack targets|hacked by)\s+([A-Z0-9][a-zA-Z0-9\s&.'-]{2,35}?)(?:\s+(?:exposes|disrupts|hits|impacts|causes|leaves|in|\.|$))/i);
   if (match3) {
-    const candidate = match3[1].trim();
+    const candidate = match3[1].replace(/\s+(?:allegedly|reportedly)$/i, '').trim();
     if (isValidTargetCandidate(candidate)) {
       const slug = slugify(candidate);
-      return { target: candidate, domain: `${slug.replace(/-/g, '')}.com`, slug };
+      return { target: candidate, domain: '', slug };
     }
   }
 
@@ -736,9 +756,9 @@ function upsertIncidentMilestone({
         }
       }
 
-      // If existing body is thin or lacks ## Incident Overview, synthesize full dossier
+      // Never prepend duplicate ## Summary headers onto existing v2 dossiers
       let finalContent = updatedContent;
-      if (!parsed.content.includes('## Incident Overview')) {
+      if (!parsed.content.includes('## Summary') && !parsed.content.includes('## Incident Overview')) {
         finalContent = buildStructuredDossierBody({
           target: parsed.data.target,
           domain: parsed.data.domain,
@@ -787,7 +807,7 @@ function upsertIncidentMilestone({
     const frontmatter = {
       id: incidentId,
       target,
-      domain: domain || `${targetSlug.replace(/-/g, '')}.com`,
+      domain: (domain && typeof domain === 'string') ? domain.trim() : '',
       status,
       first_seen: dateIso,
       last_updated: dateIso,
@@ -1094,7 +1114,7 @@ export async function ingestFeeds() {
   // 5. RSS / Atom Threat Intelligence & Investigative News Feeds
   // =========================================================================
   console.log('\n--- 5. Threat Intelligence & Investigative RSS Feeds ---');
-  const sources = JSON.parse(fs.readFileSync(SOURCES_FILE, 'utf-8')).filter(s => s.enabled && s.id !== 'sec-edgar-8k');
+  const sources = JSON.parse(fs.readFileSync(SOURCES_FILE, 'utf-8')).filter(s => s.enabled && s.id !== 'sec-edgar-8k' && s.id !== 'risky-bulletin');
   const targetIndex = loadTargetIndex();
   console.log(`🎯 Indexed ${Object.keys(targetIndex).length} recognized target entities across repository dossiers.`);
 
@@ -1102,19 +1122,107 @@ export async function ingestFeeds() {
     fs.mkdirSync(CACHE_DIR, { recursive: true });
   }
 
-  let cache = { etags: {}, lastModified: {}, seenLinks: [] };
+  let cache = { etags: {}, lastModified: {}, seenLinks: [], seenBulletins: [] };
   if (fs.existsSync(CACHE_FILE)) {
     try {
       cache = JSON.parse(fs.readFileSync(CACHE_FILE, 'utf-8'));
       if (!Array.isArray(cache.seenLinks)) cache.seenLinks = [];
+      if (!Array.isArray(cache.seenBulletins)) cache.seenBulletins = [];
       if (!cache.etags) cache.etags = {};
       if (!cache.lastModified) cache.lastModified = {};
     } catch {
-      cache = { etags: {}, lastModified: {}, seenLinks: [] };
+      cache = { etags: {}, lastModified: {}, seenLinks: [], seenBulletins: [] };
     }
   }
 
   const seenSet = new Set(cache.seenLinks);
+  const seenBulletinsSet = new Set(cache.seenBulletins);
+
+  // 5a. Risky Business Newsletters (canonical HTML direct-source extraction)
+  const riskyFeedEnabled = JSON.parse(fs.readFileSync(SOURCES_FILE, 'utf-8')).some(s => s.id === 'risky-bulletin' && s.enabled !== false);
+  if (riskyFeedEnabled) {
+    try {
+      const { items: rbItems, processedBulletins } = await fetchRiskyBulletinIncidents({
+        maxIssues: 3,
+        seenBulletins: seenBulletinsSet
+      });
+
+      for (const entry of rbItems) {
+        const entityInfo = extractTargetEntity(entry.headline, entry.links[0]?.url || '', entry.summary, targetIndex);
+        if (!entityInfo) continue;
+
+        const { target } = entityInfo;
+        const targetSlug = entityInfo.slug || slugify(target);
+        if (!targetSlug || INVALID_TARGETS.has(targetSlug) || INVALID_TARGETS.has(target.toLowerCase())) continue;
+
+        let itemDate = new Date();
+        if (entry.pubDate) {
+          const parsedDate = new Date(entry.pubDate);
+          if (!isNaN(parsedDate.getTime())) itemDate = parsedDate;
+        }
+        const dateIso = formatDateIso(itemDate);
+        const dateUtc = formatUtcTimestamp(itemDate);
+        const ym = dateIso.slice(0, 7);
+        const incidentId = `${ym}-${targetSlug}`;
+        const threatActor = detectThreatActor(`${entry.headline} ${entry.summary}`);
+        const status = detectStatus(entry.headline, entry.summary);
+
+        // Derive verified domain only when KNOWN_TARGETS has it or a link belongs to the target itself
+        let verifiedDomain = entityInfo.domain || '';
+
+        for (const src of entry.links) {
+          if (existingSourceUrls.has(src.url) || seenSet.has(src.url)) continue;
+
+          let srcHost = '';
+          try {
+            srcHost = new URL(src.url).hostname.replace(/^www\./, '').toLowerCase();
+          } catch {}
+
+          const isFirstParty = Boolean(
+            (verifiedDomain && (srcHost === verifiedDomain || srcHost.endsWith(`.${verifiedDomain}`))) ||
+            (srcHost && src.label && src.label.toLowerCase() === target.toLowerCase() && !/(abc|cbc|bbc|cnn|heise|record|bleeping|reuters|ap|guardian|techcrunch|cyberattaque|viewsbangladesh|wyoming)/i.test(srcHost))
+          );
+
+          const verification = isFirstParty
+            ? (status === 'ACKNOWLEDGED' ? 'ACKNOWLEDGED' : 'CONFIRMED BY TARGET')
+            : detectVerification(entry.headline, entry.summary, 'INDEPENDENT VERIFICATION');
+
+          const res = upsertIncidentMilestone({
+            incidentId,
+            target,
+            domain: verifiedDomain,
+            status,
+            verification,
+            event: entry.headline,
+            sourceTitle: `${src.label} (${isFirstParty ? 'Official Disclosure' : 'Report'})`,
+            sourceUrl: src.url,
+            timeUtc: dateUtc,
+            dateIso,
+            summary: entry.summary || entry.headline,
+            tags: [isFirstParty ? 'official' : 'investigative', status.toLowerCase()],
+            threatActor
+          });
+
+          if (res.action === 'created') {
+            totalNew++;
+            existingSourceUrls.add(src.url);
+            seenSet.add(src.url);
+          } else if (res.action === 'updated') {
+            totalUpdated++;
+            existingSourceUrls.add(src.url);
+            seenSet.add(src.url);
+          }
+        }
+      }
+
+      for (const bUrl of processedBulletins) {
+        seenBulletinsSet.add(bUrl);
+      }
+      cache.seenBulletins = [...seenBulletinsSet].slice(-200);
+    } catch (err) {
+      console.warn('⚠️ Risky Business extraction error:', err.message);
+    }
+  }
 
   for (const source of sources) {
     console.log(`\n⏳ Fetching: ${source.name} (${source.url})...`);

@@ -1,7 +1,7 @@
 ---
 id: 2026-12-news-us-fintech-firm-vestwell
-target: News - US fintech firm Vestwell
-domain: newsusfintechfirmvestwell.com
+target: Vestwell
+domain: ""
 status: DEVELOPING
 first_seen: 2026-12-23
 last_updated: 2026-12-23

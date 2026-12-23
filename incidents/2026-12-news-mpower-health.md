@@ -1,7 +1,7 @@
 ---
 id: 2026-12-news-mpower-health
-target: News - MPOWER Health
-domain: newsmpowerhealth.com
+target: MPOWER Health
+domain: ""
 status: DEVELOPING
 first_seen: 2026-12-22
 last_updated: 2026-12-22

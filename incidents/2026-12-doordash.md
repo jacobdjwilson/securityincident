@@ -23,10 +23,6 @@ compromised_data:
 
 Food delivery giant DoorDash said customer contact details and some delivery information was accessed after attackers use AI tools to gain initial access
 
-## Summary
-
-Food delivery giant DoorDash said customer contact details and some delivery information was accessed after attackers use AI tools to gain initial access
-
 ## Timeline
 
 ### 2026-12-10 02:21 UTC

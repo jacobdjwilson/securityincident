@@ -294,7 +294,7 @@
       "id": "bankinfosecurity",
       "name": "BankInfoSecurity",
       "type": "Financial & Breach Journalism",
-      "category": "investigative",
+      "category": "threat-intel",
       "endpoint": "https://www.bankinfosecurity.com/rssFeeds.php?type=main",
       "status": "Operational",
       "verification": "INDEPENDENT VERIFICATION",
@@ -304,7 +304,7 @@
       "id": "techcrunch-security",
       "name": "TechCrunch Security",
       "type": "Investigative Tech Journalism",
-      "category": "investigative",
+      "category": "threat-intel",
       "endpoint": "https://techcrunch.com/category/security/feed/",
       "status": "Operational",
       "verification": "INDEPENDENT VERIFICATION",
@@ -314,7 +314,7 @@
       "id": "404-media",
       "name": "404 Media",
       "type": "Investigative Tech Journalism",
-      "category": "investigative",
+      "category": "threat-intel",
       "endpoint": "https://www.404media.co/rss/",
       "status": "Operational",
       "verification": "INDEPENDENT VERIFICATION",
@@ -329,6 +329,16 @@
       "status": "Operational",
       "verification": "INDEPENDENT VERIFICATION",
       "method": "Syndicated RSS Feed"
+    },
+    {
+      "id": "risky-bulletin",
+      "name": "Risky Business Newsletters (Direct Source Extraction)",
+      "type": "Curated Breach Digest",
+      "category": "threat-intel",
+      "endpoint": "https://risky.biz/feeds/newsletters",
+      "status": "Operational",
+      "verification": "INDEPENDENT VERIFICATION",
+      "method": "Canonical HTML Direct-Source Extraction"
     }
   ]
 }

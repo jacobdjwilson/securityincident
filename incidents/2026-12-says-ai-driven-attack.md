@@ -1,7 +1,7 @@
 ---
 id: 2026-12-says-ai-driven-attack
-target: says AI-driven attack
-domain: saysaidrivenattack.com
+target: Government of Canada (NEXCOL)
+domain: ""
 status: DEVELOPING
 first_seen: 2026-12-01
 last_updated: 2026-12-01

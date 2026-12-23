@@ -38,14 +38,6 @@ Healthcare data breach disclosure submitted to federal regulators by Global Data
 
 - **HHS OCR:** [HIPAA Breach Portal Disclosure](https://www.hipaajournal.com/2026-cost-data-breach-study-ibm/) (2026-07-29)
 
-## Summary
-
-Healthcare data breach disclosure submitted to federal regulators by Global Data.
-
-## Regulatory Filings
-
-- **HHS OCR:** [HIPAA Breach Portal Disclosure](https://www.hipaajournal.com/2026-cost-data-breach-study-ibm/) (2026-07-29)
-
 ## Timeline
 
 ### 2026-07-29 15:00 UTC

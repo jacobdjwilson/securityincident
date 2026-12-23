@@ -22,14 +22,6 @@ compromised_data:
 
 ConnectWise on Monday said it completed its investigation into unauthorized access targeting partner ScreenConnect environments, and recommended customers to ensure that the technician client is running version 26.6.5 or later. The company said ad...
 
-## Summary
-
-ConnectWise on Monday said it completed its investigation into unauthorized access targeting partner ScreenConnect environments, and recommended customers to ensure that the technician client is running version 26.6.5 or later. The company said ad...
-
-## Summary
-
-ConnectWise on Monday said it completed its investigation into unauthorized access targeting partner ScreenConnect environments, and recommended customers to ensure that the technician client is running version 26.6.5 or later. The company said ad...
-
 ## Timeline
 
 ### 2026-11-17 06:29 UTC

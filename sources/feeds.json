@@ -230,5 +230,14 @@
     "type": "general-media",
     "defaultVerification": "INDEPENDENT VERIFICATION",
     "enabled": true
+  },
+  {
+    "id": "risky-bulletin",
+    "name": "Risky Business Newsletters (Direct Source Extraction)",
+    "url": "https://risky.biz/feeds/newsletters",
+    "type": "investigative",
+    "feedType": "curated-html",
+    "defaultVerification": "INDEPENDENT VERIFICATION",
+    "enabled": true
   }
 ]

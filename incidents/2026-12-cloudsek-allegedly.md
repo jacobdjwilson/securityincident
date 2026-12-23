@@ -1,7 +1,7 @@
 ---
 id: 2026-12-cloudsek-allegedly
-target: CloudSEK allegedly
-domain: cloudsekallegedly.com
+target: CloudSEK
+domain: ""
 status: EMERGING
 first_seen: 2026-12-23
 last_updated: 2026-12-23

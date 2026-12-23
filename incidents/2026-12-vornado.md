@@ -17,10 +17,6 @@ tags:
 
 Vornado Data Breach Exposes Customer Information Bisnow
 
-## Summary
-
-Vornado Data Breach Exposes Customer Information Bisnow
-
 ## Timeline
 
 ### 2026-12-21 18:03 UTC
@@ -32,3 +28,8 @@ Vornado Data Breach Exposes Customer Information Bisnow
 - **Event:** Mainstream Media Pickup: Vornado Data Breach Lawsuit Investigation - Claim Depot
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Claim Depot Report](https://news.google.com/rss/articles/CBMidEFVX3lxTE95c2dDZVRFbjh6RWl4SjJvY3lnNXpjT0NRX1FWaU9IVDF4Z2pFNzFUeXRydzdJVGRERmR3a0lMSE1KcFFZMFdWNWwtTVkzTkFodmp3SFptNUZDUElZYlNnQVpRLVMtaUZFV2dFZ2VocmFJTFN4?oc=5)
+
+### 2026-12-22 17:03 UTC
+- **Event:** Vornado Realty Trust Data Breach Exposes SSNs and Financial Data - Claim Depot
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Claim Depot Report](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiYkNLWVpFMW1YdjVLQjBMcWE2YW1RMFM0YkE3dUtucXFxMmZzZ0x4N0lxZmRnb2RkUVhmcWtFdWNYaENMSkg5RDVPaERtd0JSaUItZ0FhU1UtMUYzYnp0amNLQ0w?oc=5)

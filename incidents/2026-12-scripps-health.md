@@ -36,10 +36,6 @@ Scripps Health Data Breach Exposes PII and PHI and Records Claim Depot
 
 - **California Department of Justice:** [SB-24 Data Breach Notice (sb24-634657)](https://oag.ca.gov/ecrime/databreach/reports/sb24-634657) (2026-12-17)
 
-## Summary
-
-Scripps Health Data Breach Exposes PII and PHI and Records Claim Depot
-
 ## Timeline
 
 ### 2026-12-22 16:51 UTC

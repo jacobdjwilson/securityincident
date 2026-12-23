@@ -186,7 +186,9 @@ function generateRssFeed(incidents) {
     const safeSummary = (inc.summary || '').replace(/]]>/g, ']]&gt;');
     let descriptionHtml = `<![CDATA[`;
     descriptionHtml += `<p><strong>Status:</strong> ${escapeXml(inc.status)}<br/>\n`;
-    descriptionHtml += `<strong>Target Domain:</strong> ${escapeXml(inc.domain)}<br/>\n`;
+    if (inc.domain) {
+      descriptionHtml += `<strong>Target Domain:</strong> ${escapeXml(inc.domain)}<br/>\n`;
+    }
     if (inc.threat_actor) {
       descriptionHtml += `<strong>Threat Actor:</strong> ${escapeXml(inc.threat_actor)}<br/>\n`;
     }
@@ -270,7 +272,9 @@ function generateJsonFeed(incidents) {
       const datePublished = inc.first_seen ? `${inc.first_seen}T00:00:00Z` : dateModified;
 
       let htmlContent = `<p><strong>Status:</strong> ${escapeXml(inc.status)}<br/>\n`;
-      htmlContent += `<strong>Target Domain:</strong> ${escapeXml(inc.domain)}<br/>\n`;
+      if (inc.domain) {
+        htmlContent += `<strong>Target Domain:</strong> ${escapeXml(inc.domain)}<br/>\n`;
+      }
       if (inc.industry) htmlContent += `<strong>Industry:</strong> ${escapeXml(inc.industry)}<br/>\n`;
       if (inc.incident_type) htmlContent += `<strong>Incident Type:</strong> ${escapeXml(inc.incident_type)}<br/>\n`;
       if (inc.threat_actor) htmlContent += `<strong>Threat Actor:</strong> ${escapeXml(inc.threat_actor)}<br/>\n`;
@@ -414,7 +418,6 @@ function computeTelemetryStats(incidents) {
     'State AG Breach Disclosures': 0,
     'SEC EDGAR Form 8-K': 0,
     'HHS OCR Healthcare Disclosures': 0,
-    'Dark Web Extortion Telemetry': 0,
     'Investigative Threat Telemetry': 0,
     'Technical Telemetry / Outage': 0
   };
@@ -468,9 +471,6 @@ function computeTelemetryStats(incidents) {
       if (allTags.includes('hhs-ocr')) {
         sourceCategoryCounts['HHS OCR Healthcare Disclosures']++;
       }
-    }
-    if (allTags.includes('extortion') || allTags.includes('ransomware-claim')) {
-      sourceCategoryCounts['Dark Web Extortion Telemetry']++;
     }
     if (indLower.includes('legal') || allTags.includes('legal') || allTags.includes('law')) {
       sectorCounts['legal']++;
@@ -621,7 +621,7 @@ function generateFeedCardHtml(inc) {
           <div class="feed-title-meta">
             <div class="feed-title-row">
               <a href="incidents/${inc.id}.html" class="feed-target-name">${inc.target}</a>
-              <span class="feed-target-domain" title="Primary target domain">${inc.domain}</span>
+              ${inc.domain ? `<span class="feed-target-domain" title="Primary target domain">${inc.domain}</span>` : ''}
             </div>
             <div class="feed-time-sub">
               <span class="feed-time"><i class="fa-regular fa-clock"></i> ${relTime}</span>
@@ -1022,7 +1022,9 @@ function generateStatusHtml(stats, pipelineStatus = {}, feedsConfig = []) {
       })) : []);
 
   function getFeedCategory(feed) {
-    if (feed.category) return feed.category;
+    if (feed.category) {
+      return feed.category === 'investigative' ? 'threat-intel' : feed.category;
+    }
     const t = (feed.type || '').toLowerCase();
     const id = (feed.id || '').toLowerCase();
     const verif = (feed.verification || '').toUpperCase();
@@ -1069,10 +1071,12 @@ function generateStatusHtml(stats, pipelineStatus = {}, feedsConfig = []) {
     media: feeds.filter(f => getFeedCategory(f) === 'media').length
   };
 
+  const activeCategoryCount = ['regulatory', 'government', 'threat-intel', 'extortion', 'media']
+    .filter(c => categoryCounts[c] > 0).length;
   const heroStatusText = allOperational
     ? `ALL ${feedCount} INGESTION PIPELINES OPERATIONAL`
     : `${operationalCount} OF ${feedCount} INGESTION PIPELINES OPERATIONAL`;
-  const heroDescText = `Automated continuous ingestion workflows poll ${feedCount} authoritative endpoints across federal statutory directories, state AG breach portals, sovereign agency directives, dark web extortion monitors, investigative threat labs, and verified news wires every 6 hours via GitHub Actions.`;
+  const heroDescText = `Automated continuous ingestion workflows poll ${feedCount} high-signal endpoints across federal statutory regulators, state AG breach portals, curated breach digests, investigative threat labs, and verified news wires every 6 hours via GitHub Actions.`;
 
   const feedsTableHtml = feeds.map(feed => {
     const endpointUrl = feed.endpoint || feed.url || '';
@@ -1153,8 +1157,8 @@ function generateStatusHtml(stats, pipelineStatus = {}, feedsConfig = []) {
     <div class="status-metrics-grid">
       <div class="sm-card">
         <span class="sm-label">Active Monitored Feeds</span>
-        <span class="sm-val text-cyan">${feedCount}</span>
-        <span class="sm-sub font-mono">5 Telemetry Authorities</span>
+        <span class="sm-val text-cyan">${operationalCount}</span>
+        <span class="sm-sub font-mono">${activeCategoryCount} Telemetry Authorities</span>
       </div>
       <div class="sm-card">
         <span class="sm-label">90-Day Rolling Dataset</span>
@@ -1188,18 +1192,18 @@ function generateStatusHtml(stats, pipelineStatus = {}, feedsConfig = []) {
       <div class="status-section-header">
         <div class="ssh-left">
           <h2 class="status-section-title"><i class="fa-solid fa-satellite-dish text-cyan"></i> Monitored Feeds &amp; Authoritative Endpoints</h2>
-          <span class="status-section-desc">Continuous automated polling targets across statutory directories, sovereign agency directives, dark web monitors, and threat intelligence wires.</span>
+          <span class="status-section-desc">Continuous automated polling targets across statutory regulators, curated direct-source breach digests, investigative threat labs, and verified news wires.</span>
         </div>
       </div>
 
       <div class="status-feed-controls">
         <div class="status-feed-filters" role="tablist" aria-label="Filter Monitored Feeds by Authority">
           <button type="button" class="status-feed-filter-btn active" data-category="ALL"><i class="fa-solid fa-list-check"></i> All Feeds <span class="sff-badge">${categoryCounts.ALL}</span></button>
-          <button type="button" class="status-feed-filter-btn" data-category="regulatory"><i class="fa-solid fa-landmark"></i> Statutory Regulators <span class="sff-badge">${categoryCounts.regulatory}</span></button>
-          <button type="button" class="status-feed-filter-btn" data-category="government"><i class="fa-solid fa-shield-halved"></i> Sovereign Directives <span class="sff-badge">${categoryCounts.government}</span></button>
-          <button type="button" class="status-feed-filter-btn" data-category="threat-intel"><i class="fa-solid fa-microscope"></i> Threat Intelligence <span class="sff-badge">${categoryCounts['threat-intel']}</span></button>
-          <button type="button" class="status-feed-filter-btn" data-category="extortion"><i class="fa-solid fa-bolt"></i> Extortion Monitors <span class="sff-badge">${categoryCounts.extortion}</span></button>
-          <button type="button" class="status-feed-filter-btn" data-category="media"><i class="fa-solid fa-newspaper"></i> News Wires <span class="sff-badge">${categoryCounts.media}</span></button>
+          ${categoryCounts.regulatory > 0 ? `<button type="button" class="status-feed-filter-btn" data-category="regulatory"><i class="fa-solid fa-landmark"></i> Statutory Regulators <span class="sff-badge">${categoryCounts.regulatory}</span></button>` : ''}
+          ${categoryCounts.government > 0 ? `<button type="button" class="status-feed-filter-btn" data-category="government"><i class="fa-solid fa-shield-halved"></i> Sovereign Directives <span class="sff-badge">${categoryCounts.government}</span></button>` : ''}
+          ${categoryCounts['threat-intel'] > 0 ? `<button type="button" class="status-feed-filter-btn" data-category="threat-intel"><i class="fa-solid fa-microscope"></i> Threat Intelligence <span class="sff-badge">${categoryCounts['threat-intel']}</span></button>` : ''}
+          ${categoryCounts.extortion > 0 ? `<button type="button" class="status-feed-filter-btn" data-category="extortion"><i class="fa-solid fa-bolt"></i> Extortion Monitors <span class="sff-badge">${categoryCounts.extortion}</span></button>` : ''}
+          ${categoryCounts.media > 0 ? `<button type="button" class="status-feed-filter-btn" data-category="media"><i class="fa-solid fa-newspaper"></i> News Wires <span class="sff-badge">${categoryCounts.media}</span></button>` : ''}
         </div>
         <div class="status-feed-search-wrap">
           <div class="sfs-input-box">
@@ -1239,12 +1243,12 @@ function generateStatusHtml(stats, pipelineStatus = {}, feedsConfig = []) {
         <div class="stage-card">
           <div class="stage-num font-mono">01</div>
           <h3 class="stage-title"><i class="fa-solid fa-cloud-arrow-down"></i> Multi-Source Polling</h3>
-          <p class="stage-desc">Polls SEC EDGAR EFTS API, California, Washington, and Oregon State AG breach portals, HHS OCR healthcare feeds, sovereign agency directives, and real-time ransomware leak feeds with HTTP ETag &amp; Last-Modified caching.</p>
+          <p class="stage-desc">Polls SEC EDGAR EFTS API, California, Washington, and Oregon State AG breach portals, HHS OCR healthcare feeds, UK ICO disclosures, Risky Business direct-source digests, and investigative RSS feeds with HTTP ETag caching.</p>
         </div>
         <div class="stage-card">
           <div class="stage-num font-mono">02</div>
           <h3 class="stage-title"><i class="fa-solid fa-dna"></i> Entity &amp; Vector Parsing</h3>
-          <p class="stage-desc">Disambiguates corporate entities, resolves official primary domains, extracts quantified affected record counts, and categorizes compromised data classes using standardized taxonomies.</p>
+          <p class="stage-desc">Uses event-scoped 45-day matching and strict noise filtering to disambiguate target entities, preserve verified domains without guessing, and extract quantified affected records and compromised data classes.</p>
         </div>
         <div class="stage-card">
           <div class="stage-num font-mono">03</div>
@@ -1259,7 +1263,7 @@ function generateStatusHtml(stats, pipelineStatus = {}, feedsConfig = []) {
         <div class="stage-card">
           <div class="stage-num font-mono">05</div>
           <h3 class="stage-title"><i class="fa-solid fa-arrows-split-up-and-left"></i> Forensic Reconciliation</h3>
-          <p class="stage-desc">Cross-checks downstream technical reporting against existing dossiers, updating impact quantification, newly filed SEC Form 8-K accessions, CISA KEV alerts, and containment milestones.</p>
+          <p class="stage-desc">Cross-checks downstream reporting against existing dossiers, updating impact quantification, newly filed SEC Form 8-K accessions, and official target disclosures without injecting boilerplate prose.</p>
         </div>
         <div class="stage-card">
           <div class="stage-num font-mono">06</div>
@@ -1879,16 +1883,8 @@ function generateFallbackBriefingHtml(inc) {
     : `Quantified victim population has not yet been formally disclosed in public filings.`;
 
   return `
-    <h2>Incident Overview</h2>
+    <h2>Summary</h2>
     <p>${escapeXml(inc.summary)}</p>
-    <p>This security event involves <strong>${escapeXml(inc.target)}</strong> (${escapeXml(inc.domain || 'domain undisclosed')}), categorized under <strong>${escapeXml(inc.industry || 'Commercial Enterprise')}</strong>. Observable incident classification indicates <strong>${escapeXml(inc.incident_type || 'Unauthorized Access & Infrastructure Exploitation')}</strong>.</p>
-
-    <h2>Compromised Assets &amp; Data Scope</h2>
-    <p>${dataScopeText} ${recordsText}</p>
-    ${inc.threat_actor && inc.threat_actor !== 'Unknown' && inc.threat_actor !== 'Unattributed' ? `<p><strong>Threat Actor Attribution:</strong> Activity corroborated with tactics associated with <strong>${escapeXml(inc.threat_actor)}</strong>.</p>` : ''}
-
-    <h2>Statutory Disclosures &amp; Compliance</h2>
-    <p>${filingsText}</p>
   `;
 }
 
@@ -1981,7 +1977,7 @@ function generateIncidentDetailHtml(inc) {
       <div class="detail-top">
         <div>
           <h1 class="detail-title">${inc.target}</h1>
-          <span class="card-domain" style="font-size: 0.95rem;">${inc.domain}</span>
+          ${inc.domain ? `<span class="card-domain" style="font-size: 0.95rem;">${inc.domain}</span>` : ''}
         </div>
         ${getStatusBadgeHtml(inc.status)}
       </div>
@@ -2329,31 +2325,26 @@ function generateAboutHtml(feedsCount = 25) {
         </ul>
       </div>
 
-      <h2>4. The Structured Dossier Architecture Standard</h2>
+      <h2>4. Fact-Only Dossier Standard (v2)</h2>
       <p>
-        Every incident tracked on <strong>securityincident.net</strong> is synthesized into a standardized, deep technical briefing dossier before the chronological timeline. Thin or single-paragraph dossiers are strictly prohibited:
+        Every incident dossier on <strong>securityincident.net</strong> follows a signal-first, zero-boilerplate format containing only verifiable facts grounded in primary sources. Generic narrative filler is prohibited and enforced by the automated validation gate (<code>scripts/validate.js</code>):
       </p>
 
       <div class="about-dossier-parts">
         <div class="about-dossier-part">
           <div class="adp-num">SECTION 01</div>
-          <h4><i class="fa-solid fa-shield-halved text-cyan"></i> Incident Overview</h4>
-          <p>Technical profile of the target entity, initial discovery vector, threat actor attribution, operational disruption scope, containment chronology, and active response efforts.</p>
+          <h4><i class="fa-solid fa-shield-halved text-cyan"></i> Summary</h4>
+          <p>Concise 1–2 sentence factual overview drawn directly from primary regulatory notices, official target disclosures, or investigative reporting.</p>
         </div>
         <div class="about-dossier-part">
           <div class="adp-num">SECTION 02</div>
-          <h4><i class="fa-solid fa-database text-confirmed"></i> Compromised Assets &amp; Scope</h4>
-          <p>Specific exposed infrastructure, compromised corporate directories, databases, and structured classifications of sensitive data types (SSNs, PHI, financial records, credentials, PII) along with quantified affected records.</p>
+          <h4><i class="fa-solid fa-scale-balanced text-developing"></i> Regulatory Filings (When Present)</h4>
+          <p>Statutory filings submitted to legal regulators (SEC Form 8-K Item 1.05, State AG portals, HHS OCR, UK ICO), kept strictly separate from non-statutory advisories and press coverage.</p>
         </div>
         <div class="about-dossier-part">
           <div class="adp-num">SECTION 03</div>
-          <h4><i class="fa-solid fa-scale-balanced text-developing"></i> Statutory Disclosures &amp; Directives</h4>
-          <p>Complete statutory filings submitted to federal, state, and international regulatory authorities (SEC Form 8-K Item 1.05, State AG portals, HHS OCR, UK ICO) or sovereign agency advisories (CISA KEV, UK NCSC) and vendor security bulletins.</p>
-        </div>
-        <div class="about-dossier-part">
-          <div class="adp-num">SECTION 04</div>
           <h4><i class="fa-solid fa-timeline text-cyan"></i> Milestone Timeline</h4>
-          <p>Chronological, verifiable progression of events where every milestone includes a verification tier badge, event timestamp, and direct public source URL.</p>
+          <p>Chronological, verifiable progression of events where every milestone carries a verification tier badge, UTC timestamp, and direct public source URL (never tracking redirects).</p>
         </div>
       </div>
 
@@ -2570,8 +2561,11 @@ async function build() {
   const statusHtml = generateStatusHtml(stats, pipelineStatus, feedsConfig);
   fs.writeFileSync(path.join(DIST_DIR, 'status.html'), statusHtml, 'utf-8');
 
-  // Generate about.html
-  const aboutHtml = generateAboutHtml(feedsConfig.length);
+  // Generate about.html using active operational feed count matching status.html & index.html
+  const activeFeedsCount = (pipelineStatus && Array.isArray(pipelineStatus.feeds) && pipelineStatus.feeds.length > 0)
+    ? pipelineStatus.feeds.filter(f => (f.status || 'operational').toLowerCase() === 'operational').length
+    : feedsConfig.filter(f => f.enabled !== false).length;
+  const aboutHtml = generateAboutHtml(activeFeedsCount);
   fs.writeFileSync(path.join(DIST_DIR, 'about.html'), aboutHtml, 'utf-8');
 
   // Output pipeline-status.json

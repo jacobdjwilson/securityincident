@@ -1,7 +1,7 @@
 ---
 id: 2026-12-polish-energy-giants
-target: Polish energy giants
-domain: polishenergygiants.com
+target: Orlen and Tauron (Poland)
+domain: ""
 status: ACKNOWLEDGED
 first_seen: 2026-12-18
 last_updated: 2026-12-18

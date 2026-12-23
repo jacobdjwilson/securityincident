@@ -17,10 +17,6 @@ tags:
 
 OhioHealth Data Breach Affects 3 Million Patients and Providers Claim Depot
 
-## Summary
-
-OhioHealth Data Breach Affects 3 Million Patients and Providers Claim Depot
-
 ## Timeline
 
 ### 2026-12-22 17:42 UTC

@@ -38,14 +38,6 @@ Washington State Attorney General formal data breach disclosure notice filed by 
 
 - **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA32435)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA32435.pdf) (2025-02-24)
 
-## Summary
-
-Washington State Attorney General formal data breach disclosure notice filed by DISA Global Solutions affecting 29,481 residents.
-
-## Regulatory Filings
-
-- **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA32435)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA32435.pdf) (2025-02-24)
-
 ## Timeline
 
 ### 2025-02-24 16:30 UTC

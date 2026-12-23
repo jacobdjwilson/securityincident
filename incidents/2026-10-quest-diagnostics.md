@@ -89,33 +89,6 @@ Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by Quest Di
 - **SEC:** [Form 8-K Item 8.01](https://www.sec.gov/Archives/edgar/data/1022079/000094787126000941/0000947871-26-000941-index.htm) (2026-10-22)
 - **California Department of Justice:** [SB-24 Data Breach Notice (sb24-634693)](https://oag.ca.gov/ecrime/databreach/reports/sb24-634693) (2026-12-18)
 
-## Summary
-
-Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by Quest Diagnostics.
-
-## Regulatory Filings
-
-- **SEC:** [Form 8-K Item 8.01](https://www.sec.gov/Archives/edgar/data/1022079/000094787126000941/0000947871-26-000941-index.htm) (2026-10-22)
-- **California Department of Justice:** [SB-24 Data Breach Notice (sb24-634693)](https://oag.ca.gov/ecrime/databreach/reports/sb24-634693) (2026-12-18)
-
-## Summary
-
-Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by Quest Diagnostics.
-
-## Regulatory Filings
-
-- **SEC:** [Form 8-K Item 8.01](https://www.sec.gov/Archives/edgar/data/1022079/000094787126000941/0000947871-26-000941-index.htm) (2026-10-22)
-- **California Department of Justice:** [SB-24 Data Breach Notice (sb24-634693)](https://oag.ca.gov/ecrime/databreach/reports/sb24-634693) (2026-12-18)
-
-## Summary
-
-Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by Quest Diagnostics.
-
-## Regulatory Filings
-
-- **SEC:** [Form 8-K Item 8.01](https://www.sec.gov/Archives/edgar/data/1022079/000094787126000941/0000947871-26-000941-index.htm) (2026-10-22)
-- **California Department of Justice:** [SB-24 Data Breach Notice (sb24-634693)](https://oag.ca.gov/ecrime/databreach/reports/sb24-634693) (2026-12-18)
-
 ## Timeline
 
 ### 2026-12-21 16:15 UTC

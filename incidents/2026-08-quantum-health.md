@@ -61,15 +61,6 @@ Washington State Attorney General formal data breach disclosure notice filed by 
 - **Washington State Office of the Attorney General:** [RCW 19.255 Data Breach Notice (BreachA42356)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA42356.pdf)
 - **Washington Attorney General:** [RCW 19.255 Data Breach Notice (BreachA43518)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43518.pdf) (2026-10-27)
 
-## Summary
-
-Washington State Attorney General formal data breach disclosure notice filed by Quantum Health affecting 5909 residents.
-
-## Regulatory Filings
-
-- **State of California Department of Justice:** [SB-24 Data Breach Notice (sb24-628342)](https://oag.ca.gov/ecrime/databreach/reports/sb24-628342)
-- **Washington State Office of the Attorney General:** [RCW 19.255 Data Breach Notice (BreachA42356)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA42356.pdf)
-
 ## Timeline
 
 ### 2026-12-01 14:12 UTC

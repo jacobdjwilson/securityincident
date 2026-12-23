@@ -1,7 +1,7 @@
 ---
 id: 2026-12-japanese-opposition-party
-target: Japanese opposition party
-domain: japaneseoppositionparty.com
+target: Democratic Party for the People (Japan)
+domain: ""
 status: DEVELOPING
 first_seen: 2026-12-09
 last_updated: 2026-12-09

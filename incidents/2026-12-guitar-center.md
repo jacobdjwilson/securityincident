@@ -24,10 +24,6 @@ compromised_data:
 
 The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired, according to notifications.
 
-## Summary
-
-The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired, according to notifications.
-
 ## Timeline
 
 ### 2026-12-22 18:51 UTC
