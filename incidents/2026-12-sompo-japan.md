@@ -4,7 +4,7 @@ target: Sompo Japan
 domain: sompo-japan.co.jp
 status: ACKNOWLEDGED
 first_seen: 2026-12-23
-last_updated: 2026-12-23
+last_updated: 2026-12-24
 threat_actor: null
 summary: "Intelligent CISO reports: Sompo Japan Insurance is investigating the
   potential exposure of millions of customer records following a cybersecurity
@@ -38,3 +38,8 @@ Intelligent CISO reports: Sompo Japan Insurance is investigating the potential e
 - **Event:** Mainstream Media Pickup: Sompo Japan Insurance reports massive data breach involving third-party provider - SC Media
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [SC Media Report](https://news.google.com/rss/articles/CBMirwFBVV95cUxPRnZiWTR5a0pGV0ZmS09OU05hSENGSlRXR1Y1TUloWmJuZkhtQ1VpdlNhTVJPSHlndzZ6N2sxUXpQZGVjaTZrNGhhUHR2b09qQXhIcHBOM1BXMUxTM3lvMG43Yi11QWtBVjJkTGhQSVgxRE9uTG9FOW9kRHhPMEZSTklBQURSZGNra3pFbloyNU1XQTNUdTVyS3lJTG0xTm9SY2U4TVhvcXUwSDI2eHlr?oc=5)
+
+### 2026-12-24 04:55 UTC
+- **Event:** Mainstream Media Pickup: Japan: Sompo Japan Insurance reports major data breach - Asia Insurance Review
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Asia Insurance Review Report](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdFg4cGVoYXE4SmtpTlpzdmNYV3pSVFRTdEVoRk96Qzh6NG5PUGdudHVPdWFKNTN2UHNSR1Vmb0tZWDI5cUU3R1FLQXZGQUV2MTJRY1hocEJMZ20yS3BFT0ZQU2R2WmdSVjA2V3dqdVVabjc1QXJOWW1vNll1ZWI0YmRsLXJ1S2VNWlZNVjNjRm5pYkhkejhYcUlHQ0tOR1ZJYzBCcURVblZKTGtPTV9uMUxhcEF0VnFtSlBLS3RRVWNtUFVILVUxckk2aUh0N2dlNVhtUGFR?oc=5)

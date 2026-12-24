@@ -4,7 +4,7 @@ target: Guitar Center
 domain: guitarcenter.com
 status: CONFIRMED
 first_seen: 2026-12-15
-last_updated: 2026-12-23
+last_updated: 2026-12-24
 threat_actor: null
 summary: The California-based company filed breach notifications in four states
   telling victims that it suffered a cyberattack on its e-commerce system on
@@ -65,3 +65,8 @@ The California-based company filed breach notifications in four states telling v
 - **Event:** Mainstream Media Pickup: Guitar Center Data Breach: Card Numbers Taken, What to Do - Digital Boom
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Digital Boom Report](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGZ0xIRjU0RWRvQUpDNmtUY0JjamJpSkt0U3AzYlN3QXVucWJBdDhEcFRQa2pXTVdEOExrU1J6NWEyZkpOdkFlX1B0cFhwaFhmMjZFSFgzTW13ZnNkRjFrWTUxbGVzdzA?oc=5)
+
+### 2026-12-24 04:03 UTC
+- **Event:** Mainstream Media Pickup: Guitar Center Breach: 4.3M Customers’ Card Data Stolen - shattered.io
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [shattered.io Report](https://news.google.com/rss/articles/CBMijAFBVV95cUxONVRIZDR4MkpQRmN6WXk2SmJiVnE1R3dJbGlqVmo1QkpZNlU3OGJtRU81MzZOd19maFYyUXJtWnIzTFY0Q1lXa3lLc1FfRWtxdHZhakV0NjdLNkw1emxWVVZSaE5kemNGazN0RUNOeG9IRjJoV0lQbF9mMlJndndXUG5xbVd3dUVNZEo3aQ?oc=5)

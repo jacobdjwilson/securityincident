@@ -4,7 +4,7 @@ target: 1Password
 domain: 1password.com
 status: DEVELOPING
 first_seen: 2026-11-25
-last_updated: 2026-12-21
+last_updated: 2026-12-24
 threat_actor: null
 summary: "Dave Barr reports: Malicious code sent through one employee’s
   corporate GitHub account made 1Password’s own backend services download
@@ -15,6 +15,7 @@ tags:
   - developing
   - threat-intel
   - media-pickup
+  - general-media
 compromised_data:
   - Authentication Credentials
 ---
@@ -74,3 +75,8 @@ Dave Barr reports: Malicious code sent through one employee’s corporate GitHub
 - **Event:** 1Password says a hacker used an employee’s GitHub account to take customer data
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [DataBreaches.net Report](https://databreaches.net/2026/11/25/1password-says-a-hacker-used-an-employees-github-account-to-take-customer-data/)
+
+### 2026-12-24 01:15 UTC
+- **Event:** Mainstream Media Pickup: Fake coding challenge breached a 1Password Linux workstation - TechRadar
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [TechRadar Report](https://news.google.com/rss/articles/CBMikAJBVV95cUxPdUc5LU5ibHZkaV9ITUFUUTRhS0UxXzBIUDQ2NmVKSFNVNlZYTWc1YkVZcDFZOU83djVjQkNQYjFFSF9BRVBxUFgxRk1DT1dibFRia1J2bFFqOHdiUW1pclVmWDh6OG1QNm5DRElOZGIzbGZYdTBWWkdPdHNrYnh0YXNnOEw5LXgzMk8yU08ycUdwOEJzcVEyLThOaElhX2pVRHlVQTgxN0FCVW14TDNxdWdHdGRmZkhheC05T29JaHFuTXc4SDk2WTRkdWpNUnNKOGRhWWhPVTdDSG8wSVdrMlFYQ2J0aUNILWNBbEVzUmplT2hqUFEwUXFfR1ZYWncxZ1Z0Sjlnd04xMGVBbTdxdA?oc=5)

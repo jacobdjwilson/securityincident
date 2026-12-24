@@ -16,6 +16,7 @@ tags:
   - threat-intel
   - developing
   - media-pickup
+  - general-media
 regulatory_filings:
   - regulator: SEC
     form: Form 8-K Item 8.01
@@ -91,3 +92,8 @@ Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by Voya Fin
 - **Event:** Financial services giant Voya discloses data breach affecting advisors
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/)
+
+### 2026-12-23 23:39 UTC
+- **Event:** Mainstream Media Pickup: Voya Financial discloses data breach affecting thousands of advisors - SC Media
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [SC Media Report](https://news.google.com/rss/articles/CBMinwFBVV95cUxPU0V1YVdtaFdZVGI2TEdJZHVRcGFLWm9USzlTTTlBVllvT1hhLV9kZE9Ba1VkR3FoS0pvMUdVNHA1OGNJc1NFVUhYOVJZNGgxY2JpVG9rWWNreGp1U0htSmFZSmJPak5KY0IyUkZua25mMWE4NUFxOHJhWXNjaFFrNjlOZ1BNOFE2LXBPZjVhQ1dpMGNZYVpKd09rOW5yUWs?oc=5)

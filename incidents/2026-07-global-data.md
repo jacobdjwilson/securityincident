@@ -4,7 +4,7 @@ target: Global Data
 domain: globaldata.com
 status: CONFIRMED
 first_seen: 2026-07-29
-last_updated: 2026-12-22
+last_updated: 2026-12-24
 threat_actor: null
 summary: Healthcare data breach disclosure submitted to federal regulators by
   Global Data.
@@ -15,6 +15,7 @@ tags:
   - confirmed
   - general-media
   - developing
+  - media-pickup
 industry: Healthcare
 incident_type: Protected Health Information (PHI) Breach
 compromised_data:
@@ -49,3 +50,8 @@ Healthcare data breach disclosure submitted to federal regulators by Global Data
 - **Event:** What's Yotpo, the company at the centre of a wide-reaching global data breach? - CBC
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [CBC Report](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5aUJlb1NwV1RGV0hLMDdGRG9uWkFuZ252REduNUpQS3lsMEduN3o3MFM5VEozRzRYYlJwZTRoUDh4emxzMDEzT2FpOGJJZHZ5ZmNQSElsVHFmeXBvNTEtVU5kYlU4OWVo?oc=5)
+
+### 2026-12-24 06:00 UTC
+- **Event:** Mainstream Media Pickup: Global data breach snares some of the world’s biggest brands - The Star
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Star Report](https://news.google.com/rss/articles/CBMisgFBVV95cUxNSlhfTFZOLWxqMl9ISG84cnVEbHFEYkcxdEdjSzBPTUxzc2dNSHZNZi0yUDdTbmVLVngtSjBmZlNndjdGV3JzcjJPckc4VC03blV6UFE0Vmdmb0o2a3I5UnkxZlcwWF9NcVRiY3YtMjhQOGhDX2RTSmJ1QVVadlAxLTMteTJaaXdQaVFkYWJnLWtDZXY4ZlQ5SENYaGV2RmNsRld2NHlKTEZKVVFQVU5YSFdn?oc=5)
