@@ -4,7 +4,7 @@ target: Quest Diagnostics
 domain: questdiagnostics.com
 status: CONFIRMED
 first_seen: 2026-10-22
-last_updated: 2026-12-23
+last_updated: 2026-12-24
 threat_actor: null
 summary: Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by
   Quest Diagnostics.
@@ -155,3 +155,8 @@ Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by Quest Di
 - **Event:** Mainstream Media Pickup: More than 212,000 Texans affected by Quest Diagnostics data breach: What we know - KHOU
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [KHOU Report](https://news.google.com/rss/articles/CBMivwFBVV95cUxQQm1sVmhXRzl1VHp1aGVWUlR1d2JmaVd5alNaSHJlc2NaODBKWWhjcXd2Zkp6cGEzZ0x4TnZTUV8zOFNHMEhrR0U4TzJ3ZGtpU2hyV0pMbTRscU5DRjloNDI3S283VEFrSVBxTHQ4Y05pUFlhYmdEVzJ2OUNMaUdLdTBTRjBoX1pUMFJEeURRb2NGNzY5MFVtSUk5dUhWem5tRFh6QzBmNjFDM0tDQmEtZS1hOGJPbUZCem94V2ZoYw?oc=5)
+
+### 2026-12-24 20:21 UTC
+- **Event:** Mainstream Media Pickup: Quest Diagnostics Breach Exposes Data of 212,000 Texans, 2.45 Million Nationwide - Hoodline
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Hoodline Report](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSnRsSFdUQ2JRMzJudmZ2WGxOeGpCUllLU2tqT3ZoYldoZDIzbEZtaW5VbW1TdGhBc0JsTVBGUnBFLXU1VU44ZnllWjhaaHA2OVhPdnlSSTE0TFJGSGdaWlc5cEdxcUZKUXROXzNlbzE5dElPSWJpeGVBUFFlbC1sZW5OU0ZPTlZxbHRySEJnNUpmV3hMa0FRbmEtMXpDWFotQ08tcDcwWU9NdnJZcGc?oc=5)
