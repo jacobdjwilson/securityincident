@@ -69,3 +69,8 @@ Australian retail giant Woolworths reported $180 million in sales losses after a
 - **Event:** Press Coverage: Woolworths Cyber-Attack Exposes Personal Information of 14 Million Australians
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Infosecurity Magazine Report](https://www.infosecurity-magazine.com/news/woolworths-attack-personal/)
+
+### 2026-12-08 11:30 UTC
+- **Event:** Press Coverage: Woolworths Australia Website Offline Following Suspected Cyber Incident
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Infosecurity Magazine Report](https://www.infosecurity-magazine.com/news/woolworths-australia-website/)

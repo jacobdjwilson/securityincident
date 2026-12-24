@@ -11,6 +11,7 @@ summary: Lawsuits filed after CNY Fertility says data breach may put patients'
 tags:
   - general-media
   - developing
+  - media-pickup
 ---
 
 ## Summary
@@ -23,3 +24,8 @@ Lawsuits filed after CNY Fertility says data breach may put patients' informatio
 - **Event:** Lawsuits filed after CNY Fertility says data breach may put patients' information at risk - WSTM
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [WSTM Report](https://news.google.com/rss/articles/CBMivwFBVV95cUxNTmRmWnNMdFJCUVMxNmt1LUNhVmQ2clB4LU9fZmxhTWI5OUZZZlRuVU5qYVFLNEdzdzhnaThPNnhKUnRmYllIUWR0WkMzdjdXZ2ZXWkttdTZQdGFyejZqLUZIOXJnUThtNmc3SHBZMmRTRUJpU2lxLTdseVd6VDZidjJ2bWZ3TWU5al83T0ZQMlNkZWxra1ZBaU5OazhsT2d3WGFFbW42WkcxZDhQR2Q2eTNIRGkzb3VaQWNzQWwxcw?oc=5)
+
+### 2026-12-23 22:43 UTC
+- **Event:** Mainstream Media Pickup: Experts give warnings after CNY Fertility reveals November data breach - WSTM
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [WSTM Report](https://news.google.com/rss/articles/CBMixAFBVV95cUxOcUhfb3Y1aUFnNWpXaURPQnRLWERCcTlic3VFRVZXb25rR191OWJCZkRiaTlBTVFvOXp5VEd1YTFxbEc2RUNYaXBXVGRlLTI3TjI1WEFOeDdlNjd5V0NLc3kycWIyUUFlSHFWMW9WYlhHSnRJWXA0ZXByTGVLbHVXNkJHNXZqdXo0ekFyOGhjclJ3Q0NIQ29Uck54aS1UYi1NRmIxa041N3hYTHpmcnRJSmh3VnFVaDlhaVdLNEo1d0NDcmt2?oc=5)

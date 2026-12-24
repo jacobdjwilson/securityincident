@@ -33,3 +33,8 @@ Intelligent CISO reports: Sompo Japan Insurance is investigating the potential e
 - **Event:** Mainstream Media Pickup: Sompo Japan warns of potential data breach affecting 27.6 million customer records - Intelligent CISO
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Intelligent CISO Report](https://news.google.com/rss/articles/CBMixAFBVV95cUxQOElZbEJManJuTFhZX2h0ZmRFMWFudmJMQWlzTWlZZmxqeDFEbHkweUFIZU10TmlsQ0c0MXlUOGcxWTZ1b2g3al85STVoVk05d1NMbENHcjVkN1NiaUhvc3dUaTVQMkdkVW15R0lCMS1hMmxaWFktM2RLUTFxRnM2UW11RFNSNHVyQjQyZWpoZHBYMm1uU0IzODBuOXlBd245UjF0bkJ3ejZneU9ucVViUmZIWEcwNnRaNTRpa3NoUGtvYWRP?oc=5)
+
+### 2026-12-23 13:40 UTC
+- **Event:** Mainstream Media Pickup: Sompo Japan Insurance reports massive data breach involving third-party provider - SC Media
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [SC Media Report](https://news.google.com/rss/articles/CBMirwFBVV95cUxPRnZiWTR5a0pGV0ZmS09OU05hSENGSlRXR1Y1TUloWmJuZkhtQ1VpdlNhTVJPSHlndzZ6N2sxUXpQZGVjaTZrNGhhUHR2b09qQXhIcHBOM1BXMUxTM3lvMG43Yi11QWtBVjJkTGhQSVgxRE9uTG9FOW9kRHhPMEZSTklBQURSZGNra3pFbloyNU1XQTNUdTVyS3lJTG0xTm9SY2U4TVhvcXUwSDI2eHlr?oc=5)
