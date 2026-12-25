@@ -160,3 +160,8 @@ Official SEC Form 8-K Item 8.01 cybersecurity event disclosure filed by Quest Di
 - **Event:** Mainstream Media Pickup: Quest Diagnostics Breach Exposes Data of 212,000 Texans, 2.45 Million Nationwide - Hoodline
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Hoodline Report](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSnRsSFdUQ2JRMzJudmZ2WGxOeGpCUllLU2tqT3ZoYldoZDIzbEZtaW5VbW1TdGhBc0JsTVBGUnBFLXU1VU44ZnllWjhaaHA2OVhPdnlSSTE0TFJGSGdaWlc5cEdxcUZKUXROXzNlbzE5dElPSWJpeGVBUFFlbC1sZW5OU0ZPTlZxbHRySEJnNUpmV3hMa0FRbmEtMXpDWFotQ08tcDcwWU9NdnJZcGc?oc=5)
+
+### 2026-12-23 23:02 UTC
+- **Event:** Mainstream Media Pickup: Quest Diagnostics data breach may expose personal information of 212K Texans - KHOU
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [KHOU Report](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVGx3SUdCbFR5OEFqRHdESlROQzRNVnVLdDNhS0t5WkFtYzhqZVFIYWVUZmNuWXJid011a3Zfb2FESmlvTTFWR0JRXzk4V3RhOUwtbzl2UzRNS0h6cUIzSTFZNUprN1lrMl80Uk5UN1hOYlFGTEFiOG5JSVFFd3ZuUXpNTG5abUs3eGd6TmJYaE1PcldESWxOYUo5UzVDajE3U2FfZlk0eHJSbzM0WjZRMEVFVFA3YWlqXzFHMHY3R0lhZ2ItRjhYX051OWNpaXZZR0ZSM2l1MXAxcTh1cDdrWXJxWQ?oc=5)

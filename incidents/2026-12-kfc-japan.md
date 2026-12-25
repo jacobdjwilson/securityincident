@@ -52,3 +52,8 @@ KFC Japan warns of data breach potentially affecting 17.45 million customers Cyb
 - **Event:** Mainstream Media Pickup: KFC Japan Discloses Data Breach as App With 17.45M Users Is Exposed - Arageek
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Arageek Report](https://news.google.com/rss/articles/CBMiowFBVV95cUxPbTNDNmhDdmRrYTZ5eDA2WUZFbFlYV0M4aG13eFgwMkdnQTBZUG9EdUhsUjNQY0Q4R243UHN4M1Jmdkg2NGJ0X29Xak5VSnllcDRheExPc3dTVHFTdjYtTUctcGhpVzdfbEtxdkd3UFJjVV8yS1VyNzJGa1dIQlo1VVlfb3BfVERzdXdxQlBCTHV5cnJ5bWU3aDBNZEZCLUpQUnhz?oc=5)
+
+### 2026-12-24 23:50 UTC
+- **Event:** Mainstream Media Pickup: KFC Japan data breach puts up to 17.45 million app members' details at risk - Startup Fortune
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Startup Fortune Report](https://news.google.com/rss/articles/CBMiowFBVV95cUxNYmFHQTBZMDRwWUN4VzBNQ1NjbXBfeVZvWmlRcDc4NUROSjNvZkJha1FsQ2hRWm9GbFdJT2RFbEVxZy15VzdEY1R4WThKWHRVVW5TQ2ZnbVZXNEMtUnFMdWh0UnJId3M4Z3lsN0lGd3JvbGdEWWViYlJ2ZE1ZWDEwbkJxVncwUWRiakpvZ19BUGd3cmFISGU0Uk5rZVk3NjhSLW9N?oc=5)

@@ -4,7 +4,7 @@ target: Navient
 domain: navient.com
 status: CONFIRMED
 first_seen: 2026-07-02
-last_updated: 2026-07-02
+last_updated: 2026-12-24
 threat_actor: Unknown / Unattributed
 summary: Student loan servicer Navient disclosed a third-party ransomware attack
   affecting legal service provider systems containing Navient corporate data.
@@ -14,6 +14,8 @@ tags:
   - third-party
   - financial
   - confirmed
+  - general-media
+  - developing
 industry: Legal
 incident_type: Ransomware Extortion
 affected_records: null
@@ -86,3 +88,8 @@ Student loan servicer Navient disclosed a third-party ransomware attack affectin
 - **Event:** SEC Form 8-K Item 1.05 Filing: Navient discloses ransomware breach at third-party law firm impacting company data.
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [SEC EDGAR 8-K Item 1.05 (Adsh 0001140361-26-027441)](https://www.sec.gov/Archives/edgar/data/1593538/000114036126027441/0001140361-26-027441-index.htm)
+
+### 2026-12-24 22:31 UTC
+- **Event:** Navient claimed to have been hit by data breach (NAVI) - Seeking Alpha
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Seeking Alpha Report](https://news.google.com/rss/articles/CBMijgFBVV95cUxNNFB5WDRQN2RoT2FUdWp5ZG03bUJVYUV6N0h6c2p6ZGpqYUdmQ2RkUURreXI0TG1OVUk3YmJaZlpqQmN6SUhxeGZGNU5aOEVNQ3ZoQ18wN29FeGpsU1JoX0hzUHd4N0U4eE1yS3ZBZVRGQ1FOTlVfSnk2NU9fb0taRTFQWHN2RVdpZU1zaGV3?oc=5)

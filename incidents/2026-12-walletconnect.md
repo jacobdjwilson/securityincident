@@ -11,6 +11,8 @@ summary: WalletConnect confirms data breach exposed some users’ personal detai
 tags:
   - general-media
   - confirmed
+  - developing
+  - media-pickup
 ---
 
 ## Summary
@@ -23,3 +25,8 @@ WalletConnect confirms data breach exposed some users’ personal details Crypto
 - **Event:** WalletConnect confirms data breach exposed some users’ personal details - Crypto Briefing
 - **Verification:** CONFIRMED BY TARGET
 - **Source:** [Crypto Briefing Report](https://news.google.com/rss/articles/CBMigAFBVV95cUxOcHVXVVZJUGRIYU1YcDhPaU1BSlNoaFNGdF90S2V1aTcyMzFfa2M1NUNPbkU2cTR2ZkhGTmFXT2V0a3B2TmNqOFBGdkwycjVKV3hWZFExaDRYMVM5emFzTmlTMHYwa25MT25YeHROa1FqNldpLWZVclRLeXR4Q3BMUA?oc=5)
+
+### 2026-12-24 20:18 UTC
+- **Event:** Mainstream Media Pickup: WalletConnect breach exposes Pay user and dashboard data - Crypto News
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Crypto News Report](https://news.google.com/rss/articles/CBMic0FVX3lxTFBsN0w3eU9Sb0VLeWR2MFdLcVh0cWozZjJOZk1BTHpicXVxT1JCRmhJZnA1U191dnkzSGtIa2JnUkRQekFHYWoxdW1ORERwUVdsZ1d4THFVRGVTNXh1SVRjTGZMQno3a0ZSNEVtaVZseVhISzQ?oc=5)

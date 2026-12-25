@@ -13,6 +13,7 @@ summary: PaperCut has warned that threat actors are actively exploiting multiple
 tags:
   - threat-intel
   - developing
+  - media-pickup
 ---
 
 ## Summary
@@ -25,3 +26,8 @@ PaperCut has warned that threat actors are actively exploiting multiple zero-day
 - **Event:** PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html)
+
+### 2026-12-24 13:02 UTC
+- **Event:** Press Coverage: PaperCut NG, MF servers targeted in AI-assisted zero-day attacks
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/)
