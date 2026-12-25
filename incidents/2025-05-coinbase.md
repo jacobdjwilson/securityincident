@@ -4,7 +4,7 @@ target: Coinbase
 domain: coinbase.com
 status: CONFIRMED
 first_seen: 2025-05-15
-last_updated: 2026-12-21
+last_updated: 2026-12-25
 threat_actor: null
 summary: Official SEC Form 8-K Item 1.05 disclosure filed by Coinbase regarding
   a material cybersecurity incident.
@@ -175,3 +175,8 @@ Official SEC Form 8-K Item 1.05 disclosure filed by Coinbase regarding a materia
 - **Event:** SEC Form 8-K Item 1.05 Disclosure
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [SEC EDGAR 8-K Filing (0001679788-25-000094)](https://www.sec.gov/Archives/edgar/data/1679788/000167978825000094/0001679788-25-000094-index.htm)
+
+### 2026-12-25 17:19 UTC
+- **Event:** Press Coverage: Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html)

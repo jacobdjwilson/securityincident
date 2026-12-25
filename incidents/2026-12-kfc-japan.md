@@ -62,3 +62,8 @@ KFC Japan warns of data breach potentially affecting 17.45 million customers Cyb
 - **Event:** Mainstream Media Pickup: KFC Japan warns of possible data breach affecting up to 17 million app members - Pasquale Pillitteri
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Pasquale Pillitteri Report](https://news.google.com/rss/articles/CBMikgFBVV95cUxPOE53eC1tWVFZVlV1ejZiNjVKQ18wRzZEeHcycVJUSWtZNXdPbFE3dGNLY0R0V3locDlqY1ZuSHl0SHl6c014X2NIcDdINlJfVWZvTW01TjB0LXdNMFVzYlhJZ045aEI2aUc0c052dHVqdlQ3RzI3c01namV2VG5ldWtERldjOUtNdElYMEF5MC1nZw?oc=5)
+
+### 2026-12-25 18:38 UTC
+- **Event:** Mainstream Media Pickup: KFC Japan warns breach of third-party cloud vendor may expose up to 17.45 million customer records - CEO Economy
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [CEO Economy Report](https://news.google.com/rss/articles/CBMiowFBVV95cUxOYjBUbkhIS1I4b1dZcTdCTlpkQ3R1OHVzalc4akhKWG5icmItR2JFUm0wZ1BlZDVNVDFra0preE1MTEJnbFFGajdzWW5qMGR5ZDBmcWpCYlhuQUJvVS1rUjNLaVNWTW5faW5ZZEk5eDVxZnBtZVdpaU1HaFFwZE1ieU1UdU01bmZRTXNYYUtHVnR4b0Z6SnNFWVRmNGE3SkVvOE9N?oc=5)

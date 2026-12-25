@@ -4,7 +4,7 @@ target: WalletConnect
 domain: ""
 status: CONFIRMED
 first_seen: 2026-12-24
-last_updated: 2026-12-24
+last_updated: 2026-12-25
 threat_actor: null
 summary: WalletConnect confirms data breach exposed some users’ personal details
   Crypto Briefing
@@ -30,3 +30,13 @@ WalletConnect confirms data breach exposed some users’ personal details Crypto
 - **Event:** Mainstream Media Pickup: WalletConnect breach exposes Pay user and dashboard data - Crypto News
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Crypto News Report](https://news.google.com/rss/articles/CBMic0FVX3lxTFBsN0w3eU9Sb0VLeWR2MFdLcVh0cWozZjJOZk1BTHpicXVxT1JCRmhJZnA1U191dnkzSGtIa2JnUkRQekFHYWoxdW1ORERwUVdsZ1d4THFVRGVTNXh1SVRjTGZMQno3a0ZSNEVtaVZseVhISzQ?oc=5)
+
+### 2026-12-25 13:30 UTC
+- **Event:** Mainstream Media Pickup: WalletConnect Reports User Data Breach - ForkLog
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [ForkLog Report](https://news.google.com/rss/articles/CBMib0FVX3lxTE1YdU1RcG9jbXpNdzVtUDJoQk4ya1FjY0RNeWhwclBEZWNvYkpEbU9TTVlxeGNSMWRVa29meU1XV2VwaEt2V09xTUo3S3A0d1VHcmlKYklSNEFjaFNqelRNMjA1TlBkTGdkUi1QaGhGcw?oc=5)
+
+### 2026-12-25 12:45 UTC
+- **Event:** Mainstream Media Pickup: Shiba Inu (SHIB) Holders on Alert Amid WalletConnect Data Leak: What Happened? - TradingView
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [TradingView Report](https://news.google.com/rss/articles/CBMizAFBVV95cUxPM1Bpb1RnS19tbDIxVW1KUWpNZ1hQamIzQXAxak1uZ2k0WWxzU1ZRQlRMNzczMHlzZXkzUTlWYTdZX1pqbFNLcFNmTzlXYVZtNER1OUk1djNnaUpqenY4d1ZCSjRDME9NeDdQYlByZ1J4SDlTTlJPcGhKOHBUMVY5cXRyOEhqaVZibm9GUnNsUktobzljSERPTHpXN1dkOTRzZjhRMWF5YlB3bDk5VV9WcThRMFJYT1lac1pENzBrV21rZ1A5SndnZkxYelI?oc=5)
