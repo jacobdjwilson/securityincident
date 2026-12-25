@@ -42,3 +42,8 @@ Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 m
 - **Event:** Mainstream Media Pickup: Singapore Healthcare Breach: Attackers Accessed Data of 1.1 Million People
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Security Affairs Report](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRFlNU3lCdmFQbE1Jc0tNNlBaWllyZzZZMHNNNm11SWFzZUNfRTRiQURHNFJLNk8zaE8ydlBKcXBZRUw1MXNCYXhUNzdMamxEamtlak9PcDBkRThWTkxpQlRZMmNDeTAwMWpmODI5MDVfd1lTS21IaTZIa1BMd09mYnpwMHpWU0l6Q0NHUjgtQ2xzR2ZNbzd1eGhScVBqXy1wNWtWbE91a2R5M0VUMVBWS0hjejEyX2JNX1V2c2J6R2lTMlnSAcgBQVVfeXFMTjJfTHVUT1p3V09kT094bFlfSF82SW5lcWc5UkFmLTRuLTBlSVFOOGNOWUFiTlNsTlkwb3gyaHJoQS13T2JaZWxXdHpzZi1GX0JJVGVxa0xtdTdPOFctcUhTR1RyQk5JOXhMbUJqMzgzWWRSVXdQdGFzalpRQ1FVRGs1cnNnWEtCRkpZNkpiTW5XU3ZEamN5SEUzX214RmVFdURGWlF1RjBUeGV2ZjJVX08ycTBCeVBFeWZTUUFVakZGU3U2Sjg5TVY?oc=5)
+
+### 2026-12-25 05:25 UTC
+- **Event:** Mainstream Media Pickup: Singapore healthcare group NHG Health discloses data breach exposing 1.1 million people's records - CEO Economy
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [CEO Economy Report](https://news.google.com/rss/articles/CBMiowFBVV95cUxQVjhtMi1NWjZQQzBfSUs4S01OQ3BsOEloTFJScG1kTG44MjBSZDZPREEwVmE5Z0dYaUp1ZmNWazhNckd3cHg4VV8yZ0JLMlpkU3JRUW53RmJMNEIybE5HLTFvaWYzc1ZHZDY5dlBjYUJNUy1nMHI1ZDRRM3NWYVFaY1dRdWpNbHRiYUZqLVl6d1ZUMVBZS0E5c3VxNzR5U2I0S2pV?oc=5)

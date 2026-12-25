@@ -4,7 +4,7 @@ target: KFC Japan
 domain: ""
 status: DEVELOPING
 first_seen: 2026-12-24
-last_updated: 2026-12-24
+last_updated: 2026-12-25
 threat_actor: null
 summary: KFC Japan warns of data breach potentially affecting 17.45 million
   customers CyberInsider
@@ -57,3 +57,8 @@ KFC Japan warns of data breach potentially affecting 17.45 million customers Cyb
 - **Event:** Mainstream Media Pickup: KFC Japan data breach puts up to 17.45 million app members' details at risk - Startup Fortune
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Startup Fortune Report](https://news.google.com/rss/articles/CBMiowFBVV95cUxNYmFHQTBZMDRwWUN4VzBNQ1NjbXBfeVZvWmlRcDc4NUROSjNvZkJha1FsQ2hRWm9GbFdJT2RFbEVxZy15VzdEY1R4WThKWHRVVW5TQ2ZnbVZXNEMtUnFMdWh0UnJId3M4Z3lsN0lGd3JvbGdEWWViYlJ2ZE1ZWDEwbkJxVncwUWRiakpvZ19BUGd3cmFISGU0Uk5rZVk3NjhSLW9N?oc=5)
+
+### 2026-12-25 09:25 UTC
+- **Event:** Mainstream Media Pickup: KFC Japan warns of possible data breach affecting up to 17 million app members - Pasquale Pillitteri
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Pasquale Pillitteri Report](https://news.google.com/rss/articles/CBMikgFBVV95cUxPOE53eC1tWVFZVlV1ejZiNjVKQ18wRzZEeHcycVJUSWtZNXdPbFE3dGNLY0R0V3locDlqY1ZuSHl0SHl6c014X2NIcDdINlJfVWZvTW01TjB0LXdNMFVzYlhJZ045aEI2aUc0c052dHVqdlQ3RzI3c01namV2VG5ldWtERldjOUtNdElYMEF5MC1nZw?oc=5)

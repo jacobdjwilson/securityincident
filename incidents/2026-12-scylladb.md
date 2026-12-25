@@ -31,3 +31,8 @@ ScyllaDB reports unauthorized access to cloud database service SC Media
 - **Event:** Press Coverage: Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html)
+
+### 2026-12-24 12:19 UTC
+- **Event:** Press Coverage: ScyllaDB Cloud Breach Exposes Customer Data and Source Code
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [SecurityWeek Report](https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/)

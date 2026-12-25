@@ -4,7 +4,7 @@ target: 1Password
 domain: 1password.com
 status: DEVELOPING
 first_seen: 2026-11-25
-last_updated: 2026-12-24
+last_updated: 2026-12-25
 threat_actor: null
 summary: "Dave Barr reports: Malicious code sent through one employee’s
   corporate GitHub account made 1Password’s own backend services download
@@ -80,3 +80,8 @@ Dave Barr reports: Malicious code sent through one employee’s corporate GitHub
 - **Event:** Mainstream Media Pickup: Fake coding challenge breached a 1Password Linux workstation - TechRadar
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [TechRadar Report](https://news.google.com/rss/articles/CBMikAJBVV95cUxPdUc5LU5ibHZkaV9ITUFUUTRhS0UxXzBIUDQ2NmVKSFNVNlZYTWc1YkVZcDFZOU83djVjQkNQYjFFSF9BRVBxUFgxRk1DT1dibFRia1J2bFFqOHdiUW1pclVmWDh6OG1QNm5DRElOZGIzbGZYdTBWWkdPdHNrYnh0YXNnOEw5LXgzMk8yU08ycUdwOEJzcVEyLThOaElhX2pVRHlVQTgxN0FCVW14TDNxdWdHdGRmZkhheC05T29JaHFuTXc4SDk2WTRkdWpNUnNKOGRhWWhPVTdDSG8wSVdrMlFYQ2J0aUNILWNBbEVzUmplT2hqUFEwUXFfR1ZYWncxZ1Z0Sjlnd04xMGVBbTdxdA?oc=5)
+
+### 2026-12-25 11:23 UTC
+- **Event:** Mainstream Media Pickup: 1Password Security Incident: Malicious Code Exposed for 24 Minutes Led to Source Code & Customer Data Theft - Company Plans to Phase Out All Linux Computers Over Interview Question-Related Breach - 36Kr
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [36Kr Report](https://news.google.com/rss/articles/CBMiU0FVX3lxTE52Y0xIUXdCcDJQczFCNlJmX0NMUXViU2s0N2xWR0xscnVhMkxuZUdBOWpfVUxFVnFIWlNCbVpwODFGS3VYLWx5OXdWWC1iZGsxS3JF?oc=5)

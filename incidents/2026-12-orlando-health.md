@@ -4,12 +4,13 @@ target: Orlando Health
 domain: ""
 status: DEVELOPING
 first_seen: 2026-12-24
-last_updated: 2026-12-24
+last_updated: 2026-12-25
 threat_actor: null
 summary: Orlando Health faces lawsuits after data breach concerns FOX 35 Orlando
 tags:
   - general-media
   - developing
+  - media-pickup
 ---
 
 ## Summary
@@ -22,3 +23,8 @@ Orlando Health faces lawsuits after data breach concerns FOX 35 Orlando
 - **Event:** Orlando Health faces lawsuits after data breach concerns - FOX 35 Orlando
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [FOX 35 Orlando Report](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NVnVOT3pLaGpkdFFFRTNoYTVlN1N6cFBabXNLaGhJQWJYdVFLa3d2VkZpbG03YnNSRHQwTF9fZXdsRDhNNy1tQldaeUxzR0FkQlVEblhRclgzQjA3R1g1UEN2cHVkQdIBa0FVX3lxTE9GT0JYcDc4NFFsVno4T0lNTlNQUG9pUFZyRkVuSDY3UnBsUmVnbmZlT1NrSmNHVkdQaTlkWmhfV1ZubVd1SFZKSlhzYWJfWDZCX3U0cGFjZzdSUi1xUmZydWRtQ05YcHJBWjk0?oc=5)
+
+### 2026-12-25 04:37 UTC
+- **Event:** Mainstream Media Pickup: Before Orlando Health cyberattack, extortion group executed data breach, lawsuit says - WKMG
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [WKMG Report](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQd1Q0WGhEZzB2czNEczE3cW8zRm5LZXZWVDZFTFJzSmlnOXZlZ2ZMb2hoMTJJTzlhZkhPQXE0dkVONk5STkxBX3NDWkJZTUJSVjFDd1ZSaG9ZbnNteXU1ZjZkeEFveE92aFNhWkJqMEt6ZzNKc2dJUmlVdVF6WVBWQW5zcGRjM0s0dDNMOVNkOWFKT1A4RnkwVU1CNU9MY0E1dmR1VC0wRUlZNTRqZ1VKaGNnbUdFM1BMdE9IYVE4aEhGWW9WODRRNjZycGFKUVA3?oc=5)
