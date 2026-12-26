@@ -4,7 +4,7 @@ target: Best Egg
 domain: bestegg.com
 status: CONFIRMED
 first_seen: 2026-11-24
-last_updated: 2026-11-24
+last_updated: 2026-12-25
 threat_actor: null
 summary: State of California Department of Justice data breach disclosure notice
   filed by Best Egg.
@@ -14,6 +14,9 @@ tags:
   - california
   - confirmed
   - washington
+  - general-media
+  - developing
+  - media-pickup
 regulatory_filings:
   - regulator: California Department of Justice
     form: SB-24 Data Breach Notice (sb24-633388)
@@ -58,3 +61,8 @@ State of California Department of Justice data breach disclosure notice filed by
 - **Event:** Washington State Attorney General Breach Notice (RCW 19.255)
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [Washington State Attorney General Breach Notice (RCW 19.255)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA44147.pdf)
+
+### 2026-12-25 15:04 UTC
+- **Event:** Mainstream Media Pickup: Best Egg class action alleges lender failed to protect borrowers’ personal data in data breach - Top Class Actions
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Top Class Actions Report](https://news.google.com/rss/articles/CBMizgFBVV95cUxOTzJFcEZnR0thNTQ4Mkt2bVB6WmVSeGViY2l5V3otaGtWSFRRa003MjByVEk3d0p5STFJZkduOXVtdGhJdmlUOVdWOG83VUsyNGtvZFhQbzBBQlI4d1k3YUJMUUl0R1R5eEZrRk9qNTZFWUVETHdmcFg2UC1ha2NEUVRVeEVLRUJTR0hFWS16QTg4ZUR6V0FxRlVFSkV1TzF4ZUN6SzRRejVSYTB1VzU2dVozVllOczZ6bnJxa3NQVDNhaW5tYk5yUjJYX3VwQQ?oc=5)

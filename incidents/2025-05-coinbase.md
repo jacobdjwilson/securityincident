@@ -4,7 +4,7 @@ target: Coinbase
 domain: coinbase.com
 status: CONFIRMED
 first_seen: 2025-05-15
-last_updated: 2026-12-25
+last_updated: 2026-12-26
 threat_actor: null
 summary: Official SEC Form 8-K Item 1.05 disclosure filed by Coinbase regarding
   a material cybersecurity incident.
@@ -185,3 +185,8 @@ Official SEC Form 8-K Item 1.05 disclosure filed by Coinbase regarding a materia
 - **Event:** Press Coverage: Attackers Exploit Coinbase Software Flaw to Steal $85 million
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Security Affairs Report](https://securityaffairs.com/206468/cyber-crime/attackers-exploit-coinbase-software-flaw-to-steal-85-million.html)
+
+### 2026-12-26 15:32 UTC
+- **Event:** Press Coverage: Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/)
