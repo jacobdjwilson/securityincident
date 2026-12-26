@@ -28,3 +28,8 @@ Orlando Health faces lawsuits after data breach concerns FOX 35 Orlando
 - **Event:** Mainstream Media Pickup: Before Orlando Health cyberattack, extortion group executed data breach, lawsuit says - WKMG
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [WKMG Report](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQd1Q0WGhEZzB2czNEczE3cW8zRm5LZXZWVDZFTFJzSmlnOXZlZ2ZMb2hoMTJJTzlhZkhPQXE0dkVONk5STkxBX3NDWkJZTUJSVjFDd1ZSaG9ZbnNteXU1ZjZkeEFveE92aFNhWkJqMEt6ZzNKc2dJUmlVdVF6WVBWQW5zcGRjM0s0dDNMOVNkOWFKT1A4RnkwVU1CNU9MY0E1dmR1VC0wRUlZNTRqZ1VKaGNnbUdFM1BMdE9IYVE4aEhGWW9WODRRNjZycGFKUVA3?oc=5)
+
+### 2026-12-24 19:00 UTC
+- **Event:** Mainstream Media Pickup: Before Orlando Health cyberattack, extortion group executed data breach, lawsuit says - WKMG
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [WKMG Report](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZG9GMF9PUU04T3ZYVHJ1ZGQxRjh6cXNVVHh5dHNGLWNRbThJWGxPdkRBZGZoeXEwN2lyTUdZWVVOcGc0Vm9Pbk0yZGlMZnB5ZjFFWV82SmRCejk4b2FwTVFaYURWV2hPMVRBVHB3Mjlibk81OG5jUHkyZjl1RjBPVUZDUUNwT0hjenRobi1ZSWlMaEhld0h3S05rcF83X1E2SVJUV2ZaSzV0OC16MVcwWFIwOWk2YzFDamFfR0w3cmtQTFhlaHJMY0lkS2RodDNP?oc=5)
