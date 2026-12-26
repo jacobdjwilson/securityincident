@@ -180,3 +180,8 @@ Official SEC Form 8-K Item 1.05 disclosure filed by Coinbase regarding a materia
 - **Event:** Press Coverage: Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html)
+
+### 2026-12-25 23:24 UTC
+- **Event:** Press Coverage: Attackers Exploit Coinbase Software Flaw to Steal $85 million
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Security Affairs Report](https://securityaffairs.com/206468/cyber-crime/attackers-exploit-coinbase-software-flaw-to-steal-85-million.html)
