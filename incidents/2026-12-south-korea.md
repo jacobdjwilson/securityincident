@@ -4,7 +4,7 @@ target: South Korea
 domain: ""
 status: DEVELOPING
 first_seen: 2026-12-16
-last_updated: 2026-12-25
+last_updated: 2026-12-27
 threat_actor: null
 summary: "SANA reports: South Korean customs authorities said Friday that a
   suspected AI-assisted cyberattack targeting the country’s online customs
@@ -40,3 +40,13 @@ SANA reports: South Korean customs authorities said Friday that a suspected AI-a
 - **Event:** Mainstream Media Pickup: South Korea’s Banking Federation Reports Data Breach Affecting 59,000 Loan Agents - Businesskorea
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Businesskorea Report](https://news.google.com/rss/articles/CBMidEFVX3lxTE1BcXJ5a1dfaHVRTTNWRUkydDhmeDdmRzh1YVBUSzZiUlNwZWNkSE94ZjNHT1FQNnJnMGRRQzZZSUVQelU0YUxHM1pSRzdSN2ZXeDY1ZkZ3MHZqelBiRGV2eFVySXRUUGcyYTMzV1ZVaWlET2Z4?oc=5)
+
+### 2026-12-27 10:10 UTC
+- **Event:** Mainstream Media Pickup: Orion reports 2,440 personal records exposed in South Korea · 오리온 · Dec 27, 2026 - Hacked.com
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Hacked.com Report](https://news.google.com/rss/articles/CBMibEFVX3lxTE5Bc2N4R1E0OXRaWENhSGlXYUd0WnRqMlh1QUxvRUtuVUxuZXd5Q0tVUFRsS0hTWVNreEtFUkIzSVRSXzMwM0ZINTh0aFdUaXdvb0hTdUdtcUh3ZkNCOWN4ZDR0N0hLXzBWTzFKZA?oc=5)
+
+### 2026-12-27 07:30 UTC
+- **Event:** Mainstream Media Pickup: Data breach at South Korea university exposes military service records | University has asked police to investigate | Inshorts - Inshorts
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Inshorts Report](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSWxhd2QtT0o4RWhJb3UwZEUxZnFLajVzdmhoOWdHSDd5SDlmMmN2RGF1WUZDOWpjd3kxWUc5U1NYejZCc0owNFh3QVMyYUVrN1JsSUwxOXJnT2Rvcl9WdXNLdTN6a2RYODZoVzNhS3hkendGdnZnY25xNUFlWUItcFVDcHpLR0VqTi1qWVRFNm9TeWVOQi13TVh4WTc0Y0h1cFVWa29kR0xPYlBKaDZvYTBNZV84ZTg30gG4AUFVX3lxTE1JbGF3ZC1PSjhFaElvdTBkRTFmcUtqNXN2aGg5Z0dIN3lIOWYyY3ZEYXVZRkM5amN3eTFZRzlTU1h6NkJzSjA0WHdBUzJhRWs3UmxJTDE5cmdPZG9yX1Z1c0t1M3prZFg4NmhXM2FLeGR6d0Z2dmdjbnE1QWVZQi1wVUNwektHRWpOLWpZVEU2b1N5ZU5CLXdNWHhZNzRjSHVwVVZrb2RHTE9iUEpoNm9hME1lXzhlODc?oc=5)

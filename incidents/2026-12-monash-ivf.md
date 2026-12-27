@@ -4,7 +4,7 @@ target: Monash IVF
 domain: monashivf.com
 status: DEVELOPING
 first_seen: 2026-12-06
-last_updated: 2026-12-09
+last_updated: 2026-12-14
 threat_actor: 2027 Dataleaks
 summary: Australian healthcare company Monash IVF Group said hackers breached
   its network and stole health and fertility treatment information about some of
@@ -16,6 +16,7 @@ tags:
   - ransomware-claim
   - 2027 dataleaks
   - emerging
+  - media-pickup
 compromised_data:
   - Protected Health Information (PHI)
   - Authentication Credentials
@@ -37,3 +38,8 @@ Australian healthcare company Monash IVF Group said hackers breached its network
 - **Event:** Monash IVF data breach exposes fertility, patient data
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/)
+
+### 2026-12-14 13:45 UTC
+- **Event:** Press Coverage: Monash IVF Patient Data Published Online Following Cyber-Attack
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Infosecurity Magazine Report](https://www.infosecurity-magazine.com/news/monash-ivf-data-published/)
