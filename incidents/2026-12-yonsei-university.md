@@ -46,3 +46,8 @@ Yonsei University Suffers Second Data Breach in Two Months, Exposing Resident Re
 - **Event:** Mainstream Media Pickup: Yonsei University suffers second data breach in two months…resident registration numbers and military service records exposed - 경향신문
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [경향신문 Report](https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5UFlFQmE3YU9zTEtYajItMDRMbW03OVRiaTJrem1BdHpXOVRBd2MtbDJPbExYVl92aWZLbXloaVplTDhIZUx6ZVkwWnpTR3Axc0hkU3B0N1BUd3Nqc3c?oc=5)
+
+### 2026-12-27 18:10 UTC
+- **Event:** Mainstream Media Pickup: Yonsei University Data Breach Exposes IDs, Bank Info - Briefs Finance
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Briefs Finance Report](https://news.google.com/rss/articles/CBMijAFBVV95cUxQblBjUlJHUmRLMkRXZ3RiNFRFSndOUWIwTHBxS29WaE81akJ4VkowaXBQUE9yX3kxYVBZSEZWMlk4ZUJUNjRkeUpuenhGbnhmQ3ZweUNUUHRXcjVMMURfTmdJQmlvdklBczUyaV8wcGVmWURlTjNKQ2E1VVBjZkE2MGxFSFR4aURzOVZZSg?oc=5)

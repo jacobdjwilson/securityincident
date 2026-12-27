@@ -13,6 +13,7 @@ tags:
   - media-pickup
   - threat-intel
   - acknowledged
+  - investigative
 ---
 
 ## Summary
@@ -45,3 +46,8 @@ Orlando Health faces lawsuits after data breach concerns FOX 35 Orlando
 - **Event:** Press Coverage: Orlando Health Confirms Artex AI Cyberattack Behind Hospital IT Outage
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Security Affairs Report](https://securityaffairs.com/206556/ai/orlando-health-confirms-artex-ai-cyberattack-behind-hospital-it-outage.html)
+
+### 2026-12-27 13:04 UTC
+- **Event:** Press Coverage: Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack
+- **Verification:** ACKNOWLEDGED
+- **Source:** [DataBreaches.net Report](https://databreaches.net/2026/12/27/orlando-health-confirms-disruption-caused-by-ai-powered-artex-cyberattack/)

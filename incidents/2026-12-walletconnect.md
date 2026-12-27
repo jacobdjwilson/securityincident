@@ -4,7 +4,7 @@ target: WalletConnect
 domain: ""
 status: CONFIRMED
 first_seen: 2026-12-24
-last_updated: 2026-12-26
+last_updated: 2026-12-27
 threat_actor: null
 summary: WalletConnect confirms data breach exposed some users’ personal details
   Crypto Briefing
@@ -45,3 +45,8 @@ WalletConnect confirms data breach exposed some users’ personal details Crypto
 - **Event:** Mainstream Media Pickup: WalletConnect data breach exposed payment-user details and dashboard contacts - Cryptonews.net
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Cryptonews.net Report](https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xMTZmWkZhVHJPRkhaWUhWWEZId3R6M1VsQjROUkxyTnFrVXlpblI1cmgzaUlIYWMyZ002c2JwWXBhMlJxLWM2NGRpQkNVNGM2ZXlROWdPNzJWdw?oc=5)
+
+### 2026-12-27 00:56 UTC
+- **Event:** Mainstream Media Pickup: WalletConnect Warns of Phishing After Data Breach - The Defiant
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Defiant Report](https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ0ZWT3FPYUMydUY3eUNKQV9jeDBoaEE2ZFRrTWV5UDBLNk51a1lBWHFLdlZNNzlTRkV0U3dlXzhmeEZGNWU1MlZtcmhpbEtWdmJTcXBQZ1dCZlU4Nm9XcUo4U25mYWpxRlN0SEFUQjhtN1h0Z0RIODJ5Z3VMb0Y5N20xQ3JyUGlqY2lWdkln?oc=5)
