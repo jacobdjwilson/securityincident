@@ -4,7 +4,7 @@ target: PaperCut
 domain: ""
 status: DEVELOPING
 first_seen: 2026-12-24
-last_updated: 2026-12-24
+last_updated: 2026-12-28
 threat_actor: null
 summary: PaperCut has warned that threat actors are actively exploiting multiple
   zero-day vulnerabilities in internet-facing instances of its NG/MF print
@@ -31,3 +31,8 @@ PaperCut has warned that threat actors are actively exploiting multiple zero-day
 - **Event:** Press Coverage: PaperCut NG, MF servers targeted in AI-assisted zero-day attacks
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/)
+
+### 2026-12-28 07:27 UTC
+- **Event:** Press Coverage: PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [SecurityWeek Report](https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/)

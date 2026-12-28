@@ -4,7 +4,7 @@ target: Blackboard
 domain: ""
 status: ACKNOWLEDGED
 first_seen: 2026-12-26
-last_updated: 2026-12-27
+last_updated: 2026-12-28
 threat_actor: null
 summary: Blackboard says the outage helped 'limit the impact' of an intrusion
   The Next Web
@@ -13,6 +13,7 @@ tags:
   - developing
   - media-pickup
   - acknowledged
+  - threat-intel
 ---
 
 ## Summary
@@ -35,3 +36,8 @@ Blackboard says the outage helped 'limit the impact' of an intrusion The Next We
 - **Event:** Mainstream Media Pickup: Blackboard learning platform security incident outage - Startup Fortune
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Startup Fortune Report](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSFFyOEswaUVhV0hEOUlYVExHc2RxOEpibTBpa3AyOC1NNlpTQUlVdEZLcXpvQ2ZfRlJPMmEydll4SlNuVlAxMkY3M25scm1MYzY2Q3ZReFgtNUhCTElQc3lNbU4yeXhrZ2RPM3EyZ0kwZHhKUmhhU0FZeG5uTllteHQ0cndfTzZIQnpSaFdn?oc=5)
+
+### 2026-12-28 09:04 UTC
+- **Event:** Press Coverage: Blackboard Breach Triggers Global Learning Platform Outage
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [SecurityWeek Report](https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/)

@@ -111,3 +111,8 @@ Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, p
 - **Event:** Mainstream Media Pickup: Vodafone data breach affects fewer than 25,000 customers; services remain normal - 재경일보
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [재경일보 Report](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUNmdlemxMeGZTX1paYk1LbGpVOGxvYjNUMTBLUFdOQnFnSTZkaTNLMzFybG9IeFEtLXd5VGlHQWlQTlRLdV9XOTdFRmZkR01UWjFieXFpSDV0aWx1UzE0dWZR?oc=5)
+
+### 2026-12-27 15:18 UTC
+- **Event:** Mainstream Media Pickup: Vodafone says ‘limited information about some customers’ accessed in cyber-attack
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Guardian Technology Report](https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack)
