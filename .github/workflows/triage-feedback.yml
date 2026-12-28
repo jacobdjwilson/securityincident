@@ -1,0 +1,77 @@
+name: Incident Triage Automation
+
+on:
+  issues:
+    types: [opened, labeled]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: triage-issues
+  cancel-in-progress: false
+
+jobs:
+  apply-triage:
+    # Auto-approve when the repository owner opens a triage issue, OR when the owner applies the `approved` label.
+    if: >-
+      (
+        github.event.action == 'opened' &&
+        github.event.issue.user.login == github.repository_owner &&
+        (contains(github.event.issue.labels.*.name, 'incident-triage') || contains(github.event.issue.body, '### Incident ID'))
+      ) || (
+        github.event.action == 'labeled' &&
+        github.event.label.name == 'approved' &&
+        github.event.sender.login == github.repository_owner &&
+        (contains(github.event.issue.labels.*.name, 'incident-triage') || contains(github.event.issue.body, '### Incident ID'))
+      )
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: 'npm'
+
+      - name: Install Dependencies
+        run: npm ci
+
+      - name: Run Triage Processor
+        id: triage
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: node scripts/triage-issue.js
+
+      - name: Commit & Push Approved Triage Change
+        if: steps.triage.outputs.changed == 'true'
+        env:
+          COMMIT_MSG: ${{ steps.triage.outputs.commit_message }}
+        run: |
+          git config user.name "securityincident-triage[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add incidents/
+          git commit -m "$COMMIT_MSG"
+          git pull --rebase origin main
+          git push origin main
+
+      - name: Comment Result on Issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          COMMENT_FILE: ${{ steps.triage.outputs.comment_file }}
+        run: gh issue comment "$ISSUE_NUMBER" --body-file "$COMMENT_FILE"
+
+      - name: Close Issue on Completion
+        if: steps.triage.outputs.close_issue == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: gh issue close "$ISSUE_NUMBER" --reason completed

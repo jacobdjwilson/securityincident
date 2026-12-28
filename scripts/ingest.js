@@ -156,7 +156,8 @@ const INVALID_TARGETS = new Set([
   'verification', 'probe', 'sample',
   'insurance giant', 'financial services giant', 'pension provider', 'government servers',
   'retailers', 'british leader', 'mi6 boss', 'microsoft is', 'says ai-driven attack',
-  'wealthy households are being'
+  'wealthy households are being', 'south korea', 'singapore', 'poland data breach',
+  'singapore healthcare', 'blood test giant', 'south korean power company', 'south korea power company'
 ]);
 
 // Curated entity knowledge map for recognized organizations and verified domains
@@ -376,6 +377,12 @@ function isValidTargetCandidate(candidate) {
   if (/^[a-z]\.{2,}[a-z]?$/i.test(candidate.trim())) return false;
   if (candidate.includes('...') || /^[a-z0-9]\.{2,}/i.test(candidate)) return false;
   if (/^(?:probe[-_]|zzq[-_]|test[-_])/i.test(lower)) return false;
+  if (/^(?:was|is|are|were|did|does|do|has|have|had|can|could|should|would|will|what|why|how|when|where|who)\s+/i.test(lower)) {
+    return false;
+  }
+  if (/['’]s\s*$/i.test(lower) || /\b(?:data breach|breach reports?|blood test|power company)\b/i.test(lower)) {
+    return false;
+  }
   if (/\b(?:botnet|malware|trojan|stealer|ransomware|backdoor|spyware|exploit|docker|flaw|firmware|scam|scammers|hackers|investigation|phishing|campaign|zero-day|zeroday|vulnerability|payload|botnets)\b/i.test(lower)) {
     return false;
   }
@@ -434,8 +441,9 @@ function extractTargetEntity(title, link = '', description = '', customTargets =
 
   cleaned = cleaned
     .replace(/^(?:News\s*[-–—:]\s*)/i, '')
-    .replace(/^(?:Japan(?:'s)?|UK(?:'s)?|U\.S\.|US|Australia(?:'s)?|Canada(?:'s)?|France(?:'s)?|Germany(?:'s)?|Belgium(?:'s)?|Russian)\s+/i, '')
-    .replace(/^(?:(?:financial services|farm equipment|insurance|gaming|telecom|retail|banking|software|energy)\s+(?:giant|firm|company|group|provider|operator)|(?:pension|cloud|identity|payment)\s+provider|(?:fintech|law|cybersecurity)\s+firm)\s+/i, '')
+    .replace(/^(?:Was|Is|Are|Were|Did|Does|Do|Has|Have|Could|Should)\s+/i, '')
+    .replace(/^(?:Japan(?:'s)?|Japanese|UK(?:'s)?|U\.S\.|US|Australia(?:'s)?|Australian|Canada(?:'s)?|Canadian|France(?:'s)?|French|Germany(?:'s)?|German|Belgium(?:'s)?|Russian|Korean|South\s+Korean)\s+/i, '')
+    .replace(/^(?:(?:telecommunications|telecom|financial\s+services|farm\s+equipment|insurance|gaming|retail|banking|software|energy|food|drone|game)\s+(?:giant|firm|company|group|provider|operator|maker|marketplace)|(?:pension|cloud|identity|payment)\s+provider|(?:fintech|law|cybersecurity)\s+firm)\s+/i, '')
     .trim();
 
   const lowerTitle = cleaned.toLowerCase();
@@ -453,27 +461,33 @@ function extractTargetEntity(title, link = '', description = '', customTargets =
     }
   }
 
-  const match1 = cleaned.match(/^([A-Z0-9][a-zA-Z0-9\s&.'-]{2,35}?)\s+(?:hacked|hit by|targeted by|confirms|investigating|suffers|reports|resumes|faces|discloses|breached|warns|says|admits|halts|shuts down)/i);
+  const normalizeEntityCandidate = (raw) => raw
+    .replace(/['’]s\s+(?:research\s+)?(?:sandboxes|crm|online\s+store|platform|portal|servers|systems|network|database|subsidiary|customers?)\b.*$/i, '')
+    .replace(/\s+(?:allegedly|reportedly)$/i, '')
+    .replace(/['’]s$/i, '')
+    .trim();
+
+  const match1 = cleaned.match(/^([A-Z0-9][a-zA-Z0-9\s&.'’\-]{2,45}?)\s+(?:hacked|hit by|targeted by|confirms|investigating|suffers|reports|resumes|faces|discloses|breached|warns|says|admits|halts|shuts down)/i);
   if (match1) {
-    const candidate = match1[1].replace(/\s+(?:allegedly|reportedly)$/i, '').trim();
+    const candidate = normalizeEntityCandidate(match1[1]);
     if (isValidTargetCandidate(candidate)) {
       const slug = slugify(candidate);
       return { target: candidate, domain: '', slug };
     }
   }
 
-  const match2 = cleaned.match(/^([A-Z0-9][a-zA-Z0-9\s&.'-]{2,35}?)\s+(?:data breach|cyberattack|security incident|ransomware attack)\s+(?:impacts|exposes|affects|leaves|leads|disrupts)/i);
+  const match2 = cleaned.match(/^([A-Z0-9][a-zA-Z0-9\s&.'’\-]{2,45}?)\s+(?:data breach|cyberattack|security incident|ransomware attack)\s+(?:impacts|exposes|affects|leaves|leads|disrupts)/i);
   if (match2) {
-    const candidate = match2[1].replace(/\s+(?:allegedly|reportedly)$/i, '').trim();
+    const candidate = normalizeEntityCandidate(match2[1]);
     if (isValidTargetCandidate(candidate)) {
       const slug = slugify(candidate);
       return { target: candidate, domain: '', slug };
     }
   }
 
-  const match3 = cleaned.match(/(?:cyberattack on|data breach at|ransomware attack hits|breach at|attack targets|hacked by)\s+([A-Z0-9][a-zA-Z0-9\s&.'-]{2,35}?)(?:\s+(?:exposes|disrupts|hits|impacts|causes|leaves|in|\.|$))/i);
+  const match3 = cleaned.match(/(?:cyberattack on|data breach at|ransomware attack hits|breach at|attack targets|hacked by)\s+([A-Z0-9][a-zA-Z0-9\s&.'’\-]{2,45}?)(?:\s+(?:exposes|disrupts|hits|impacts|causes|leaves|in|\.|$))/i);
   if (match3) {
-    const candidate = match3[1].replace(/\s+(?:allegedly|reportedly)$/i, '').trim();
+    const candidate = normalizeEntityCandidate(match3[1]);
     if (isValidTargetCandidate(candidate)) {
       const slug = slugify(candidate);
       return { target: candidate, domain: '', slug };
@@ -577,6 +591,42 @@ function findExistingIncidentFilePath(targetSlug, targetName, dateIso = null) {
           return fullPath;
         }
       } catch {}
+    }
+  }
+
+  // 3. Sorted-token canonical matching (catches "Costco Taiwan" <-> "Taiwan Costco")
+  const GENERIC_TOKENS = new Set(['the', 'of', 'and', 'in', 'for', 'inc', 'llc', 'corp', 'corporation', 'ltd', 'limited', 'group', 'company', 'co', 'financial', 'international', 'global', 'uk', 'us', 'canada', 'japan', 'services', 'systems']);
+  const toSortedKey = (slug) => slug
+    .split('-')
+    .filter(t => t.length >= 2)
+    .sort()
+    .join('-');
+  const toCoreTokens = (slug) => slug
+    .split('-')
+    .filter(t => t.length >= 3 && !GENERIC_TOKENS.has(t));
+
+  const candidateSorted = toSortedKey(targetSlug || '');
+  const candidateCore = toCoreTokens(targetSlug || '');
+
+  if (candidateSorted) {
+    for (const f of files) {
+      const m = f.match(/^\d{4}-\d{2}-(.+)\.md$/);
+      if (!m) continue;
+      const existingSlug = m[1];
+      const fullPath = path.join(INCIDENTS_DIR, f);
+      if (!isWithinWindow(fullPath)) continue;
+
+      if (toSortedKey(existingSlug) === candidateSorted) {
+        return fullPath;
+      }
+
+      // Match e.g. "voya" <-> "voya-financial" or "vodafone-uk" <-> "vodafone"
+      if (candidateCore.length === 1 && candidateCore[0].length >= 4) {
+        const existingCore = toCoreTokens(existingSlug);
+        if (existingCore.length === 1 && existingCore[0] === candidateCore[0]) {
+          return fullPath;
+        }
+      }
     }
   }
 

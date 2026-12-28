@@ -5,7 +5,7 @@ on:
     branches:
       - main
   workflow_run:
-    workflows: ["Automated Incident Telemetry Ingestion"]
+    workflows: ["Automated Incident Telemetry Ingestion", "Incident Triage Automation"]
     types:
       - completed
     branches:

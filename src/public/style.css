@@ -1330,6 +1330,93 @@ a:hover {
   border-color: rgba(255, 255, 255, 0.3);
 }
 
+.triage-actions-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.55rem;
+}
+
+.triage-actions-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  justify-content: flex-end;
+}
+
+.btn-triage {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.55rem 0.95rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.84rem;
+  font-weight: 500;
+  white-space: nowrap;
+  border: 1px solid var(--border-subtle);
+  transition: all var(--transition-fast);
+  text-decoration: none;
+}
+
+.btn-triage:hover {
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+.btn-triage-dismiss {
+  background: var(--status-emerging-bg);
+  border-color: var(--status-emerging-border);
+  color: var(--status-emerging);
+}
+
+.btn-triage-dismiss:hover {
+  background: rgba(248, 113, 113, 0.2);
+}
+
+.btn-triage-secondary {
+  background: var(--bg-surface);
+  border-color: var(--border-active);
+  color: var(--text-primary);
+}
+
+.btn-triage-secondary:hover {
+  background: var(--bg-surface-hover);
+}
+
+.btn-triage-primary {
+  background: var(--cyan-glow);
+  border-color: var(--border-glow);
+  color: var(--cyan-accent);
+}
+
+.btn-triage-primary:hover {
+  background: rgba(0, 210, 211, 0.22);
+}
+
+.triage-edit-link {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.triage-edit-link:hover {
+  color: var(--text-primary);
+}
+
+@media (max-width: 720px) {
+  .triage-actions-group,
+  .triage-actions-row {
+    width: 100%;
+    align-items: stretch;
+    justify-content: flex-start;
+  }
+  .btn-triage {
+    justify-content: center;
+  }
+}
+
 /* ===================================================================
    About Page Panel
    =================================================================== */

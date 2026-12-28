@@ -76,7 +76,6 @@ jobs:
         if: ${{ !inputs.reconcile_only }}
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GOOGLE_SEARCH_API_KEY: ${{ secrets.GOOGLE_SEARCH_API_KEY }}
         run: python .github/scripts/ai_incident_processor.py
 
       - name: Downstream Reconciliation & Forensic Audit

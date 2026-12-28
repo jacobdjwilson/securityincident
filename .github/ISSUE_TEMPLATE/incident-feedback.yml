@@ -1,0 +1,54 @@
+name: Incident Feedback / Dismiss
+description: Dismiss an inaccurate incident, mark a duplicate, refute a claim, or suggest a correction without editing Markdown.
+title: "[Triage] "
+labels:
+  - incident-triage
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to flag an inaccurate incident, merge a duplicate, or propose a correction.
+        Changes submitted by the repository owner are **auto-approved and applied immediately**. Community submissions are applied as soon as a maintainer adds the `approved` label.
+
+  - type: dropdown
+    id: action
+    attributes:
+      label: Action
+      description: What should happen to this incident dossier?
+      options:
+        - Dismiss (Not an incident / bad parse)
+        - Mark as Duplicate
+        - Mark as Refuted
+        - Fix Title / Domain / Metadata
+        - Add Verified Source
+    validations:
+      required: true
+
+  - type: input
+    id: incident_id
+    attributes:
+      label: Incident ID
+      description: Exact dossier ID from the URL (e.g., 2026-12-was-ikea).
+      placeholder: "2026-12-example-org"
+    validations:
+      required: true
+
+  - type: input
+    id: duplicate_or_value
+    attributes:
+      label: Duplicate ID or Corrected Value
+      description: |
+        For "Mark as Duplicate": target canonical Incident ID (e.g., 2026-12-ikea-canada).
+        For "Fix Title / Domain / Metadata": e.g., target: IKEA or domain: ikea.com
+      placeholder: "Optional"
+    validations:
+      required: false
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Reason / Verified Source URL
+      description: Brief explanation and/or direct primary source URL (https://...).
+      placeholder: "Optional context or primary source URL"
+    validations:
+      required: false

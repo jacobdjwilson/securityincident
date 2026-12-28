@@ -33,3 +33,8 @@ Fujicco reports a leak of 2,434,597 customer records · Dec 25, 2026 Hacked.com
 - **Event:** Mainstream Media Pickup: Fujicco Breach Exposes 2.43 Million Mail-Order Records - Gridinsoft
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Gridinsoft Report](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9odk9tQzREOWNVdTNSUWtsV3dfMTV0cHprVEo0WksxeUxicnRPZUZFRTViMFlidTdfTkIxR3ktb05sVWhvNnRWT0c0bl9iVUQya1ZzMnpFNGYzbF8x?oc=5)
+
+### 2026-12-25 14:32 UTC
+- **Event:** Japanese food maker Fujicco says breach exposed 2.43 million customer data records - CEO Economy
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [CEO Economy Report](https://news.google.com/rss/articles/CBMiogFBVV95cUxQV29hN2M0VzJvZXBIdkZoclY2WHY0LVZJTHl5QnFGUV9IbEhYZjFFc203bUdGZERmWEZ4ZFlEN2VjdGRXR2F6ZVY4V2ZmVXhuTFJYbEE3a250UmkxVVN2a3hwZDJKdmNlckFJdVo4Nk1QQU9Pc05xYkxnUXdQU1YybUVITk9VSk5OY2xrem1ROE1pZDBaREdOQnpaWG9pRTJoUVE?oc=5)

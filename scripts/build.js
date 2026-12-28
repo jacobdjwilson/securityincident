@@ -1942,6 +1942,19 @@ function generateIncidentDetailHtml(inc) {
   }).join('\n');
 
   const githubEditUrl = `${GITHUB_REPO_URL}/blob/main/incidents/${inc.fileName}`;
+  const buildIssueUrl = (actionLabel, titlePrefix) => {
+    const params = new URLSearchParams({
+      template: 'incident-feedback.yml',
+      labels: 'incident-triage',
+      title: `[Triage] ${titlePrefix}: ${inc.id}`,
+      incident_id: inc.id,
+      action: actionLabel
+    });
+    return `${GITHUB_REPO_URL}/issues/new?${params.toString()}`;
+  };
+  const dismissUrl = buildIssueUrl('Dismiss (Not an incident / bad parse)', 'Dismiss');
+  const duplicateUrl = buildIssueUrl('Mark as Duplicate', 'Duplicate');
+  const addSourceUrl = buildIssueUrl('Add Verified Source', 'Add source');
 
   return `<!DOCTYPE html>
 <html lang="en">
@@ -2171,12 +2184,25 @@ function generateIncidentDetailHtml(inc) {
 
     <div class="github-cta-box">
       <div class="cta-left">
-        <h3>Have updated information or a new verifiable source?</h3>
-        <p>This incident record is a flat Markdown file tracked in Git. Propose an update or add a milestone via Pull Request.</p>
+        <h3>See something inaccurate or have a verified source?</h3>
+        <p>Flag, merge, or update this record in one click with your GitHub account — no raw Markdown editing required.</p>
       </div>
-      <a href="${githubEditUrl}" target="_blank" rel="noopener" class="btn-github">
-        <i class="fa-brands fa-github"></i> Propose Update via GitHub <i class="fa-solid fa-arrow-right"></i>
-      </a>
+      <div class="triage-actions-group">
+        <div class="triage-actions-row">
+          <a href="${dismissUrl}" target="_blank" rel="noopener" class="btn-triage btn-triage-dismiss">
+            <i class="fa-solid fa-flag"></i> Dismiss / Inaccurate
+          </a>
+          <a href="${duplicateUrl}" target="_blank" rel="noopener" class="btn-triage btn-triage-secondary">
+            <i class="fa-solid fa-clone"></i> Mark Duplicate
+          </a>
+          <a href="${addSourceUrl}" target="_blank" rel="noopener" class="btn-triage btn-triage-primary">
+            <i class="fa-solid fa-plus"></i> Add Source / Fix
+          </a>
+        </div>
+        <a href="${githubEditUrl}" target="_blank" rel="noopener" class="triage-edit-link">
+          <i class="fa-brands fa-github"></i> Edit raw Markdown (PR) &rarr;
+        </a>
+      </div>
     </div>
   </main>
 
@@ -2421,7 +2447,8 @@ function generateAboutHtml(feedsCount = 25) {
         Because all incidents are stored as flat Markdown files in Git, you don't need special permissions or database credentials to contribute. Community contributions and researcher additions are welcome through Pull Requests:
       </p>
       <ul style="padding-left: 1.5rem; display: flex; flex-direction: column; gap: 0.65rem; line-height: 1.6;">
-        <li><strong>In-Browser (Zero Setup):</strong> On any incident detail page, click the <em>"Propose Update via GitHub"</em> button at the bottom of the milestone timeline. Use GitHub's web editor to add your milestone with a verified primary source link and click <em>"Propose changes"</em> to automatically open a Pull Request.</li>
+        <li><strong>1-Click Feedback (Recommended):</strong> On any incident page, use <em>Dismiss / Inaccurate</em>, <em>Mark Duplicate</em>, or <em>Add Source / Fix</em> to open a pre-filled GitHub Issue Form. Submissions by the repository owner are auto-approved and applied immediately; community reports apply as soon as a maintainer adds the <code>approved</code> label.</li>
+        <li><strong>In-Browser Markdown (Power Users):</strong> Click <em>"Edit raw Markdown (PR)"</em> on any incident page to open GitHub's web editor and submit a Pull Request directly.</li>
         <li><strong>Local PR Workflow:</strong> Fork the repository, create or update an incident dossier in <code style="color: var(--cyan-accent);">incidents/YYYY-MM-&lt;slug&gt;.md</code>, verify compliance using <code style="color: var(--cyan-accent);">npm test</code>, and submit a Pull Request.</li>
       </ul>
       <p style="margin-top: 1rem;">

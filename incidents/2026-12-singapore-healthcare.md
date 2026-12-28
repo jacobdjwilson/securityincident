@@ -1,6 +1,6 @@
 ---
 id: 2026-12-singapore-healthcare
-target: Singapore healthcare
+target: NHG Health (Singapore)
 domain: ""
 status: ACKNOWLEDGED
 first_seen: 2026-12-24
@@ -15,6 +15,8 @@ tags:
   - general-media
   - media-pickup
   - acknowledged
+affected_records: 1100000
+industry: Healthcare
 ---
 
 ## Summary
@@ -47,3 +49,8 @@ Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 m
 - **Event:** Mainstream Media Pickup: Singapore healthcare group NHG Health discloses data breach exposing 1.1 million people's records - CEO Economy
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [CEO Economy Report](https://news.google.com/rss/articles/CBMiowFBVV95cUxQVjhtMi1NWjZQQzBfSUs4S01OQ3BsOEloTFJScG1kTG44MjBSZDZPREEwVmE5Z0dYaUp1ZmNWazhNckd3cHg4VV8yZ0JLMlpkU3JRUW53RmJMNEIybE5HLTFvaWYzc1ZHZDY5dlBjYUJNUy1nMHI1ZDRRM3NWYVFaY1dRdWpNbHRiYUZqLVl6d1ZUMVBZS0E5c3VxNzR5U2I0S2pV?oc=5)
+
+### 2026-12-24 11:38 UTC
+- **Event:** Singapore's NHG Health CRM data breach exposes personal information of 1.1 million individuals - TNGlobal
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [TNGlobal Report](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUVlWazEtdW9tLU96MDctWHI2TVNHdWZZSnVqck1HSEd5MUZaclNjNmVaVGdJRXNTMnBuNE9qUXQyOXZhTDUxNFBWOHFXc0ZOT2pCbkg4cWtZUHN0RmVMQ2tiX3c1OExic2VWTDhBNUhiZzJPRVNyOHhULTRqOHFZbUNJWk5xTXBFSElGM0RjaUlWcXMwRDdLRVo1bjg4VG9VQTBCVTN3SWJsOV9WOHFmWEkzOW0tRHVzeE5yWnBFdXhtNVdnX3MwSw?oc=5)
