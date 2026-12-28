@@ -4,7 +4,7 @@ target: Vodafone
 domain: ""
 status: CONFIRMED
 first_seen: 2026-12-27
-last_updated: 2026-12-27
+last_updated: 2026-12-28
 threat_actor: null
 summary: Vodafone has confirmed a data breach affecting fewer than 25,000 UK
   customers, potentially exposing personal information, bank account details,
@@ -71,3 +71,43 @@ Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, p
 - **Event:** Mainstream Media Pickup: Vodafone confirms data breach—and ‘limited’ isn’t the same as harmless - Digg
 - **Verification:** CONFIRMED BY TARGET
 - **Source:** [Digg Report](https://news.google.com/rss/articles/CBMiUkFVX3lxTE54X2hFUmxhSEM5NjJRTlJNakk1TkItbFl3dkpwcjlQVkEwdEN1dERoSUFqVmxNR0hLcTNMTmg3d1Q2NDlET2ZjcFpRUDk3YUo1RHc?oc=5)
+
+### 2026-12-27 22:18 UTC
+- **Event:** Mainstream Media Pickup: Vodafone Data Breach: Am I Affected and What to Do - Digital Boom
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Digital Boom Report](https://news.google.com/rss/articles/CBMiZEFVX3lxTE13a253eDFUbEZqbHJBUXE1QzBxU2pGR3RjbndoVjhXRDhIS3ZxcFVvdjFya3NNcHVxWl9ENjVfRjduc0FPUThtS1AtRkVCUEhQR1pHemlfQWR4dkVyTElUcnNESW0?oc=5)
+
+### 2026-12-27 15:39 UTC
+- **Event:** Mainstream Media Pickup: Vodafone data breach reportedly affects nearly 25,000 customers - Anadolu Ajansı
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Anadolu Ajansı Report](https://news.google.com/rss/articles/CBMipgFBVV95cUxPcG16WC1ITUNOYnJIMk9mcVNKYTd0UnRodklQZEVQNjB6YmlvT3ZIeFNia0w5M0hSWlNvdDNId1dab0x4Zm1RSTBvQVhJUkwwZi1RdjI5dExmdUd0b0tKeTgxRlA0WVh5RUlleE9mR1dKVWNmcDFkYkZ3RmJMNUpNT2lxOVZMTTIyQTI2dzVqdDlyM2hIU0JWaWl3S1lmdzNIVEJickZB?oc=5)
+
+### 2026-12-27 23:44 UTC
+- **Event:** Mainstream Media Pickup: Vodafone confirms data breach affecting thousands of UK customers - SC Media
+- **Verification:** CONFIRMED BY TARGET
+- **Source:** [SC Media Report](https://news.google.com/rss/articles/CBMimwFBVV95cUxPTFNoVmZrcnBnWV9UbDdyaThSS1ZEYWJlMU0tSUdXZFZnVmxiTWxqek1NcEtUYU9MbWp6anNVX0VndU1qclNvOFEzSzFfMzZ6eEh3MkJKTUZ6UEkyZndNTnlROFNLbzRZSm1pME1qbU1wVzBGcFdGTVBvSFA1TFFSY2dyTXd6OXl5YS1HMWdIUHA3M2MwN0pDbkpkbw?oc=5)
+
+### 2026-12-27 16:06 UTC
+- **Event:** Mainstream Media Pickup: Vodafone data breach: Mobile phone giant says some customer information accessed in cyber attack - Yahoo News UK
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Yahoo News UK Report](https://news.google.com/rss/articles/CBMif0FVX3lxTE1PYmxGTVBpWHJoS3R2c0ZXendLRXBIR2ZLNUhZcEVnNHFxOHBVRm16bEp2dlZMU3J5M295czFNUmZ5NmxNdklnNUt5RFZhalF4clBERW5peHUzc3IyX3JQMnpkUS1naFRYcVF5Z0NNZXp2b1hRMks1TW92Y2RMTmM?oc=5)
+
+### 2026-12-27 15:28 UTC
+- **Event:** Mainstream Media Pickup: Vodafone data breach: were bank details exposed, and what has the company said? - Around Prague
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Around Prague Report](https://news.google.com/rss/articles/CBMisAFBVV95cUxOdFdBSlZkYVB6aGNpMEp2bmxaRTFYVHphaXM3NzVtckl1c01FZ2lFYzVBUm1NNTEtX0dVWGk1cnlIR1pFWS0zYm1sdk1MLUh4LW8zTTBuZ0NWVVFzY29MbGZ1SFk5NExmUHN3OV9SLXQ3WXNJSVZPZ1dzc1pqS0kwWUhHYzRxbmxSVHVhcUkwcDI5OGd1aFR2VU9oMlM1djQtdHhLMFlCU0VVcFZ4dGlZaw?oc=5)
+
+### 2026-12-27 16:51 UTC
+- **Event:** Mainstream Media Pickup: Vodafone, the target of a cyberattack before Christmas/ Company confirms unauthorized access to the data of approximately 25,000 customers in the United Kingdom - Informat.ro
+- **Verification:** ACKNOWLEDGED
+- **Source:** [Informat.ro Report](https://news.google.com/rss/articles/CBMinAFBVV95cUxNT09nZmpxdjVPZjgxM0RYNGpLaEtkamhPRGhsa1BtNW4yLXktTXBuWHR3NFBhVnh6QWl4bmZweGYxUkV6eWRiWVBHeXplc2RfRWdsOGs5MEV1MVBxMW9OR3kyYXlHa25va2ZULVFqcnY0TkFTZkxQajNUUkN2Nm16bFZMN2p0LUs1ZHNQVmFrZzhDZkc0Z2xpUFZ5TFM?oc=5)
+
+### 2026-12-27 22:11 UTC
+- **Event:** Mainstream Media Pickup: Vodafone confirms UK customer data breach after cyberattack - Antigua News
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Antigua News Report](https://news.google.com/rss/articles/CBMiggFBVV95cUxPOC00LXJnQmdzdTVmSVdIaHg1V2lZV2dXVVdCVlhrVGc1bUs4WkR2WTh3UmNpME4zOHNMSVZnNDZSUk05MnpsekdkT0szZ3JtUU1JcDdaNE9HdWNLajNvbFllR042S3dBdjBiN1hvTEozel9rekVMTHA3ejJkSDdHY2NR?oc=5)
+
+### 2026-12-28 00:10 UTC
+- **Event:** Mainstream Media Pickup: Vodafone data breach affects fewer than 25,000 customers; services remain normal - 재경일보
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [재경일보 Report](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUNmdlemxMeGZTX1paYk1LbGpVOGxvYjNUMTBLUFdOQnFnSTZkaTNLMzFybG9IeFEtLXd5VGlHQWlQTlRLdV9XOTdFRmZkR01UWjFieXFpSDV0aWx1UzE0dWZR?oc=5)

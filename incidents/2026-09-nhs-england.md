@@ -105,3 +105,8 @@ Disclosed a confirmed ransomware extortion incident involving the Qilin collecti
 - **Event:** UK ICO Statutory Breach Notification: Formal Article 33 UK GDPR data breach notification submitted to the Information Commissioner's Office regarding Synnovis pathology ransomware compromise impacting NHS trusts (Casework Ref: IC-322233-D9N6)
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [UK ICO Regulatory Disclosure Log (IC-322233-D9N6)](https://ico.org.uk/media2/migrated/4030744/ic-322233-d9n6-response.pdf)
+
+### 2026-12-16 08:00 UTC
+- **Event:** £102,900 fine issued to NHS Dumfries and Galloway following major cyber attack - ICO
+- **Verification:** CONFIRMED BY REGULATOR
+- **Source:** [ICO Report](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQV2FOenpXOVBDRDdMd1VGbHR4S0h0NWhJd2VzQlZJOHV3ZjRhSTdEenJodzZJdjhva3JhNmVxcEs1MXo3TThKNkpaT2U1YXg0ZERzNDRfOUF6S1k3YmhOcjdwVUgwVTVSc3p6bEJlaHpPamk2UXRNWE0zbFFJbkNjTWQ0Y2tVbTBjS080Z00zTTEycHpXS3Uxdmlqcy0wcDdlLU5pMHA0RE9ZTlNPMnpuUEVJSFhZZGRVcjJ3YXp4eTVRdXVDUWhNdHhmc3NpVmJjWWxwMU5pOWpWVWF1bFFRNg?oc=5)

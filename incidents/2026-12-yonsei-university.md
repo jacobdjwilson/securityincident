@@ -4,7 +4,7 @@ target: Yonsei University
 domain: ""
 status: DEVELOPING
 first_seen: 2026-12-27
-last_updated: 2026-12-27
+last_updated: 2026-12-28
 threat_actor: null
 summary: Yonsei University Suffers Second Data Breach in Two Months, Exposing
   Resident Registration and Bank Account Numbers BigGo Finance
@@ -51,3 +51,8 @@ Yonsei University Suffers Second Data Breach in Two Months, Exposing Resident Re
 - **Event:** Mainstream Media Pickup: Yonsei University Data Breach Exposes IDs, Bank Info - Briefs Finance
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Briefs Finance Report](https://news.google.com/rss/articles/CBMijAFBVV95cUxQblBjUlJHUmRLMkRXZ3RiNFRFSndOUWIwTHBxS29WaE81akJ4VkowaXBQUE9yX3kxYVBZSEZWMlk4ZUJUNjRkeUpuenhGbnhmQ3ZweUNUUHRXcjVMMURfTmdJQmlvdklBczUyaV8wcGVmWURlTjNKQ2E1VVBjZkE2MGxFSFR4aURzOVZZSg?oc=5)
+
+### 2026-12-28 01:25 UTC
+- **Event:** Mainstream Media Pickup: Yonsei University Hit by Second Unauthorized Access in Two Months; Resident Registration Numbers and Bank Account Numbers Leaked, Police Investigation Requested - BigGo Finance
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BigGo Finance Report](https://news.google.com/rss/articles/CBMidkFVX3lxTE5VZTVpSWUxQmJ6eEVGMGRTVW9RV2J0VG1GN25yRE5OWHdjZ0o1dnNFV1BJT3VMaEQyeE5HQlBRczFrcHZxM0tFaHZOLTJVbVpqWG5KOUhTTDJBMWIwYXpROFh0dEtyeXc1VnNfU2dZNVdtMi1saWc?oc=5)
