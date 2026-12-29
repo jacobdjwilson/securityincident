@@ -29,3 +29,8 @@ Endowus hit by data breach after security incident involving third-party vendor 
 - **Event:** Mainstream Media Pickup: Endowus hit by data breach in wave of cyberattacks - The Business Times
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [The Business Times Report](https://news.google.com/rss/articles/CBMilwFBVV95cUxQdEhnZjNFZUpIU2Y3aGVBMEFnaWNVdTAzRkpMOUJ3cDFvQ1pCeUhQQlI2Vjd0dFlab2NnMkFoM1o0cUd4QV8zNGExbks4d3JuQTBwc29nVVJkSXFqcDlLLVBXVUQ0bENyU2swTGx2Y092RzJsdEhLYjQ5U2FraktpRlhuQU42cGo3T0FWZXdPby1iZFRMWnV3?oc=5)
+
+### 2026-12-29 13:23 UTC
+- **Event:** Mainstream Media Pickup: Endowus alerts clients to data breach after third-party vendor ‘Nightfall’ security incident - https://internationalfinance.com/
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [https://internationalfinance.com/ Report](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcERoRm1OVTN0SDVNR2VJeDJJRnhoRnd2WVlQTllKZ3ppWkRqQ2tpc3NQeUVqcmNjQm5JajdmTWFiUlBncmQ3V2xDbUw3N2N5UjAyV1hqTS1pcFg4Q1doRGFzUWhNdnpaendXcVpJX2FtWnJkamFzR3FfS2R5MFJqamN5alZQTmZCajBzMFZaaWlYeVpBbWQxMUpXSDdEYmMwQWNNakI2US1VMVY5Qk5zM08yeFoyUExxTzFFb1c5a3FvZlgybXNwckFFNVIyUE9WSUV0dzBvbDdxQQ?oc=5)

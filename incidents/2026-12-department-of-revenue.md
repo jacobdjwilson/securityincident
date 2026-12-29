@@ -2,9 +2,9 @@
 id: 2026-12-department-of-revenue
 target: Department of Revenue
 domain: ""
-status: DEVELOPING
+status: ACKNOWLEDGED
 first_seen: 2026-12-28
-last_updated: 2026-12-28
+last_updated: 2026-12-29
 threat_actor: null
 summary: Department of Revenue reports ‘unauthorized access’ to personal
   information 5 EYEWITNESS NEWS
@@ -12,6 +12,7 @@ tags:
   - general-media
   - developing
   - media-pickup
+  - acknowledged
 compromised_data:
   - Customer / Employee PII
 ---
@@ -41,3 +42,13 @@ Department of Revenue reports ‘unauthorized access’ to personal information 
 - **Event:** Mainstream Media Pickup: Minn. Department of Revenue discovers unauthorized access to... - Albert Lea Tribune
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Albert Lea Tribune Report](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOaUp3Zkt1ZFA5T0xzYWtENGhFUWxsSEZkdldLdzV4ZGVtUHNSOF9fMW9JclpsVnJhM2I0LUh0VjlxTE1GMlUtMGJvSDdqRk1lYVBnTGxfa1haRkNYWVRUYW80RW5YdzFVckd5MF9vNll0TzBBTzVudnNNc21YbkhSckRMeE1TcWlPR0UxMlVMcFpTY2cyWGFJTWNxTDdfbENGZVl1U1A4QVVhLW8xZVJzZDNEdmd4cmtNd2NGMEJRZ3lrRXNJNDB0ZXFGbW11ZlFfR2U2d2dWeTVUWUtqSXprNGxyMVlvNmRpdmliWDJyTTVSS1VXeEE?oc=5)
+
+### 2026-12-29 18:25 UTC
+- **Event:** Mainstream Media Pickup: MN Department of Revenue: Data breach could impact 20,000 taxpayers - Pioneer Press
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Pioneer Press Report](https://news.google.com/rss/articles/CBMihAFBVV95cUxOWl9CWHFIU1UwaU9lRkw0alpYMDYxUjdvdkEyQ1p0blNicjhhbktuaDBlUVE5M3hUN19wTGNldlJhSXB1cHlGS3MwUXUxS1VqMVViMld2YUV2VXZsS1V2NW9teHZUTHJscDdYbE5HR19WanEwV3Z4TXJjSUdsVDBUNkhHMjg?oc=5)
+
+### 2026-12-29 12:49 UTC
+- **Event:** Mainstream Media Pickup: Minnesota Department of Revenue Investigating Potential Data Breach - Marshall Radio
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Marshall Radio Report](https://news.google.com/rss/articles/CBMimgFBVV95cUxNaWh3NWF2OTBfTnUzc3lnTmRpNHI5SmF1elhTdXVydTF0bmUtN2V0alo1Snc5SUN3LU03TE1TTFNEcWRRN0tVeVI5VWl4ZS13aTJMNGRMVFo4QjhmUG5mOG5FODdZZEdaRkpHUWtoZnJESDJnN25rclBOVHMxVEhMVzEtYmpnazU3LWFNYVVjXzR4THQwb3JrX2R3?oc=5)

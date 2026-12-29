@@ -14,6 +14,8 @@ tags:
   - media-pickup
 compromised_data:
   - Financial & Banking Data
+industry: "Education"
+incident_type: "Data Breach"
 ---
 
 ## Summary

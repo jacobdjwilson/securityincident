@@ -4,7 +4,7 @@ target: Mistral AI
 domain: ""
 status: DEVELOPING
 first_seen: 2026-12-28
-last_updated: 2026-12-28
+last_updated: 2026-12-29
 threat_actor: null
 summary: An intruder accessed some Vibe sandboxes in early November, potentially
   exposing customer source code, files and session histories. The post Mistral
@@ -14,6 +14,7 @@ tags:
   - threat-intel
   - developing
   - media-pickup
+  - general-media
 compromised_data:
   - Proprietary Source Code & IP
 ---
@@ -38,3 +39,8 @@ An intruder accessed some Vibe sandboxes in early November, potentially exposing
 - **Event:** Press Coverage: Mistral AI discloses breach, asks users to rotate credentials
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/)
+
+### 2026-12-29 16:50 UTC
+- **Event:** Mainstream Media Pickup: AI Company Mistral Reports Data Breach, Urges Users to Change Passwords - Mezha
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Mezha Report](https://news.google.com/rss/articles/CBMib0FVX3lxTE1xQWNoR3U0SXpSU2tiUkF3bGJxOWZXcWZwZXVPYVE5WXF1UmZrV2RmMEdOelJEV2RSZkRyN0duY2ZhWXFpU3RtSWs2Y1d4eTAxTGpmX3JhVGxLVTcxUm9Rb0JnRjAzeFBwMnRFU0FjTdIBdEFVX3lxTE1DdWNCTDFpTVRJc1FNdlc2dUI5MWVPaTJ2cGFvdUtySTFHX1pxTVFMQTZiVkJubFlqY2FYdXJsT1ZZMFhIUmdERHBwVnlBWXpOQTFXMUdJcVJWaUw0UGZOUmt5QzJKam1teUFNdmtnSk9CT0l2?oc=5)

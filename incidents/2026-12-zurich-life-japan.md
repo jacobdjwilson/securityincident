@@ -11,6 +11,11 @@ summary: Zurich Life Japan discloses breach exposing up to 1.5 million customer
 tags:
   - general-media
   - developing
+industry: "Insurance"
+incident_type: "Data Breach"
+affected_records: 1500000
+compromised_data:
+  - "customer records"
 ---
 
 ## Summary

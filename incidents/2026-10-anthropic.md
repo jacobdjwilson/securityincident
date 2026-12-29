@@ -4,7 +4,7 @@ target: Anthropic
 domain: anthropic.com
 status: DEVELOPING
 first_seen: 2026-08-06
-last_updated: 2026-12-18
+last_updated: 2026-12-29
 threat_actor: null
 summary: Anthropic's latest research adds to the growing safety concerns around
   AI from the ability for models to carry out cyberattacks to the technology
@@ -107,3 +107,8 @@ Anthropic's latest research adds to the growing safety concerns around AI from t
 - **Event:** Press Coverage: Meta Joins OpenAI and Anthropic in Reporting AI Exploit Incident
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Infosecurity Magazine Report](https://www.infosecurity-magazine.com/news/meta-ai-exploit-incident/)
+
+### 2026-12-29 16:16 UTC
+- **Event:** Mainstream Media Pickup: Cyber stocks are up on Alphabet&apos;s AI breach — plus, our next moves on Anthropic, SpaceX
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [CNBC Technology Report](https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html)

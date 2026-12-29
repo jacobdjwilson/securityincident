@@ -11,6 +11,8 @@ summary: ZeroTier confirms data breach, urges users to recreate their networks
 tags:
   - general-media
   - confirmed
+industry: "Information Technology"
+incident_type: "Data Breach"
 ---
 
 ## Summary
