@@ -11,6 +11,8 @@ summary: South Korean Power Company Data Breach Exposes Classified Military
 tags:
   - general-media
   - developing
+compromised_data:
+  - Proprietary Source Code & IP
 ---
 
 ## Summary

@@ -4,7 +4,7 @@ target: Bank of India
 domain: ""
 status: DEVELOPING
 first_seen: 2026-12-25
-last_updated: 2026-12-25
+last_updated: 2026-12-28
 threat_actor: null
 summary: Bank of India Halts Fund Transfers After Suspected Data Breach Bloomberg.com
 tags:
@@ -28,3 +28,8 @@ Bank of India Halts Fund Transfers After Suspected Data Breach Bloomberg.com
 - **Event:** Mainstream Media Pickup: Bank of India Halts Transfers After Data Breach Bid - Dawan Africa
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Dawan Africa Report](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRXpENDVxbGFyVUo4WDRMWS1tRTBFOUFoSFdpblJabDNpdDd3NFN5ZVZkR2ZGVHJEWmIwR0lGeDU0WmxubnJhUkVWV1BrNkFYMzR2RTRhNU45cGdEdE11MnptaUVTd2RRaTZOa3dUMWM0cGNfbEY2cWFmU2FPSTR5ckVlbHFXQm5r?oc=5)
+
+### 2026-12-28 11:31 UTC
+- **Event:** Mainstream Media Pickup: Bank of India Halts Fund Transfers After Suspected Data Breach - Insurance Journal
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Insurance Journal Report](https://news.google.com/rss/articles/CBMifkFVX3lxTE5uN21kcU9Jbk4xOVh3X2UySTdobXRYenhrSkVwVmFSTFFYTjRFVnk1THdWdFhJME10dzUxVVlzN0Jvd0FVUXJ1dHA0SHhWM0FyV1RCLTF2LTV1Y0haay1wSl9kWVo1cm96MWxuUFgxWFpaajA3b0hkQmVNNjdrQQ?oc=5)

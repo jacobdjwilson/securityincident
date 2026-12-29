@@ -13,6 +13,8 @@ tags:
   - developing
 affected_records: 860000
 industry: Government
+compromised_data:
+  - Financial & Banking Data
 ---
 
 ## Summary

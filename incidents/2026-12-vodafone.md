@@ -161,3 +161,8 @@ Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, p
 - **Event:** Press Coverage: UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [SecurityWeek Report](https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/)
+
+### 2026-12-28 10:14 UTC
+- **Event:** Mainstream Media Pickup: Vodafone Data Breach Affects Up to 25,000 UK Customers - Hackread
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Hackread Report](https://news.google.com/rss/articles/CBMibkFVX3lxTFBaZVVjU0J5bk5obXNDM2YyMVVQUWhyal9ENk55aHFkc05ReEhscktvY2NRbE9HZ1NNX3FXVGlCTE04ODR4TFplTGt2ZWNPbE1iZGQ4SU9FQlc3OWlJQ0xkcTBqTG40dWJQNEJURWhR?oc=5)

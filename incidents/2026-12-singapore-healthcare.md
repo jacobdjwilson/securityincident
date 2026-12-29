@@ -17,6 +17,8 @@ tags:
   - acknowledged
 affected_records: 1100000
 industry: Healthcare
+compromised_data:
+  - Customer / Employee PII
 ---
 
 ## Summary

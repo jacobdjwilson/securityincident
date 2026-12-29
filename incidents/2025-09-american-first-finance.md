@@ -4,7 +4,7 @@ target: American First Finance
 domain: americanfirstfinance.com
 status: CONFIRMED
 first_seen: 2025-09-12
-last_updated: 2025-09-12
+last_updated: 2026-12-28
 threat_actor: null
 summary: Washington State Attorney General formal data breach disclosure notice
   filed by American First Finance affecting 4,333 residents.
@@ -14,6 +14,9 @@ tags:
   - washington
   - confirmed
   - california
+  - general-media
+  - developing
+  - media-pickup
 affected_records: 4333
 regulatory_filings:
   - regulator: Washington Attorney General
@@ -58,3 +61,13 @@ Washington State Attorney General formal data breach disclosure notice filed by 
 - **Event:** Washington State Attorney General Breach Notice (RCW 19.255)
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [Washington State Attorney General Breach Notice (RCW 19.255)](https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA34650.pdf)
+
+### 2026-12-28 16:05 UTC
+- **Event:** American First Finance Data Breach Lawsuit Investigation - Claim Depot
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Claim Depot Report](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcU5CWWRDbldYbFJRRk0tbGZldDB4ckpQRUhLaE5QcWJQMmdWMFUtWTlDNDZPcUJ4cEhKLS1vUkhtVGd6NG9Bb2lnMWVLZUdpNWpBS3FYTVNHVzlFSGxQXzdQR1NJREFoQTdKNVBGblY5UVRtUzI1YjIyMXNQb3hpaFNwckZUcTIz?oc=5)
+
+### 2026-12-28 15:50 UTC
+- **Event:** Mainstream Media Pickup: American First Finance Data Breach: SSNs Exposed - Claim Depot
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Claim Depot Report](https://news.google.com/rss/articles/CBMieEFVX3lxTE9OTEpwNFVVMEw2TEVUSzMxZGJmZ2NRRUE4ajIzNnBMMExzTnNkaXNaWk9jWDMyY1pCcTB5UHlKMGRYWjdGd1dSeHJic0c0N09UejJPMmZRQWVWbldhbG41MTNpRnBHNVd0alAwR3piUmJVRUFmMnlkcw?oc=5)
