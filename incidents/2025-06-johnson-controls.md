@@ -4,7 +4,7 @@ target: Johnson Controls
 domain: johnsoncontrols.com
 status: CONFIRMED
 first_seen: 2025-06-30
-last_updated: 2026-12-26
+last_updated: 2026-12-29
 threat_actor: null
 summary: Washington State Attorney General formal data breach disclosure notice
   filed by Johnson Controls affecting 4,903 residents.
@@ -16,6 +16,7 @@ tags:
   - california
   - general-media
   - developing
+  - media-pickup
 affected_records: 4903
 regulatory_filings:
   - regulator: Washington Attorney General
@@ -65,3 +66,8 @@ Washington State Attorney General formal data breach disclosure notice filed by 
 - **Event:** Johnson Controls Data Breach Settlement: Claim by Feb 1 - FourWeekMBA
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [FourWeekMBA Report](https://news.google.com/rss/articles/CBMipgFBVV95cUxNMGg1aDNVODBuODNEYWVvMjFnUjZSR2VKaUdoVmVsaHVZZGhXNXo3NEYxRnhKRndGWkhPc0MtTmVCWkxEbDRKZ0p6ckZiVURUeEtUQkFnMHdERXBMTTBmeUdmNWNSSTVpbHpuUWptNVJHYVJPNXd0c2FJVDBuVGFkbVVVNWFBWnZSdDVnTm5pak43U3duXzhTaXVyYTlEM3hMQ196M1lR?oc=5)
+
+### 2026-12-29 10:00 UTC
+- **Event:** Mainstream Media Pickup: Johnson Controls Data Breach Settlement: Who Can Claim by February 1 - Digital Boom
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Digital Boom Report](https://news.google.com/rss/articles/CBMiekFVX3lxTE9uWXNMaTFYaTgxVEdVMmtReE9SMTlhQXptbEd0Qk1WM1pkdVBmNDdMS1IxTkNVUDhKVjlpUVBfRFpBUFktQTJpM0hpbkk1UDkzemR5RS1BdVlYWjJWdTdrSEJMbWxONDNYdTVTN3pPelMyRFV0QUFjbXF3?oc=5)

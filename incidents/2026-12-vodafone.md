@@ -4,7 +4,7 @@ target: Vodafone
 domain: ""
 status: CONFIRMED
 first_seen: 2026-12-27
-last_updated: 2026-12-28
+last_updated: 2026-12-29
 threat_actor: null
 summary: Vodafone has confirmed a data breach affecting fewer than 25,000 UK
   customers, potentially exposing personal information, bank account details,
@@ -166,3 +166,13 @@ Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, p
 - **Event:** Mainstream Media Pickup: Vodafone Data Breach Affects Up to 25,000 UK Customers - Hackread
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Hackread Report](https://news.google.com/rss/articles/CBMibkFVX3lxTFBaZVVjU0J5bk5obXNDM2YyMVVQUWhyal9ENk55aHFkc05ReEhscktvY2NRbE9HZ1NNX3FXVGlCTE04ODR4TFplTGt2ZWNPbE1iZGQ4SU9FQlc3OWlJQ0xkcTBqTG40dWJQNEJURWhR?oc=5)
+
+### 2026-12-29 00:19 UTC
+- **Event:** Mainstream Media Pickup: Vodafone confirms data breach affecting thousands of UK customers - SC Media UK
+- **Verification:** CONFIRMED BY TARGET
+- **Source:** [SC Media UK Report](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQUVBWFhFVUpSYzIyQVkxd256MTAyS0JtWUFTaDZpcHkxc1RHdGNVbmdhZGNNVFVScWlMY0cxNG11Z2MwdUZZTHVpejFQNGNmXzdaa1J4UjRwM2dlRDRhaW54cGVFMk5xdF9jMUlsem8wTlFTa2J0Z3JmdWlLZlJ2M3kxTHN6R2ZlMEVySkpEMnFQZzcxZDVQN3NsN1RLYVU?oc=5)
+
+### 2026-12-29 02:28 UTC
+- **Event:** Mainstream Media Pickup: Vodafone Data Breach May Have Exposed Bank Details: Check for Unknown Direct Debits - Tech Times
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Tech Times Report](https://news.google.com/rss/articles/CBMizgFBVV95cUxOdVVwbGVqOXk2RlJZTDZSakFLSVhEanVrZmtOa1RlNDRlRnNMSEdxVXlTejUyTjBIbXFoN1Q4cnI1QUM0SVRpRU1GNnAxMUdYMTU3WEdpS19LbkZ0T3l6dVczTENaVW12TXoxMDh1S0QyWW9NX2JJRTMwYm85bzd6c3JmNy1XajhOcWQ4Ty1QRGtxY0hKQnVHb2Q1SGV6SURROVZGa2xXOVV6SEozR0JZRG13Q0hueWxRcGpZdjlOYmV1Y3cwczRaYVdpMTVYZw?oc=5)

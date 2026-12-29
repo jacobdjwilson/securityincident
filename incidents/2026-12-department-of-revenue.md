@@ -11,6 +11,7 @@ summary: Department of Revenue reports ‘unauthorized access’ to personal
 tags:
   - general-media
   - developing
+  - media-pickup
 compromised_data:
   - Customer / Employee PII
 ---
@@ -25,3 +26,18 @@ Department of Revenue reports ‘unauthorized access’ to personal information 
 - **Event:** Department of Revenue reports ‘unauthorized access’ to personal information - 5 EYEWITNESS NEWS
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [5 EYEWITNESS NEWS Report](https://news.google.com/rss/articles/CBMirwFBVV95cUxObzFOSnpjV2dONnlpaC1GVVo3ajNiQlRFY3FGdEEyNjdyMVp3eG53dDVxajhXSk10N2R0Y0JKQVB0RHB1cFk2RVdzWjV2WExMSUZEczBEck51eEh2UnR3RGQ2eUN0T3hKSHpHTjByTDZMWjdvX3RXM0VWRHJXRVdCcU4wS0FQNzZpTm5EX0hiRGo0UDNfQVBmSVpKNkc5WEQ0QjlrT1BJdVY4NjNlTlhZ?oc=5)
+
+### 2026-12-28 21:30 UTC
+- **Event:** Mainstream Media Pickup: Taxpayer data may be exposed after 'unauthorized access' to Minnesota Department of Revenue website - FOX 9 Minneapolis-St. Paul
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [FOX 9 Minneapolis-St. Paul Report](https://news.google.com/rss/articles/CBMipwFBVV95cUxNV2tBeGRuTWlsb2dMcnhyZGNidzBpcm1vVERMbDZ5ZGlxVklMOURwNmdsbFVIbEJzY21jSHE1MHpmZExuTnZaaHo4ZDU0cWFPWFMtZGhfLWJTaTV5VFA3aHFaTlNWVVdVd1BEajlvNTNzbmhzYzJ1Z3RQdmhveHp5QzFjazhiN2QxMmRxM1NWWnc2Z1FwTXRPVEV3dF95Z1JpUE0wUU8xTdIBrAFBVV95cUxOQk1MSVBfUWc2SzNfX192RndqcHNjcERWLTZCaFRsbEpBM1FUTWtGeXBTOFhpQlNiQzRlRUhiNWlTb3ZJVkYzOUNEdjRidHhyQzVzVzJnQ2ozZEFJN3Uzc0hCQkNRVks0cjlEeFlzSmNRcjUzdlBMQ1dURzdrSXVBVlZIc012UzFJSGhsN3VidHAtUUMxWmZEYXdsZGJmNDRxNDhSR3dyb2lNOWhh?oc=5)
+
+### 2026-12-28 22:38 UTC
+- **Event:** Mainstream Media Pickup: Minnesota Department of Revenue discovers unauthorized access to public website, as taxpayer information potentially accessed - KROX
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [KROX Report](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQjRRNFlJc1hWbXRFc2p0RFZEa3RfWnY3SW5ldnl0ckpjbWI2UkVMM2xQU1RKSG5mYzE5cnJqcmRncnhicTZ4bkFXeWdOUkZGYmppclVWR0xDcjc3Vmt5NUM3eEtCaGRwLTJFTjE1M3hJMGFlc1lyN29jN2F5d1pvYjlkSmdsVVZNZ2FrV1dHZE9acXdnNEREVHYyMjNBQ0IyclB3dGg4dWFmUTVVdXpJSGIwNmlZOVlKR1h0a0czM21Obm1kenE2VXFpaS00d3N1NHp2NGx6aDJtMzJV?oc=5)
+
+### 2026-12-28 22:38 UTC
+- **Event:** Mainstream Media Pickup: Minn. Department of Revenue discovers unauthorized access to... - Albert Lea Tribune
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Albert Lea Tribune Report](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOaUp3Zkt1ZFA5T0xzYWtENGhFUWxsSEZkdldLdzV4ZGVtUHNSOF9fMW9JclpsVnJhM2I0LUh0VjlxTE1GMlUtMGJvSDdqRk1lYVBnTGxfa1haRkNYWVRUYW80RW5YdzFVckd5MF9vNll0TzBBTzVudnNNc21YbkhSckRMeE1TcWlPR0UxMlVMcFpTY2cyWGFJTWNxTDdfbENGZVl1U1A4QVVhLW8xZVJzZDNEdmd4cmtNd2NGMEJRZ3lrRXNJNDB0ZXFGbW11ZlFfR2U2d2dWeTVUWUtqSXprNGxyMVlvNmRpdmliWDJyTTVSS1VXeEE?oc=5)

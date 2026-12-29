@@ -4,7 +4,7 @@ target: Advantest
 domain: advantest.com
 status: CONFIRMED
 first_seen: 2026-10-05
-last_updated: 2026-10-07
+last_updated: 2026-12-29
 threat_actor: null
 summary: Advantest Corporation is notifying affected individuals that a
   ransomware attack earlier this year exposed their personally identifiable
@@ -17,6 +17,7 @@ tags:
   - state-ag
   - california
   - confirmed
+  - general-media
 compromised_data:
   - Customer / Employee PII
   - Authentication Credentials
@@ -56,3 +57,8 @@ Advantest Corporation is notifying affected individuals that a ransomware attack
 - **Event:** California Attorney General Data Breach Notice (SB-24)
 - **Verification:** CONFIRMED BY REGULATOR
 - **Source:** [California Attorney General Data Breach Notice (SB-24)](https://oag.ca.gov/ecrime/databreach/reports/sb24-630848)
+
+### 2026-12-29 07:37 UTC
+- **Event:** Advantest data breach · Feb 19, 2026 - Hacked.com
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Hacked.com Report](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBCQTQ0NWR3RmRNM0s3M0tvcHhza3ZrMThnNUlESTJmRnpGd29ZMnVQMm1KcTZDS1pyWDh2NjZ0eUVMdklmTnB6ME04cTZILWkwMk5BQjR6cTZ4a3hXLTF1VHlxU3JZQQ?oc=5)
