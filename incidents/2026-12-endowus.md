@@ -4,7 +4,7 @@ target: Endowus
 domain: ""
 status: DEVELOPING
 first_seen: 2026-12-29
-last_updated: 2026-12-29
+last_updated: 2026-12-30
 threat_actor: null
 summary: Endowus hit by data breach after security incident involving
   third-party vendor Yahoo News Singapore
@@ -34,3 +34,23 @@ Endowus hit by data breach after security incident involving third-party vendor 
 - **Event:** Mainstream Media Pickup: Endowus alerts clients to data breach after third-party vendor ‘Nightfall’ security incident - https://internationalfinance.com/
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [https://internationalfinance.com/ Report](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcERoRm1OVTN0SDVNR2VJeDJJRnhoRnd2WVlQTllKZ3ppWkRqQ2tpc3NQeUVqcmNjQm5JajdmTWFiUlBncmQ3V2xDbUw3N2N5UjAyV1hqTS1pcFg4Q1doRGFzUWhNdnpaendXcVpJX2FtWnJkamFzR3FfS2R5MFJqamN5alZQTmZCajBzMFZaaWlYeVpBbWQxMUpXSDdEYmMwQWNNakI2US1VMVY5Qk5zM08yeFoyUExxTzFFb1c5a3FvZlgybXNwckFFNVIyUE9WSUV0dzBvbDdxQQ?oc=5)
+
+### 2026-12-30 13:05 UTC
+- **Event:** Mainstream Media Pickup: Endowus Nightfall Data Breach: Were Accounts Accessed? - Gridinsoft
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Gridinsoft Report](https://news.google.com/rss/articles/CBMiakFVX3lxTE9OZ1FycDZsQWNMX0k3QS1fUjNaRFo5LTZhaF9Mc2s4N0VKUXM4ZG1WZk1HQXg4OUc3Mk9DVkNHOUloNnRKeGViUTlrQ2J6dVplV0JRczJ1azRZX1JNUUxWcnVsR0xsR3VVRkE?oc=5)
+
+### 2026-12-30 09:33 UTC
+- **Event:** Mainstream Media Pickup: Endowus says vendor breach exposed client data, no sign of account access - ET CISO
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [ET CISO Report](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUkVaVkVQaFAzMlE1NzNuWExFbnJUSjRuWjNVQ0FRaU9NTEZTTnNoZzhFQVBlMXh4bGZvY0ZlOFVWOUN1TlN4bGlpbUZrcnUtWU03YUJjQVlaajFGNDJndFAwYWNsazJsX3BfWjd6a29HclRsQ05icmY1OWpvczloM015TE9aQjJHQ2lyRERtSmNDbjJIWjJzV2dORERjNTRCa3dCaGdDNDY5c3doajBuWUNmbXQwRWloT2tfMU9JT3huNS1UOW1LNXVscWlnLUlnc0VSMWFwTXJwWTTSAeABQVVfeXFMTVhBelVRR0hCZHNEWW5LbnFVVDgzamJwa0h6Y0xBZE1Id2JVX3ZzU21McGVJLTJMV2cyc2FLX2UtOVIzOUpDbVdEWVo2MGVZMkxnVkFtcy10cWNUQ3h2SVJnVU14Nks1cVQwX2tzLVBGOVY4bWh5STlpODFSQVpZbXU1Yi11ZXBodHZqV0NjczB5azhnbFBWOHhmeXFNNy1EVzBfUzNERUlfVEUzVHdVQVhEemlWV2d1U1AxdnFqTmltQlNPRlduWXBuQUFPN1VlX2pMemlObWtWejVyQ21uNE8?oc=5)
+
+### 2026-12-30 05:37 UTC
+- **Event:** Mainstream Media Pickup: Singapore’s Endowus suffers third-party data breach - ET CIO SEA
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [ET CIO SEA Report](https://news.google.com/rss/articles/CBMiugFBVV95cUxNSG14YjFXOGxMWVRQQTJzTkRmNTFES2piQUJMelo4Wkp4SVhJNkZLZUZPUVZrajU4WmQ2Q1BQcHF0OGJwVmdMUThraDBmRTJMZTkxRGdCeEdWd1hBZUJXXzNzU2tZYUdLUzIzTElvVFNwVmo3ek53OTZZMWZLb2lPWm1lZExES25DU0hidWR0NmZicHlRclpGZW42YzhMeHI1UWt0M1pxXzZkN19tWG94OXdCUVl5RWNCQVE?oc=5)
+
+### 2026-12-30 10:32 UTC
+- **Event:** Mainstream Media Pickup: Some Endowus customers wary of scams, rethink investments after data breach - CNA
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [CNA Report](https://news.google.com/rss/articles/CBMioAFBVV95cUxPYnAtb0pyS1JGY0dHY1VLMFhxNldjSnAwUVZycHZCZjN5UXBfSTFGZjJCdWRFYlZhcWl0aE52WW1PZk1VdXdIV0UzTVZkemJvUGI1MEppN0lVOWk4NEprWWdTMzdqUHFtLTYyS3hnQ0MyR1B4dkE2aXA4NGItYTVObzBLMHdod2lSQXpZSkNIZjh4RWU0N2Y5MG43T2tLeUR0?oc=5)

@@ -1,11 +1,11 @@
 {
   "status": "OPERATIONAL",
-  "last_run": "2026-12-30T03:59:43.831Z",
+  "last_run": "2026-12-30T13:19:49.803Z",
   "cadence": "Every 6 hours (00:00, 06:00, 12:00, 18:00 UTC)",
-  "total_indexed": 858,
-  "recent_90d_count": 348,
+  "total_indexed": 864,
+  "recent_90d_count": 354,
   "last_discovered": 6,
-  "last_updated": 12,
+  "last_updated": 14,
   "verification_pass_rate": "100%",
   "open_weights_engine": "Active & Deterministic",
   "feeds": [

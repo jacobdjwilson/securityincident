@@ -4,7 +4,7 @@ target: Matilda hospital
 domain: ""
 status: ACKNOWLEDGED
 first_seen: 2026-12-29
-last_updated: 2026-12-29
+last_updated: 2026-12-30
 threat_actor: null
 summary: Matilda hospital hit by data breach, investigation under way South
   China Morning Post
@@ -31,3 +31,8 @@ Matilda hospital hit by data breach, investigation under way South China Morning
 - **Event:** Press Coverage: HK: Matilda hospital hit by data breach, investigation under way
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [DataBreaches.net Report](https://databreaches.net/2026/12/29/hk-matilda-hospital-hit-by-data-breach-investigation-under-way/)
+
+### 2026-12-30 06:21 UTC
+- **Event:** Mainstream Media Pickup: Hong Kong Health Department Investigates Matilda Hospital Data Breach: 5 outlets compared - NewsCord
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [NewsCord Report](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdmtWSS1pME5LQVVrWmRTRklrTlQwZ3pNZmZvLTdMWkZ0UGRqdTZ6S3ZIMkNTV1BROUQ5NElGbG1GWGttOXdDLTFiVFNNRDZRZi0zaW94U0J3b3R6dXFsaXgxNjNGYUlldy1BUV82TWNIYXZKX3F6TUNDOS1zcjN2cmhqSDlUTUY2SkkyVk5ZaFRJVTdmV3JDaF90VVdiTEV5WFUwMjJobHFYMno1TlcydjBpLTBjSGF4d0dCcE9pc2NqUFRYdzEtVjdPQ1FaUjlTeXNrdVVyeDdqaFU?oc=5)

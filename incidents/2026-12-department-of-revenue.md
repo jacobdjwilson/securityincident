@@ -62,3 +62,8 @@ Department of Revenue reports ‘unauthorized access’ to personal information 
 - **Event:** Mainstream Media Pickup: Minnesota Department of Revenue: Data breach could impact 20,000 taxpayers - InForum
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [InForum Report](https://news.google.com/rss/articles/CBMisgFBVV95cUxNdm56czhIQnRXZXRCT1ZWOUVwaHdMYVFfQmZ2QU1RQkk2YVZaSlE1NnNVaC1rX19tY2tEZVdHUk9mY0JoUmgxMmJXVzVXS2tUN2FoYVg4TTkyMGFEM3A1X0VXNTNTUEM0Vy1sQmdMd1RDVkVVNEhfWVc3YmRGTERtNzNJSHRObkE1WGZpVFBtY1JHN0c1N2VYc3lvLTJ0OElDRkxOMWRLNTI0MXN5NDZ1Vm9B?oc=5)
+
+### 2026-12-30 07:51 UTC
+- **Event:** Mainstream Media Pickup: Minnesota Department of Revenue: Data breach could impact 20,000 taxpayers - Red Lake Nation News
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Red Lake Nation News Report](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdW9fRC1zWE0zamVvOG9VWmFSaHJzeTJ1QzJTMlp2NUE1dDFoaktEOUlwSVJ2c19MSEx2dGpNZk9PU056TlVmSjNMUUtuWkxkMWo3UzgybWp5bnVEeG9SNjFUS1VUaHkweWVFNDF1cHFyWlRzNjJwbE52Mkd1a2JPN0RkMVNZVDJLNmdMeFhEaGtGMnVPSldseGxSQmQxMVBkODQ4d21FNTNzdjE3MTlmSDhMN2R4U3gwUGNsQ2tDWVN0Sk1Dal82czVSeEw4TGFfbENqLXRDRQ?oc=5)
