@@ -4,7 +4,7 @@ target: Department of Revenue
 domain: ""
 status: ACKNOWLEDGED
 first_seen: 2026-12-28
-last_updated: 2026-12-29
+last_updated: 2026-12-30
 threat_actor: null
 summary: Department of Revenue reports ‘unauthorized access’ to personal
   information 5 EYEWITNESS NEWS
@@ -52,3 +52,13 @@ Department of Revenue reports ‘unauthorized access’ to personal information 
 - **Event:** Mainstream Media Pickup: Minnesota Department of Revenue Investigating Potential Data Breach - Marshall Radio
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Marshall Radio Report](https://news.google.com/rss/articles/CBMimgFBVV95cUxNaWh3NWF2OTBfTnUzc3lnTmRpNHI5SmF1elhTdXVydTF0bmUtN2V0alo1Snc5SUN3LU03TE1TTFNEcWRRN0tVeVI5VWl4ZS13aTJMNGRMVFo4QjhmUG5mOG5FODdZZEdaRkpHUWtoZnJESDJnN25rclBOVHMxVEhMVzEtYmpnazU3LWFNYVVjXzR4THQwb3JrX2R3?oc=5)
+
+### 2026-12-30 00:08 UTC
+- **Event:** Mainstream Media Pickup: Minnesota Department of Revenue says data breach notices are coming; experts share ways to protect yourself now - 5 EYEWITNESS NEWS
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [5 EYEWITNESS NEWS Report](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPenRJQUdBTG5UZ0pvUDlrWVNjSXB3a29HcFg0UUpCQUNGWHpVNThxZnZOQVAtdUNBUHM0SzlZZzl1eWxVb195OFZWOXYycmhubVk1emdlZmZZakcxaTVkTDhCSnB3dW12V3g4OXY4WEVqUDU2aEZBYlZfM0lLYzJHdWlJQzlXSGpYdGRmdGhPZ1ZQSHlzeXFWUXZEUXFyYnpWOWhBdkUwVFpGSXFUaGxPNUdiZ2tjNWFqaFpPVjczQ3k0eXVXemVrRzNsMVJEbXNuWUZWMmJpaFJCSWU3NmhEQQ?oc=5)
+
+### 2026-12-29 19:35 UTC
+- **Event:** Mainstream Media Pickup: Minnesota Department of Revenue: Data breach could impact 20,000 taxpayers - InForum
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [InForum Report](https://news.google.com/rss/articles/CBMisgFBVV95cUxNdm56czhIQnRXZXRCT1ZWOUVwaHdMYVFfQmZ2QU1RQkk2YVZaSlE1NnNVaC1rX19tY2tEZVdHUk9mY0JoUmgxMmJXVzVXS2tUN2FoYVg4TTkyMGFEM3A1X0VXNTNTUEM0Vy1sQmdMd1RDVkVVNEhfWVc3YmRGTERtNzNJSHRObkE1WGZpVFBtY1JHN0c1N2VYc3lvLTJ0OElDRkxOMWRLNTI0MXN5NDZ1Vm9B?oc=5)
