@@ -4,7 +4,7 @@ target: Vail Resorts
 domain: ""
 status: CONFIRMED
 first_seen: 2026-12-24
-last_updated: 2026-12-29
+last_updated: 2026-12-30
 threat_actor: null
 summary: Vail Resorts Confirms Hackers Got Into Its Systems, Staff Warned of
   Payroll and Tax Scams SnowBrains
@@ -40,3 +40,8 @@ Vail Resorts Confirms Hackers Got Into Its Systems, Staff Warned of Payroll and 
 - **Event:** Mainstream Media Pickup: Vail Resorts probes data breach with possible impact on New England staff and guests - WGME
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [WGME Report](https://news.google.com/rss/articles/CBMisgFBVV95cUxOOG1lMW5yRTJGTGtnZGxkRVVIZGpGV09PLXlfMElnTVFOS1ZmZFlTQjNrZmJPNmc5MU1fclJQUi1iZnpkV0VxS1Q0RDctV0lCU3pOUDRsMWlubHdsc0dIZmNVRHJMVlkxM2ExWFFlTkRpd09kSlZ2V3ZwY1FraGlaZ0lHR3NzTmpHZkJQWVVMTXE5MzdBcVRpNXhXZ2JsZ1hNcVYyWUdhVm5INklHVlpnUWRB?oc=5)
+
+### 2026-12-30 18:10 UTC
+- **Event:** Mainstream Media Pickup: Current and former Vail Resorts’ employees should be on high alert following data breach - SierraSun.com
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [SierraSun.com Report](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRXpYSGFMZWVLOWVOa2trR3prd2x2eFJpR1ZaczZXLVRJdUF2aElhM05zdTdRMTd3VkZiQTFNWmtVU0xQNDlkVmwxMmpJYWUyWVd0VDY1SHItempsTUpGRFJMUXVjVW9ZYl9EbS1KUGs5ZktkcGNQZ3NBamJIbVNGS05DSDRzbHZpWElnSHpITF9xeFNEYmxOTG56dm9KajRubWNpRDVGYzVhSkY3bHYtZThrM1pOMmdYTm0w?oc=5)

@@ -4,7 +4,7 @@ target: Coinbase
 domain: coinbase.com
 status: CONFIRMED
 first_seen: 2025-05-15
-last_updated: 2026-12-26
+last_updated: 2026-12-30
 threat_actor: null
 summary: Official SEC Form 8-K Item 1.05 disclosure filed by Coinbase regarding
   a material cybersecurity incident.
@@ -18,6 +18,7 @@ tags:
   - threat-intel
   - developing
   - media-pickup
+  - general-media
 regulatory_filings:
   - regulator: SEC
     form: Form 8-K Item 1.05
@@ -190,3 +191,8 @@ Official SEC Form 8-K Item 1.05 disclosure filed by Coinbase regarding a materia
 - **Event:** Press Coverage: Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/)
+
+### 2026-12-30 15:52 UTC
+- **Event:** Mainstream Media Pickup: A vendor's data breach exposed Coinbase customers' IDs and photos - Claim Depot
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Claim Depot Report](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WZzR5YXhRT19FLUJHYk54aGJzbzFZZFVCdG04U0F2bVJlNFBuSW5CdkZYaHpxTHJSemZPc19rYS1zVFZHYjFYa0RMaTd5Ukh6NksyZ0lJNDRfX0dVODNqYTBJNFppdw?oc=5)

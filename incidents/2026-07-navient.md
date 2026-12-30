@@ -4,7 +4,7 @@ target: Navient
 domain: navient.com
 status: CONFIRMED
 first_seen: 2026-07-02
-last_updated: 2026-12-24
+last_updated: 2026-12-30
 threat_actor: Unknown / Unattributed
 summary: Student loan servicer Navient disclosed a third-party ransomware attack
   affecting legal service provider systems containing Navient corporate data.
@@ -16,6 +16,9 @@ tags:
   - confirmed
   - general-media
   - developing
+  - investigative
+  - acknowledged
+  - media-pickup
 industry: Legal
 incident_type: Ransomware Extortion
 affected_records: null
@@ -93,3 +96,8 @@ Student loan servicer Navient disclosed a third-party ransomware attack affectin
 - **Event:** Navient claimed to have been hit by data breach (NAVI) - Seeking Alpha
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Seeking Alpha Report](https://news.google.com/rss/articles/CBMijgFBVV95cUxNNFB5WDRQN2RoT2FUdWp5ZG03bUJVYUV6N0h6c2p6ZGpqYUdmQ2RkUURreXI0TG1OVUk3YmJaZlpqQmN6SUhxeGZGNU5aOEVNQ3ZoQ18wN29FeGpsU1JoX0hzUHd4N0U4eE1yS3ZBZVRGQ1FOTlVfSnk2NU9fb0taRTFQWHN2RVdpZU1zaGV3?oc=5)
+
+### 2026-12-30 17:28 UTC
+- **Event:** Press Coverage: Navient Investigates Claim That Hackers Stole 1.1 Million Student Loan Records
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [DataBreaches.net Report](https://databreaches.net/2026/12/30/navient-investigates-claim-that-hackers-stole-1-1-million-student-loan-records/)
