@@ -4,7 +4,7 @@ target: Woolworths
 domain: woolworths.com.au
 status: DEVELOPING
 first_seen: 2026-12-04
-last_updated: 2026-12-23
+last_updated: 2026-12-31
 threat_actor: null
 summary: Australian retail giant Woolworths reported $180 million in sales
   losses after a cyberattack forced it to shut down online shopping last week.
@@ -74,3 +74,8 @@ Australian retail giant Woolworths reported $180 million in sales losses after a
 - **Event:** Press Coverage: Woolworths Australia Website Offline Following Suspected Cyber Incident
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Infosecurity Magazine Report](https://www.infosecurity-magazine.com/news/woolworths-australia-website/)
+
+### 2026-12-31 00:47 UTC
+- **Event:** Mainstream Media Pickup: Australia's Woolworths loses $647 million in sales to cyberattacks, recovery underway
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMixAFBVV95cUxPRmh0RTVPN2N6VF95Rm55SlJkX09fd2dDZllrV3RUZlVheDJQSVB5QlZHMzkteFBrNkxBd21jX0M3RXZzNlBJT0tNV2lwTEFJQ0pNRGtqZWZHMEtHSUlTdVl1UXFkVDRrUGFSUjB2a0YwVGhJcHFxT0F6WDNYRzBibndkRWlLa0tJRWJGZmMwRlIxOXRmUmhKaHpGZmJZM2MxRVlTRFV6VWVsd25IYzI4NmRVbi0wM3FMb3FDMnU4NzBjeG5u?oc=5)
