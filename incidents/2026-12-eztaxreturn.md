@@ -44,3 +44,8 @@ ezTaxReturn provides online services for preparing and filing federal and state 
 - **Event:** Mainstream Media Pickup: ezTaxReturn data breach exposed SSNs and tax documents of 2.6M people - Claim Depot
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Claim Depot Report](https://news.google.com/rss/articles/CBMiakFVX3lxTFBvdDVyMmFqdG9NaW54cFo3NGJVVkIxcFE0YlVmSUZ1blFFa2pHaTlPWkVGb2lIZTNNbHUtY2pEc2xlMlBNWXZ2am0xSFM1WlBReEVDWGVBa3BBMWVEcGlTNkJ4cjdzdmtGTEE?oc=5)
+
+### 2026-12-30 22:30 UTC
+- **Event:** Mainstream Media Pickup: PRIVACY ALERT: ezTaxReturn.com, LLC Under Investigation for Data Breach Affecting Approximately 2.6 Million People - Law Firm Newswire
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Law Firm Newswire Report](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWElnejl0dzUwZGJpZzZXbFMtVVd2RFJoemxpS1hBek9BTVM5QmhHZUE1QnZsWkQtMmZHb0J4NW5ZblQ5OXl1MVBjNlBZLW0tRktZbmFpdFdNN1VKUDE2QlFmczdNVVBFWU5aTlc0VlpxSTdvTV95c09rdmkxS2ZjaEZvNHZ5cjhYZjZMNzZOR1cxMjFLcm43Vll5bkpuY3Y5THJaRkxXa3J1VFUteDhvRmZzY2pySk4yZnZ5RXhReWlWZUVsU1dUUkdvOUxqREJvSVRMRzBGRzFJLVg2M1lfNTdDWQ?oc=5)

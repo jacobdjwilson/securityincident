@@ -4,7 +4,7 @@ target: Brunello Cucinelli
 domain: brunellocucinelli.com
 status: DEVELOPING
 first_seen: 2026-12-15
-last_updated: 2026-12-16
+last_updated: 2026-12-31
 threat_actor: Emperador
 summary: Brunello Cucinelli was listed on the Emperador ransomware extortion
   leak portal. Unverified extortion claim alleging unauthorized network access
@@ -37,3 +37,8 @@ Brunello Cucinelli was listed on the Emperador ransomware extortion leak portal.
 - **Event:** Brunello Cucinelli Listed on Emperador Ransomware Extortion Portal
 - **Verification:** UNVERIFIED CLAIM
 - **Source:** [Emperador Ransomware Leak Site Claim](https://www.ransomware.live/id/QnJ1bmVsbG8gQ3VjaW5lbGxpQGVtcGVyYWRvcg==)
+
+### 2026-12-31 09:19 UTC
+- **Event:** Mainstream Media Pickup: Italy's Brunello Cucinelli says data stolen in cyberattack, receives payment demand
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMivAFBVV95cUxOVTNOUThscVJTUW8tVzVuOXFORmlYUVBqTldWX01YVHVJYmpVWGYwcFdmN3VaVXRrWXpFZEQtbFdtNzZSeTE0Zm5DM2k5VXNyczZkd3VmdmE1LXdtcEQxYUxGYTZWVWIzRFpaSUhSa0d6VktSU01CYmhYR0Vuc29reHhnd3JhT0ZQOGpqRzZzcldxMHlkbUMxbFoyUHBMM200Unl6NVJualpReExsZDRzdEMyNG9ubkhBMmJuWg?oc=5)

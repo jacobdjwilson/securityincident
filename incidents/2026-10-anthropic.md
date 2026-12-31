@@ -4,7 +4,7 @@ target: Anthropic
 domain: anthropic.com
 status: DEVELOPING
 first_seen: 2026-08-06
-last_updated: 2026-12-29
+last_updated: 2026-12-31
 threat_actor: null
 summary: Anthropic's latest research adds to the growing safety concerns around
   AI from the ability for models to carry out cyberattacks to the technology
@@ -112,3 +112,13 @@ Anthropic's latest research adds to the growing safety concerns around AI from t
 - **Event:** Mainstream Media Pickup: Cyber stocks are up on Alphabet&apos;s AI breach — plus, our next moves on Anthropic, SpaceX
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [CNBC Technology Report](https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html)
+
+### 2026-12-31 10:47 UTC
+- **Event:** Press Coverage: In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [SecurityWeek Report](https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/)
+
+### 2026-12-31 08:51 UTC
+- **Event:** Press Coverage: Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html)

@@ -4,7 +4,7 @@ target: PaperCut
 domain: ""
 status: DEVELOPING
 first_seen: 2026-12-24
-last_updated: 2026-12-28
+last_updated: 2026-12-31
 threat_actor: null
 summary: PaperCut has warned that threat actors are actively exploiting multiple
   zero-day vulnerabilities in internet-facing instances of its NG/MF print
@@ -14,6 +14,9 @@ tags:
   - threat-intel
   - developing
   - media-pickup
+  - cve-2026-107101
+cve_ids:
+  - CVE-2026-107101
 ---
 
 ## Summary
@@ -36,3 +39,8 @@ PaperCut has warned that threat actors are actively exploiting multiple zero-day
 - **Event:** Press Coverage: PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [SecurityWeek Report](https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/)
+
+### 2026-12-31 08:48 UTC
+- **Event:** Press Coverage: CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut
+- **Verification:** GOVERNMENT ADVISORY
+- **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html)

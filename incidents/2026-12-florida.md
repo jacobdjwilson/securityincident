@@ -43,3 +43,8 @@ Florida faces third data breach this year WCJB | TV20
 - **Event:** Mainstream Media Pickup: FWC data breach: What Florida law requires agencies to tell you after a hack - WPEC
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [WPEC Report](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNDZHT1M5Qlpiek90Vk9wTklJWkNVZGNzeWQ0Z2RVRG1fRWliMS1IeTZXNTdNUWFJMlZma2ZaMFM4SW5jNW5heVBfdlJlQXZQMmcwdnU0NFZJS3hwb0x1WTRfUkczdGg3dVpRZDJUNC03MGloQ3JQb0Y5WlNOUERJc1BIVno0VGNOZ0pmU25tamIzeWdEMGtxeFVTQmZGZElzcU9hT0h6NnhPQ1c2Zjc4VUhZczZwSHdZT20wTlItSnBsUnJCM21wRVEwRmtVQVdMUUdtc2pkUmpTb1RMTE9oaTFTcHUyVzA?oc=5)
+
+### 2026-12-30 22:25 UTC
+- **Event:** Mainstream Media Pickup: Florida faces third data breach this year - WCTV
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [WCTV Report](https://news.google.com/rss/articles/CBMifkFVX3lxTE9EWjlQUEkyejRXSnBIWmRXTEhjQm40REQ4RGtJaGZFbTBROUVJU0xKcng4alhPOEVLSTFpYm1OQjBQMTZSak5QTk1vdS1IMkFVTm5ZTTNfdHdWODAxX2xWTXFBVUs5RFpXTk5kLVA1NUFNQjRMZjRXWC1LblJsQQ?oc=5)

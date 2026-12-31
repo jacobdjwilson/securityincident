@@ -56,3 +56,18 @@ Baylor Scott & White says personal data of 7.9 million exposed in data breach CB
 - **Event:** Mainstream Media Pickup: Baylor Scott & White Data Breach Lawsuit Investigation - Claim Depot
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Claim Depot Report](https://news.google.com/rss/articles/CBMigwFBVV95cUxNaDlWanNKWVdOVm8tcnAwUnI5STUzMVNSblNVcEpFV2VJSS00UGlYUzJ5NEZuTVcxUHotcU5vU0Z5QXF2NHJHR29xYlNNRGtlZkdPOHFYRGFVZnZORmJrcXg0WnY2TGY4LUo4MERCcnRfdlBldW5ocFRwMzF3N28xSjZhMA?oc=5)
+
+### 2026-12-31 12:41 UTC
+- **Event:** Mainstream Media Pickup: Baylor Scott & White discloses data breach impacting nearly 8 million Texans - The Business Journals
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Business Journals Report](https://news.google.com/rss/articles/CBMimwFBVV95cUxQOTJHX0J0dVhuXzEtYkdWN2p6SkM5M19ZS0lzY2R1amJScjU3d1YxTzBqaU5xZVBXMHlYTkxSNEZ1aTZRV29oR2RSQXB6blJyR1B1UUZTTEJzRTF6OENaVGE1WmZ5X3k3UXNpWUc1UDJxVmJlMEk3SGZua0RoaER5eTJfcFhDR2hZZHVLdkJ5MVNjZy1veXdOT3BFUQ?oc=5)
+
+### 2026-12-31 10:09 UTC
+- **Event:** Mainstream Media Pickup: Data breach at Baylor Scott & White affects 8.8 million people - Bitdefender
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Bitdefender Report](https://news.google.com/rss/articles/CBMijAFBVV95cUxQM3VZX0NtMGMxVDBocWU4TWNiVWdCeFRINjFiM1RWS0JDZVA4dXJ6dGEzZUpBS3NnMmhHdkZUb0dBa18xSnRNLXlzb1ZUSW14VF83dVdlTG53ZzZscXhuRHRhQTFqc2RBSmYxd0ZjcG5oTWp2MEpuRE5HNEpQQ09rOWU5b3dVUlpvMThQbw?oc=5)
+
+### 2026-12-31 04:16 UTC
+- **Event:** Mainstream Media Pickup: Nearly 8 million Texans affected by Baylor Scott & White data breach - cbs19.tv
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [cbs19.tv Report](https://news.google.com/rss/articles/CBMisAFBVV95cUxPN3pPb1MyajNreGZBUWtTVTRyS3ZtbnZBYjMwMUVQcjYydkU1cEZGdDRXVmlfdWhXTldVdklsa1N2OGJCMzVHXzMweVA3UUlfR2tyalRQcnVTakZQMTNxdWM0SXUyX1Y4eVpWU3Rfd000Umd5WFVxcmRGU2ZfcV9tOG1OZHNrNElLUWZPckkwM1Bvd1E2cmRoTHJoeGlrTnpJVG5RQl9uNmJMNVRTOFhPaw?oc=5)
