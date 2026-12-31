@@ -4,7 +4,7 @@ target: Mutual of Omaha
 domain: ""
 status: DEVELOPING
 first_seen: 2026-12-24
-last_updated: 2026-12-25
+last_updated: 2026-12-31
 threat_actor: null
 summary: Mutual of Omaha data breach affects more than 23,000 South Carolinians WLTX
 tags:
@@ -33,3 +33,8 @@ Mutual of Omaha data breach affects more than 23,000 South Carolinians WLTX
 - **Event:** Mainstream Media Pickup: Mutual of Omaha data breach affects more than 23,000 South Carolinians - WLTX
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [WLTX Report](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVTV0aWFKc3dQR0U1ajRSSzhfXzFJa2hudmtJZzdHNWpjbW40M3R4ZnhRTnh2ODM4VWQydXRIWEFZNEZ6YkR1R0dSd2VGOUVWRlc3NGQycm85MjdaTndrb1NUZTJhc0FzSUFWeUVqUmpHTG9BcklZcXZMZ1BrdzFjV1FFWlgxX2dFMUlNZnptX0s0dk1LTjREYlZ3eERJdVY4Uk5rd2pqemdlNXBTUUsweUhJSkFJQmVuaWVybXlXZzdDT3kzRzVVUlE4aVdaSE16Z3NNcDBETjZoUzNwcXY1N0xB?oc=5)
+
+### 2026-12-31 22:54 UTC
+- **Event:** Mainstream Media Pickup: Mutual of Omaha Data Breach Sparks Class-Action Lawsuits - Hoodline
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Hoodline Report](https://news.google.com/rss/articles/CBMimAFBVV95cUxNamV1Wld3eHZSN0V4a3ZVQTVMUGM1Sm0tLUExOVhKMVdCcl9hMTFlQUlTZWRpcHpmZ2VZdWt4bTF5WXpjc0c4RGdTbGFTZ1BlRmpyT2otT1A1R3NxYXBKYVdzbFVJY3I2YWdTT1U0TG45aXJ3WnR6SVdrSS15QjNTR0ItaENLdHFIT1p1dXN1c2pxNTBqemtEQQ?oc=5)

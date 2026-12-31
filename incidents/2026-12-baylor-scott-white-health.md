@@ -33,3 +33,18 @@ Baylor Scott & White Health Data Breach Impacts 7.97M Claim Depot
 - **Event:** Mainstream Media Pickup: Nearly 8 million Texans affected by Baylor Scott & White Health data breach - Click2Houston
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Click2Houston Report](https://news.google.com/rss/articles/CBMixAFBVV95cUxQdnRPcVU1ZFZnNUNTQ2VGdmRUTk5JRjJZTnRGUkJYZ18tdkRuUm5rLTNXMkJ2MXo0cnZCUUNYOU9yN3plQWFBQTFhQzZpWEFBaTJRYUpFUUpzWENoRjJjamViam1JMDY1cllNNTFidUxMcW94QTFrZ1ZERVJxY2tIQmZaUm4xTlZPLUVjcDdRYTdmSzZOQ0RWS3p3cTJVcjdIb2VsSW5KRVU5WGlDdmE1T2psY0FjYzJsZVhzT0ZYbDNhTHBn?oc=5)
+
+### 2026-12-31 15:00 UTC
+- **Event:** Mainstream Media Pickup: Baylor Scott & White Health data breach affects almost 8 million Texans - Denton Record-Chronicle
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Denton Record-Chronicle Report](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNDdLTGxuNnVXdm4tMEE3a1ByLWpIQ1NVU1dhV1NSanVWMnNBQmt3bDNXSmQzd0pHVW5xc2dNcFdja2VoX2NBVDR2QXczV2pscldwdWMyMVFSdG4xNEpZeDM2dHRRbGV5Qi1wWFFxSkNvZlVPTmoxakM1MVE0Q3JMVTFscTRZT25GRlhXa3pRMGlpb3VJN0pWamwxSWNDZ091YVNHSENsYXRFLTR3ZHRCR1lMN0JUaDZfZkpJU0tlanRpX0x6eHZKWVotc25WLWhnVHNXREU5N01vQ2ltS3YwYk5NQlFjQQ?oc=5)
+
+### 2026-12-31 17:30 UTC
+- **Event:** Mainstream Media Pickup: Data breach at Baylor Scott & White Health effects nearly 8 million Texans - The Killeen Daily Herald
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Killeen Daily Herald Report](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMG82MzlPNDJwTTgyaWNLTGdZM01ZaGR6MTRWc3RyYl9TeUc5U2FRcDVRdXpaREZiVHpjcEZ3LWlvSXg5WGJFVGM1MTdqd2ZnTW1GUXBONmhKMTVJYy1xUHhCZUV5NEJHc2wwT0JaWGtwM1F2V01LcTFtU2VXUFp2dlNleE80V2d2bEdTY1ZxVXliZXJZSkNYeHNGWlk3MG1ROWNvaUJVVXFqblJsWlZOUi1tRHcwMDlNdzk4Y092Q1h3Q0gyZkJJM0h5YUNJeWVWSnFJdy0zay1Ha1I4T25NVmFvc250RXQzbEE?oc=5)
+
+### 2026-12-31 13:38 UTC
+- **Event:** Mainstream Media Pickup: Nearly 8 million Texans affected by Baylor Scott & White Health data breach - Click2Houston
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Click2Houston Report](https://news.google.com/rss/articles/CBMizAFBVV95cUxPTWM1TUlzTVhFYUVsUndENUg0Q2hXV2lkemtBcEY0S2w3NDIyMlp2NVJMODZFSHpGWERRVjZqQjNnUklWaENxSFFlUzFPNHMxRGtJY2g5SjNySGZ1YndSU1RVLTMwbUtqcWhFQXQwWldlOUdPUV9QNnRaMHp6eE5QUW9rOEtLZjZEVkJUTkhHdk1QVEo5amthRUttcFBOYU5YSy1leGJ3MDU4MXo4by1mVnZENzhiQUIweGlIZTdOcUdrbGNEeUwxTWpkY2M?oc=5)

@@ -71,3 +71,23 @@ Baylor Scott & White says personal data of 7.9 million exposed in data breach CB
 - **Event:** Mainstream Media Pickup: Nearly 8 million Texans affected by Baylor Scott & White data breach - cbs19.tv
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [cbs19.tv Report](https://news.google.com/rss/articles/CBMisAFBVV95cUxPN3pPb1MyajNreGZBUWtTVTRyS3ZtbnZBYjMwMUVQcjYydkU1cEZGdDRXVmlfdWhXTldVdklsa1N2OGJCMzVHXzMweVA3UUlfR2tyalRQcnVTakZQMTNxdWM0SXUyX1Y4eVpWU3Rfd000Umd5WFVxcmRGU2ZfcV9tOG1OZHNrNElLUWZPckkwM1Bvd1E2cmRoTHJoeGlrTnpJVG5RQl9uNmJMNVRTOFhPaw?oc=5)
+
+### 2026-12-31 20:07 UTC
+- **Event:** Mainstream Media Pickup: Baylor Scott & White data breach exposes personal info of nearly 8 million Texans - FOX 4 News Dallas-Fort Worth
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [FOX 4 News Dallas-Fort Worth Report](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRGdBMjB0SWVFQ3gtcnplaU5yOXltVGQ5VUlCTWZwWkdNSklqbmliMlM3Z054LXdLLWViRTFlZmhCSmZRXzIyRmtKbDFmbGl1SU5hLVZQX2ZsUGZ6STdqMjYwclBCN09kUEFkUWU2WmIta19Dc3M3NTZFX1Z6V0NTVHFhV29BWk11MkVseFNobGRKZkcwRGlmTHJQZmJpUlRCUE9wZlpCZG1OUdIBrwFBVV95cUxNU3NyRDRXV2NjR0pEc1NDMWJXRjFXTWt5TVdzVGFCRnJVY3FEQVVjcFQ0S0dYMW1WUmdoY2J2QU1wQzNwcmpDQ1BQX1R6T0k4NEsyWU12dEhfWm9XRGlBQk55dzM0SVN5NWU2M2dUMXJ5UU85MWc2VjdWODdfSzBkWHJGbDNSeUpGczA2VVBIOUVha1ZNYVZyOTlzUmRkbE9XWVUybFJ4OFQwM2J3ejB3?oc=5)
+
+### 2026-12-31 18:02 UTC
+- **Event:** Mainstream Media Pickup: Personal info of 8 million Texans compromised in Baylor Scott & White data breach - Fort Worth Star-Telegram
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Fort Worth Star-Telegram Report](https://news.google.com/rss/articles/CBMib0FVX3lxTE90ZVRvYmlVU3ZxN3FMRzU1S2k4dDJ1bmhzUllIVEx5bW9tNXVRWnVMamhzbGlUVUktUUtScTVPeWpKRUhlSUxQZHF4WllOalI0V1lOSldtaC1VRFh3anlreXJwVExNaGNDNVNBUGRNTQ?oc=5)
+
+### 2026-12-31 20:10 UTC
+- **Event:** Mainstream Media Pickup: Baylor Scott & White experiences data breach | Dallas News Live - FOX 4 News Dallas-Fort Worth
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [FOX 4 News Dallas-Fort Worth Report](https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4VDRKX05fNm5fcVA4MElySEg3dlpVWEJqMzBoeEZkNThhT1MtU2NnelQ3azNMSXZ3VUpaWFQwaHJzbkNNbVV4T3Z3d3VLMUdrekdvblV6WlRRaWRJVmlpVNIBZkFVX3lxTE4yeVNmSFc1R3hpUWVLbmZtWTRjckY3MnFra0dBdXhyelB2UUVqWEp1NFZHZjYzTVAwOXN3WDM2OW9oZDZXRVNZLS1XOFJxaWdleVhXeG9sX0kyNEpqTFd6UDhINkZxUQ?oc=5)
+
+### 2026-12-31 20:10 UTC
+- **Event:** Mainstream Media Pickup: Baylor Scott & White experiences data breach | Dallas News Live - Yahoo
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Yahoo Report](https://news.google.com/rss/articles/CBMijAFBVV95cUxPdVZjT082WG9sNUc2cXBBWHBGX1RuZXlOWVcxVWNmRnFlZzcteEdDVHJQMGF0Y3RxWHNIaHlwY1dpTkt2WGhBLXVxWDFRNlROZno3LUU0NGhybFNFaG1LN0FWNlNiU29IeFdsclhOLUVWUXVid2FtN2RYQnlmWmpuV3RvYUxiRm1xVXh6aA?oc=5)

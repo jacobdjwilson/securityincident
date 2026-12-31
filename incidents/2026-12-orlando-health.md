@@ -4,7 +4,7 @@ target: Orlando Health
 domain: ""
 status: ACKNOWLEDGED
 first_seen: 2026-12-24
-last_updated: 2026-12-27
+last_updated: 2026-12-31
 threat_actor: null
 summary: Orlando Health faces lawsuits after data breach concerns FOX 35 Orlando
 tags:
@@ -51,3 +51,8 @@ Orlando Health faces lawsuits after data breach concerns FOX 35 Orlando
 - **Event:** Press Coverage: Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack
 - **Verification:** ACKNOWLEDGED
 - **Source:** [DataBreaches.net Report](https://databreaches.net/2026/12/27/orlando-health-confirms-disruption-caused-by-ai-powered-artex-cyberattack/)
+
+### 2026-12-31 14:30 UTC
+- **Event:** Press Coverage: ARTEX Cyberattack Disrupts IT Systems at 28 Orlando Health Hospitals
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [DataBreaches.net Report](https://databreaches.net/2026/12/31/artex-cyberattack-disrupts-it-systems-at-28-orlando-health-hospitals/)

@@ -15,8 +15,12 @@ tags:
   - developing
   - media-pickup
   - cve-2026-107101
+  - cve-2026-13403
+  - cve-2026-94182
 cve_ids:
   - CVE-2026-107101
+  - CVE-2026-13403
+  - CVE-2026-94182
 ---
 
 ## Summary
@@ -44,3 +48,8 @@ PaperCut has warned that threat actors are actively exploiting multiple zero-day
 - **Event:** Press Coverage: CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut
 - **Verification:** GOVERNMENT ADVISORY
 - **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html)
+
+### 2026-12-31 14:52 UTC
+- **Event:** Press Coverage: U.S. CISA adds Trellix, PaperCut, and VMware vCenter flaws to its Known Exploited Vulnerabilities catalog
+- **Verification:** GOVERNMENT ADVISORY
+- **Source:** [Security Affairs Report](https://securityaffairs.com/206961/security/u-s-cisa-adds-trellix-papercut-and-vmware-vcenter-flaws-to-its-known-exploited-vulnerabilities-catalog.html)

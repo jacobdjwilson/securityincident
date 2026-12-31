@@ -122,3 +122,18 @@ Anthropic's latest research adds to the growing safety concerns around AI from t
 - **Event:** Press Coverage: Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [The Hacker News Report](https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html)
+
+### 2026-12-31 20:45 UTC
+- **Event:** Press Coverage: Update your Claude install to kill Anthropic’s data theft
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [DataBreaches.net Report](https://databreaches.net/2026/12/31/update-your-claude-install-to-kill-anthropics-data-theft/)
+
+### 2026-12-31 16:14 UTC
+- **Event:** Press Coverage: Anthropic confirms failed cyberattacks amid Google AI breach
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [BleepingComputer Report](https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/)
+
+### 2026-12-31 18:11 UTC
+- **Event:** Press Coverage: AI Giants Under Attack: Google Suffers Data Theft, Anthropic Stops Intrusion
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Security Affairs Report](https://securityaffairs.com/206971/ai/ai-giants-under-attack-google-suffers-data-theft-anthropic-stops-intrusion.html)
