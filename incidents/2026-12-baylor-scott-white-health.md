@@ -4,13 +4,17 @@ target: Baylor Scott & White Health
 domain: ""
 status: DEVELOPING
 first_seen: 2026-12-30
-last_updated: 2026-12-31
+last_updated: 2027-01-01
 threat_actor: null
 summary: Baylor Scott & White Health Data Breach Impacts 7.97M Claim Depot
 tags:
   - general-media
   - developing
   - media-pickup
+  - emerging
+compromised_data:
+  - Social Security Numbers (SSNs)
+  - Customer / Employee PII
 ---
 
 ## Summary
@@ -48,3 +52,13 @@ Baylor Scott & White Health Data Breach Impacts 7.97M Claim Depot
 - **Event:** Mainstream Media Pickup: Nearly 8 million Texans affected by Baylor Scott & White Health data breach - Click2Houston
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Click2Houston Report](https://news.google.com/rss/articles/CBMizAFBVV95cUxPTWM1TUlzTVhFYUVsUndENUg0Q2hXV2lkemtBcEY0S2w3NDIyMlp2NVJMODZFSHpGWERRVjZqQjNnUklWaENxSFFlUzFPNHMxRGtJY2g5SjNySGZ1YndSU1RVLTMwbUtqcWhFQXQwWldlOUdPUV9QNnRaMHp6eE5QUW9rOEtLZjZEVkJUTkhHdk1QVEo5amthRUttcFBOYU5YSy1leGJ3MDU4MXo4by1mVnZENzhiQUIweGlIZTdOcUdrbGNEeUwxTWpkY2M?oc=5)
+
+### 2027-01-01 00:31 UTC
+- **Event:** Mainstream Media Pickup: Nearly 8 million Texans affected by Baylor Scott & White Health data breach, personal information stolen - cbs19.tv
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [cbs19.tv Report](https://news.google.com/rss/articles/CBMipAFBVV95cUxPWThVc1JYUVdPaW5ZVkdidGlmTWVTanBtbzl3ODRqQXRZZE4tYVRCdUFlWWgwY2VMQndka0NvYnFQSjhERXpDOXRoeEN2OVVleTQ0VWJFNVlzY0s3LS0tODZCX1dVUUhrY00yY3dWRmJteWxyWUdmYmlrRk9rYTdyMWVtd2pIYzV4NjhGbUtYbm4wd0hyMnRGNjRoSFh1YzNuZmdsRw?oc=5)
+
+### 2027-01-01 00:00 UTC
+- **Event:** Mainstream Media Pickup: Baylor Scott & White Health Data Breach Investigation: Edelson Lechtzin LLP Probes Class Action Claims After Social Security Numbers of Approximately 8.7 Million People Are Exposed - PR Newswire
+- **Verification:** UNVERIFIED CLAIM
+- **Source:** [PR Newswire Report](https://news.google.com/rss/articles/CBMi1AJBVV95cUxNNzJKMDdJazk5c2poOEVNd1VyZlI4dXhOdUJPMDJGWF9zR0tEZFF0UF83WlFxTEtFTVRvdExzY1hpbkg3UkZCWUs1WUhiOUtiLWxMTlFtdE9LNFlGZmtaRXdUYWxYX3pZYmxzeE5OSEtQOXpmMFNoWlc2MWM0ZjNwYzd0R1FWZ2RrLW1paUtXWThSaERmNlVoV2E0OG9xczV6UHJ1QmpTcURLYnVTYmVlbmcwVVFYS1Y5cHdkVUx4aXpSNHR0UXNDSnBXeExfYm1mVjZvcTBHVlpqTjdpUVZrOE5Ib2o0LTZVQk5POHk0QU1makRlZEdNTlBvMVVTUTZVQmpWV09jNWRNYTN6Rl9sa2RxYXRFRGgtaXVUemZmOFQzeXN0TmpweWQzYkVwRklTaDd4T1pDa19hVnVUajI3aUVvZzk1dS1Sdi11UllCTmptUXhP?oc=5)

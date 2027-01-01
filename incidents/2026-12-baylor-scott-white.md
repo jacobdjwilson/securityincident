@@ -4,7 +4,7 @@ target: Baylor Scott & White
 domain: ""
 status: DEVELOPING
 first_seen: 2026-12-30
-last_updated: 2026-12-31
+last_updated: 2027-01-01
 threat_actor: null
 summary: Baylor Scott & White says personal data of 7.9 million exposed in data
   breach CBS News
@@ -91,3 +91,13 @@ Baylor Scott & White says personal data of 7.9 million exposed in data breach CB
 - **Event:** Mainstream Media Pickup: Baylor Scott & White experiences data breach | Dallas News Live - Yahoo
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Yahoo Report](https://news.google.com/rss/articles/CBMijAFBVV95cUxPdVZjT082WG9sNUc2cXBBWHBGX1RuZXlOWVcxVWNmRnFlZzcteEdDVHJQMGF0Y3RxWHNIaHlwY1dpTkt2WGhBLXVxWDFRNlROZno3LUU0NGhybFNFaG1LN0FWNlNiU29IeFdsclhOLUVWUXVid2FtN2RYQnlmWmpuV3RvYUxiRm1xVXh6aA?oc=5)
+
+### 2027-01-01 02:39 UTC
+- **Event:** Mainstream Media Pickup: Nearly 8 million Texans affected by Baylor Scott & White data breach - kcentv.com
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [kcentv.com Report](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNczR4RG5hY284S095RlRmMnhzXzV6MnVVY3Utd3R1Um5WODZUNmFRQ1JIekYyZmlqT1NDMGk4U3NiQVU2TTNQVDVoai1XWUtBT1o5S21lNUw0bFlMVk1nQzlKMEFrOTkySmZhcG5wWVh5N1ZuX0Rqd3Y5NFFMY3hKS2xlaGlzYi1sUTV3Y0tTNG00MmNzOW9rNDZncFBMOFozdTVNSm00NWc1cGdNMUNabE5BYnQxNldoMnI5c2RLZFdqMlZhME1jRHByenpSV2tvQk9PNUZTODE3RzNNd0dDT3JwWUhuUWxVQTBOSU5nNHlkNjZEU19LNzVvR1VyRjQ?oc=5)
+
+### 2026-12-31 23:09 UTC
+- **Event:** Mainstream Media Pickup: Baylor Scott & White data breach affects millions of Texans - kcentv.com
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [kcentv.com Report](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSjNOMml4cTdkcFpVMEJ2OEswZzZ0WDJka1RFb09ORDBSSWZwU1RrcXVVaFBOeDgyMFd3aGpuejBHUFNBVEdkRVI5UmczMXhvSWd0S1hGNW9paElacXlJUmcwZFlsZ2VXY0hoNTBNXzg0NU5YZFkyWEk1X0kxXzBCQVBwN3gyQkZobkd3OTZDZEJuX1d2TGgtY1pQUVFDS2F4SWZ1WmxPZUYtVTNkcGFlaDlYU3FWU2hCLUdMbU0xc1ViV1BCVlB3TFJFMUdrRTF4MnpiTWRQZ2w3cndq?oc=5)
