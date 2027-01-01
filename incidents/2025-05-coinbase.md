@@ -196,3 +196,8 @@ Official SEC Form 8-K Item 1.05 disclosure filed by Coinbase regarding a materia
 - **Event:** Mainstream Media Pickup: A vendor's data breach exposed Coinbase customers' IDs and photos - Claim Depot
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Claim Depot Report](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WZzR5YXhRT19FLUJHYk54aGJzbzFZZFVCdG04U0F2bVJlNFBuSW5CdkZYaHpxTHJSemZPc19rYS1zVFZHYjFYa0RMaTd5Ukh6NksyZ0lJNDRfX0dVODNqYTBJNFppdw?oc=5)
+
+### 2026-12-27 23:17 UTC
+- **Event:** Mainstream Media Pickup: Coinbase says hackers exploited bug to steal corporate cash
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMirgFBVV95cUxNZG5RcHp2MGN4WWRwUFVHenktWHhSUndiNVlOX3ptZzBHSnhsRENqcEJ3czY5Y0V6MnhrX0dFdEd0dldna0JneDNMdkZLb0JXM08xaWpYZVdBaEpiS1dmSWk1dnctVU5tcU9iRS1WNlB6czV5ZThSLWpPNmVHeldNS1JRVnB5WG9YbGw4Z2djeWhYQjEycUlXdUtHZDl2cHpXUE9CbkxyUUpKdVo2Q2c?oc=5)

@@ -101,3 +101,8 @@ Baylor Scott & White says personal data of 7.9 million exposed in data breach CB
 - **Event:** Mainstream Media Pickup: Baylor Scott & White data breach affects millions of Texans - kcentv.com
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [kcentv.com Report](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSjNOMml4cTdkcFpVMEJ2OEswZzZ0WDJka1RFb09ORDBSSWZwU1RrcXVVaFBOeDgyMFd3aGpuejBHUFNBVEdkRVI5UmczMXhvSWd0S1hGNW9paElacXlJUmcwZFlsZ2VXY0hoNTBNXzg0NU5YZFkyWEk1X0kxXzBCQVBwN3gyQkZobkd3OTZDZEJuX1d2TGgtY1pQUVFDS2F4SWZ1WmxPZUYtVTNkcGFlaDlYU3FWU2hCLUdMbU0xc1ViV1BCVlB3TFJFMUdrRTF4MnpiTWRQZ2w3cndq?oc=5)
+
+### 2026-12-31 20:07 UTC
+- **Event:** Mainstream Media Pickup: Baylor Scott & White data breach exposes personal info of nearly 8 million Texans - Yahoo
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [Yahoo Report](https://news.google.com/rss/articles/CBMijAFBVV95cUxQeFpjTkpEa3ltNFNXODRLdlkyR2FiX2tFOHlwSjJKLW1LMGpKaU0wNldqbkNwQUhkZ0FxUlR2VncxOGVjTDI5YzNLQUZqcThSR1V4SE9GblpXanhLaEJYV1JPMXA0LWtYekZBWjV0c1hxNFdQQ3dBYm0taWh3SHhHNG5JcnFjdDhBdUh4NA?oc=5)
