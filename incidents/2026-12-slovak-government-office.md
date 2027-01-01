@@ -22,3 +22,8 @@ Slovak government office hit by cyberattack, basic services unaffected Reuters
 - **Event:** Slovak government office hit by cyberattack, basic services unaffected
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [Reuters Report](https://news.google.com/rss/articles/CBMitwFBVV95cUxQOFhQdGM0ZW9yajhRNG9wbnpkTUZobjB1M01vOFFmT2ZGTUZWUldHMlFpeGJmdHJGOHFLOTc2Sm5acC1WVXBGdE91TVN1TnNNTjdpeGx4bjg0WDRfZGtxamstNUpHTE0xdV9sVUg3OU1TRU1UeU4xMER1NUZUT1lEMVRoQU93MThkMmZoeEkwRmU4MzRFbndobE5jNGtiZmRvd2UtUmxDS3R5YWlkdk0xYTNwY3FSS00?oc=5)
+
+### 2026-12-30 13:15 UTC
+- **Event:** Slovakia confirms cyberattack on government systems
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Record by Recorded Future Report](https://therecord.media/slovakia-cyberattack-government-office)

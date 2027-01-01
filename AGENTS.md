@@ -214,10 +214,12 @@ To ensure operational resilience, CI/CD predictability, and security across auto
   5. `## Verification and Quality Assurance`
   6. **Runtime Sentinel:** Horizontal rule `---` followed by a terminal context delimiter.
 
-### IV. Judicial API Quotas, Task Routing & Persistent Caching
-* **Persistent SHA-256 Caching:** To prevent quota exhaustion and duplicate processing, all AI calls must be queried against a persistent disk cache (`.cache/ai-cache.json`). Identical raw articles or prompts must never be sent to the API more than once.
-* **Task-Based Routing & Fallback Ladders:** Operations route to capable models for complex extraction and high-throughput models for summarization, governed by `.github/artifacts/ai-models.json` with exponential backoff on HTTP 429 (`RESOURCE_EXHAUSTED`).
-* **Deterministic Fallback:** When `GEMINI_API_KEY` is not present, scripts must execute graceful deterministic fallback without halting the build.
+### IV. Programmatic-First Efficiency, Judicial AI Quotas & Persistent Caching
+* **Programmatic First (Minimize AI API Calls):** Always solve tasks deterministically in code (parsing, normalization, deduplication, validation, filtering, and schema updates) before invoking an AI model. Never burn LLM calls on work that regex, token matching, structured parsers, or static rules can perform reliably and for free.
+* **Efficient Model Selection & Targeted Calls:** When AI genuinely adds value (e.g., concise factual summarization, sector/type classification, or selective Search Grounding for unknown official domains), route to the smallest sufficient model (`gemini-3.5-flash-lite` for structured metadata with `responseSchema` and `thinking_budget: 0`), reserving larger models strictly for complex multi-source extraction.
+* **Persistent SHA-256 Caching:** To prevent quota exhaustion and duplicate processing, all AI calls must be queried against a persistent disk cache (`.cache/ai-cache.json`). Identical raw articles, prompts, or organization domain lookups must never be sent to the API more than once.
+* **Task-Based Routing, Fast-Fail & Telemetry:** Operations route via `.github/artifacts/ai-models.json` with bounded backoff on HTTP 429 (`RESOURCE_EXHAUSTED`), fast-fail on non-retryable client errors (`400`/`404`), and concise per-model status diagnostics written to `$GITHUB_STEP_SUMMARY` so quota or configuration issues are never silent.
+* **Deterministic Fallback & Header Auth:** Pass `GEMINI_API_KEY` via the `x-goog-api-key` header (never URL query strings). Use selective Gemini Google Search Grounding instead of the deprecated Google Custom Search API. When `GEMINI_API_KEY` is absent, scripts execute graceful deterministic fallback without halting the build.
 
 ### V. Regulatory Invariance Standard
 * **Regulatory Truth Invariance:** Material statutory filings (SEC Form 8-K Item 1.05, State AG breach portal disclosures, HHS OCR disclosures) are legal ground truths. They must be parsed deterministically and **NEVER** modified, overridden, or synthesized by AI models.

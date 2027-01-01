@@ -1,7 +1,7 @@
 ---
 id: 2026-12-cass-information-systems
 target: Cass Information Systems
-domain: cassinformationsystems.com
+domain: ""
 status: ACKNOWLEDGED
 first_seen: 2026-12-28
 last_updated: 2026-12-28

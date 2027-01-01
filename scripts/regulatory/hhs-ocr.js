@@ -149,7 +149,7 @@ export async function fetchHhsOcrBreaches({ pages = 1, minDate = null } = {}) {
           id: `${ym}-${targetSlug}`,
           target: targetCandidate,
           targetSlug,
-          domain: `${targetSlug.replace(/-/g, '')}.com`,
+          domain: '',
           status: 'CONFIRMED',
           verification: 'CONFIRMED BY REGULATOR',
           industry: 'Healthcare',

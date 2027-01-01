@@ -1,6 +1,6 @@
 ---
 id: 2026-12-praemium-s-wealth-management-platform
-target: Praemium's wealth management platform
+target: Praemium
 domain: ""
 status: DEVELOPING
 first_seen: 2026-12-23

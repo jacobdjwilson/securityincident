@@ -1,6 +1,6 @@
 ---
 id: 2026-12-academic-publishing-giant-springer-nature
-target: Academic publishing giant Springer Nature
+target: Springer Nature
 domain: ""
 status: ACKNOWLEDGED
 first_seen: 2026-12-28

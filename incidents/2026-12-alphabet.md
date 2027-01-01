@@ -1,7 +1,7 @@
 ---
 id: 2026-12-alphabet
 target: Alphabet
-domain: alphabet.com
+domain: abc.xyz
 status: CONFIRMED
 first_seen: 2026-12-29
 last_updated: 2026-12-29

@@ -250,6 +250,12 @@ class GeminiClient:
         ).rstrip("/")
         self.timeout_seconds = int(models_config.get("request_timeout_seconds", 25))
         self.quota_policy = models_config.get("quota_retry_policy", {})
+        self.disabled_models: set = set()
+        self.telemetry: Dict[str, int] = {}
+
+    def _record(self, model: str, status: str) -> None:
+        key = f"{model} ({status})"
+        self.telemetry[key] = self.telemetry.get(key, 0) + 1
 
     def call_task(
         self,
@@ -259,7 +265,7 @@ class GeminiClient:
         response_schema: Optional[Dict[str, Any]] = None,
         enable_google_search: bool = False
     ) -> Tuple[Optional[str], Optional[Dict[str, Any]], int]:
-        """Executes a task across its configured model ladder using header auth and backoff."""
+        """Executes a task across its configured model ladder using header auth and fast-fail."""
         task_routing = self.models_config.get("task_models", {}).get(task_name, {})
         default_models = self.models_config.get("models", {})
         ladder = [
@@ -267,8 +273,10 @@ class GeminiClient:
             task_routing.get("secondary", default_models.get("secondary", "gemini-3.7-flash")),
             task_routing.get("tertiary", default_models.get("tertiary", "gemini-3.8-flash"))
         ]
-        # Deduplicate while preserving order
-        ladder = list(dict.fromkeys(m for m in ladder if m))
+        # Deduplicate while preserving order and skip models that already returned 400/403/404
+        ladder = [m for m in dict.fromkeys(ladder) if m and m not in self.disabled_models]
+        if not ladder:
+            return None, None, EXIT_QUOTA_EXHAUSTED
 
         task_config = self.models_config.get("configurations", {}).get(
             task_name,
@@ -309,8 +317,12 @@ class GeminiClient:
                             parts = candidates[0]["content"].get("parts", [])
                             grounding_meta = candidates[0].get("groundingMetadata")
                             if parts and "text" in parts[0]:
+                                self._record(model, "200")
                                 return parts[0]["text"].strip(), grounding_meta, EXIT_SUCCESS
+                        self._record(model, "empty")
+                        break
                 except urllib.error.HTTPError as err:
+                    self._record(model, str(err.code))
                     if err.code == 429:
                         print(f"⚠️ [HTTP 429] Rate limited on {model} ({attempt + 1}/{max_retries}). Sleeping {delay}s...")
                         time.sleep(delay)
@@ -321,14 +333,50 @@ class GeminiClient:
                         time.sleep(2.0)
                         continue
                     err_body = err.read().decode("utf-8", errors="ignore")[:300]
-                    print(f"❌ [HTTP {err.code}] Gemini API error on {model}: {err_body}")
+                    print(f"❌ [HTTP {err.code}] Gemini API error on {model} (disabling for run): {err_body}")
+                    if err.code in (400, 403, 404):
+                        self.disabled_models.add(model)
                     break
                 except Exception as ex:
+                    self._record(model, "error")
                     print(f"⚠️ Exception invoking {model}: {ex}")
                     time.sleep(2.0)
                     continue
 
         return None, None, EXIT_QUOTA_EXHAUSTED
+
+
+def write_step_summary(
+    calls_made: int,
+    grounded_calls: int,
+    updated_count: int,
+    grounded_domains_added: int,
+    telemetry: Dict[str, int],
+    flagged_invalid: List[str]
+) -> None:
+    """Emits concise AI usage & HTTP status diagnostics to $GITHUB_STEP_SUMMARY."""
+    summary_file = os.environ.get("GITHUB_STEP_SUMMARY")
+    if not summary_file:
+        return
+    lines = [
+        "### 🤖 Gemini Enrichment Diagnostics",
+        "",
+        "| Metric | Value |",
+        "| :--- | :--- |",
+        f"| API Calls Made | `{calls_made}` |",
+        f"| Search-Grounded Lookups | `{grounded_calls}` |",
+        f"| Dossiers Updated | `{updated_count}` |",
+        f"| Official Domains Grounded | `{grounded_domains_added}` |",
+        ""
+    ]
+    if telemetry:
+        lines.append("**Per-Model Response Counts:** " + ", ".join(f"`{k}: {v}`" for k, v in sorted(telemetry.items())))
+        lines.append("")
+    if flagged_invalid:
+        lines.append(f"**Flagged Possible Non-Incidents ({len(flagged_invalid)}):** " + ", ".join(f"`{f}`" for f in flagged_invalid))
+        lines.append("")
+    with open(summary_file, "a", encoding="utf-8") as f:
+        f.write("\n".join(lines) + "\n")
 
 
 def compute_hash(text: str) -> str:
@@ -457,6 +505,7 @@ def process_unsummarized_incidents() -> int:
         return EXIT_SUCCESS
 
     calls_made = 0
+    grounded_domains_added = 0
     backups: Dict[Path, str] = {}
     flagged_invalid: List[str] = []
 
@@ -552,6 +601,7 @@ def process_unsummarized_incidents() -> int:
                         count=1,
                         flags=re.MULTILINE
                     )
+                    grounded_domains_added += 1
                     modified = True
 
             if modified:
@@ -585,6 +635,14 @@ def process_unsummarized_incidents() -> int:
     if flagged_invalid:
         print(f"🚩 AI flagged {len(flagged_invalid)} possible non-incident(s) for human review: {', '.join(flagged_invalid)}")
 
+    write_step_summary(
+        calls_made=calls_made,
+        grounded_calls=grounded_calls_made,
+        updated_count=len(backups),
+        grounded_domains_added=grounded_domains_added,
+        telemetry=gemini_client.telemetry,
+        flagged_invalid=flagged_invalid
+    )
     print(f"✅ AI enrichment complete: {calls_made} API call(s) ({grounded_calls_made} grounded search(es)), {len(backups)} dossier(s) updated.")
     return EXIT_SUCCESS
 

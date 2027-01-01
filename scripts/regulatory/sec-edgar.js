@@ -97,7 +97,7 @@ export async function fetchSecItem105Filings({ days = 90 } = {}) {
       if (!target || target.length < 3) continue;
 
       let targetSlug = slugify(target);
-      let domain = `${targetSlug.replace(/-/g, '')}.com`;
+      let domain = '';
 
       const lowerTarget = target.toLowerCase();
       if (KNOWN_EDGAR_TARGETS[lowerTarget]) {
