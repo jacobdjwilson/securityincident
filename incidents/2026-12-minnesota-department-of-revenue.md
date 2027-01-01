@@ -10,6 +10,8 @@ summary: Minnesota Department of Revenue reports website data breach The Mighty 
 tags:
   - general-media
   - developing
+compromised_data:
+  - Customer / Employee PII
 ---
 
 ## Summary

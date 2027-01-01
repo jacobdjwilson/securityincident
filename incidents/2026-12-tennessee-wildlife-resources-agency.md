@@ -4,7 +4,7 @@ target: Tennessee Wildlife Resources Agency
 domain: ""
 status: DEVELOPING
 first_seen: 2026-12-29
-last_updated: 2026-12-29
+last_updated: 2027-01-01
 threat_actor: null
 summary: Tennessee Wildlife Resources Agency says customer information
   compromised in vendor security breach WSMV
@@ -89,3 +89,8 @@ Tennessee Wildlife Resources Agency says customer information compromised in ven
 - **Event:** Mainstream Media Pickup: TWRA warns data breach exposed personal info on licensing platform - WATE 6 On Your Side
 - **Verification:** INDEPENDENT VERIFICATION
 - **Source:** [WATE 6 On Your Side Report](https://news.google.com/rss/articles/CBMipgFBVV95cUxQTXhJZzFHM0ZOZVd3SWpfQ2ZNelJpUjhUQVpYTnZDYWI3YzVLWk1aVGpVNXJRZldfMUdGZ0FsbUhEU2pEektlT21fLU1XaHVER3lhaTFBWXBuek9pUkw1M0RlOVUtOTQ2bmo3c0Vza0w3Y1lxczJvNm9YNFZ6SzJYdzFZbngzNk9CQ3V5QUdaVVZuMnMzdjJfZWczQjNKdzFpdzB6RFVn0gGrAUFVX3lxTE44WFBlY0FuaXpYUnUyYzc0djdDOUtEdGZ0QmJxbldVTGRrVWJKRjdNNjFlcUhQQzFIOGFFNGZkZnZhNEpuNEtFbUI1bDdwWWZiLVJKV0pla2NVNU9GQm95ZXl1NnZHenpXMHpIbTFkdE02TzhQRUNuNTFLVHJaajlucVRFdlkzdEQ3QzlaS291RE1uWDRpdk03LWxBUDAzbWhNV2MyOUh6d0c5UQ?oc=5)
+
+### 2027-01-01 18:19 UTC
+- **Event:** Mainstream Media Pickup: Tennessee Wildlife Resources Agency Reports Data Breach Involving Customer Information - The Tennessee Tribune
+- **Verification:** INDEPENDENT VERIFICATION
+- **Source:** [The Tennessee Tribune Report](https://news.google.com/rss/articles/CBMirgFBVV95cUxOakQ2Z3NkLVlrOHREWjdDUlhkaXdCMl80eURiTlV2Tml2TWItWEVDcFN0VGNESmlMWkdnb1pYdDJ0MTU4TloyOEo5a1plZWNmSlVLV1VFc0lzdFZIUFJMOUExUnJyc1VndW9fdHEycFBDZmxEZkF4Z2ZFS1k5U1pwOURVZGkxbjBTci1VRVlTdG1uSXRHcENOM1pKVkYzdHJ5V0JtMEd3WEo4QktGSlE?oc=5)
