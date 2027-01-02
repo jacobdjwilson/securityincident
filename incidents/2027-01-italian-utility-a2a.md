@@ -11,6 +11,10 @@ summary: Italian utility A2A says customer data stolen in AI-assisted
 tags:
   - general-media
   - developing
+industry: "Utilities"
+incident_type: "Data Breach"
+compromised_data:
+  - "customer data"
 ---
 
 ## Summary
